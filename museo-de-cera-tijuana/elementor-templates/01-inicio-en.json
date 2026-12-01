@@ -1,0 +1,2095 @@
+{
+ "version": "0.4",
+ "title": "Home (EN)",
+ "type": "page",
+ "content": [
+  {
+   "id": "ef3d6b7",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "6b13088",
+     "elType": "widget",
+     "widgetType": "mct-slider-3d",
+     "settings": {
+      "slides": [
+       {
+        "_id": "e903859",
+        "image": {
+         "url": "https://mct-assets.local/img/hero-gran-salon.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "The museum",
+        "kicker": "Since 1993 · Downtown Tijuana",
+        "title": "Tijuana <em>Wax Museum</em>",
+        "text": "More than 80 wax figures of heroes, legends and movie stars await you at the second most important wax museum in Latin America.",
+        "btn_text": "Plan your visit",
+        "btn_link": {
+         "url": "/en/visit/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "Explore the halls",
+        "btn2_link": {
+         "url": "/en/exhibits/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       },
+       {
+        "_id": "01352b9",
+        "image": {
+         "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Pre-Hispanic",
+        "kicker": "Hall 01 · Pre-Hispanic Era",
+        "title": "The splendor of <em>Tenochtitlan</em>",
+        "text": "Travel to the heart of ancient Mexico and look Moctezuma in the eye, among feathered headdresses, jade and legendary temples.",
+        "btn_text": "Discover the hall",
+        "btn_link": {
+         "url": "/en/exhibits/#prehispanica",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "",
+        "btn2_link": {
+         "url": "",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "left center"
+       },
+       {
+        "_id": "fcde573",
+        "image": {
+         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Heroes",
+        "kicker": "Hall 04 · Heroes of Mexico",
+        "title": "Heroes who forged <em>a nation</em>",
+        "text": "Hidalgo, Zapata and the protagonists of Independence and the Revolution, recreated with breathtaking realism.",
+        "btn_text": "Meet the heroes",
+        "btn_link": {
+         "url": "/en/exhibits/#heroes",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "",
+        "btn2_link": {
+         "url": "",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       },
+       {
+        "_id": "78b3d3e",
+        "image": {
+         "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Showbiz",
+        "kicker": "Hall 05 · Showbiz Icons",
+        "title": "Stars that <em>never fade</em>",
+        "text": "Cantinflas, Pedro Infante, Marilyn Monroe and Elvis Presley: pose next to film and music legends.",
+        "btn_text": "See the hall",
+        "btn_link": {
+         "url": "/en/exhibits/#espectaculo",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "",
+        "btn2_link": {
+         "url": "",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       },
+       {
+        "_id": "27a7f27",
+        "image": {
+         "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Horror",
+        "kicker": "Hall 06 · For the brave only",
+        "title": "Do you dare to enter <em>the dungeon</em>?",
+        "text": "In near darkness, Dracula, Freddy Krueger and the Wolf Man are waiting. Your courage is about to be tested.",
+        "btn_text": "Enter if you dare",
+        "btn_link": {
+         "url": "/en/exhibits/#mazmorra",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "",
+        "btn2_link": {
+         "url": "",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       }
+      ],
+      "delay": 7000,
+      "show_thumbs": "yes",
+      "show_particles": "yes",
+      "title_tag": "h1",
+      "scroll_label": "Scroll to explore"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "965d285",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "07d3f23",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[mct_marquee]"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f1a695d",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "css_classes": "mct-section",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "130",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "1673de3",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "ce6adb0",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/visita-familiar.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "large",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "mct-zoom mct-mask-reveal"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "eed4536",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "1013d01",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Tijuana Wax Museum",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "b776882",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "The second most important wax museum in <em>Latin America</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "40a1f3f",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Opened in <strong>1993</strong>, the <strong>Tijuana Wax Museum</strong> brings together more than <strong>80 replicas</strong> of historical figures, artists and film and television legends. A tour where the history of Mexico and the world can be seen face to face.</p><p>It is a museum where kids and adults alike have fun spotting the resemblance between the figures and their models, or seeing three-dimensional portrayals of the people of the past.</p>"
+       },
+       "elements": []
+      },
+      {
+       "id": "14a4c2e",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_wrap": "wrap",
+        "css_classes": "mct-stats",
+        "flex_gap": {
+         "unit": "px",
+         "size": 20,
+         "column": "20",
+         "row": "20",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "a8c784e",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 1993,
+          "suffix": "",
+          "title": "Opening year",
+          "thousand_separator": "",
+          "duration": 2200
+         },
+         "elements": []
+        },
+        {
+         "id": "9dcbece",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 80,
+          "suffix": "+",
+          "title": "Wax figures",
+          "thousand_separator": "",
+          "duration": 2200
+         },
+         "elements": []
+        },
+        {
+         "id": "aca700c",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 10,
+          "suffix": "",
+          "title": "Halls",
+          "thousand_separator": "",
+          "duration": 2200
+         },
+         "elements": []
+        },
+        {
+         "id": "7338f73",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 4,
+          "suffix": "",
+          "title": "Themed areas",
+          "thousand_separator": "",
+          "duration": 2200
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "419f82b",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Discover our story",
+        "link": {
+         "url": "/en/history/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "mct-btn"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "06b325e",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "c5d9862",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e324971",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "The tour",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "8c82e0f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Four worlds, <em>ten halls</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "420016a",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Pre-Hispanic Mexico, Baja California missions, legends and stories and heroes of Mexico, plus showbiz icons and a corner made for chills.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "7151649",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 30
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "11b39e6",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "mct-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 24,
+       "column": "24",
+       "row": "24",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "d3ade8c",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/en/exhibits/#prehispanica",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "4658e19",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>HALL 01</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "fd5e803",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Pre-Hispanic Era",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "fc3bab1",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>The splendor of Tenochtitlan, the great tlatoanis and the civilizations that gave birth to Mexico, face to face with Moctezuma.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "41eb47d",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/sala-misiones-baja-california.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/en/exhibits/#misiones",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "5531f40",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>HALL 02</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "43ae791",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Missions & Tijuana History",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "af28fc8",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>The missionary period of Baja California and the evolution of our border city, from the missions to today's Tijuana.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7453abd",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/sala-leyendas.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/en/exhibits/#leyendas",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "7ce3f88",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>HALL 03</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "dc661e6",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Legends & Stories",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "aa0ea45",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Tales that live in our collective memory and people who changed the world: J.F. Kennedy, Gandhi and Pope John Paul II.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "fddef9d",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/en/exhibits/#heroes",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "a2cad6f",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>HALL 04</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "27ac538",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Heroes of Mexico",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "5760c31",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>The protagonists of Independence and the Revolution: Miguel Hidalgo, Emiliano Zapata and those who forged the nation.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "fdea6ec",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/en/exhibits/#espectaculo",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "f3b9035",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>HALL 05</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "5d68900",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Showbiz Icons",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "d1f0a64",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Cantinflas, Pedro Infante, Marilyn Monroe and Elvis Presley: film and music stars that never fade.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "b256f2d",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/en/exhibits/#mazmorra",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "e8b9e0d",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>HALL 06</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "54f4b59",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Horror Dungeon",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "f156a13",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>In near darkness, Dracula, Freddy Krueger and the Wolf Man await. For the brave only.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "33552b9",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "padding": {
+       "unit": "px",
+       "top": "30",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "cb37370",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "See all halls",
+        "link": {
+         "url": "/en/exhibits/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "align": "center",
+        "_css_classes": "mct-btn mct-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "0de4892",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-linterna",
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "min_height": {
+     "unit": "vh",
+     "size": 92
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "b3e54f0",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "mct-linterna__content mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "baf47fc",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<p class='mct-kicker mct-flicker'>For the brave only</p>"
+       },
+       "elements": []
+      },
+      {
+       "id": "586cb3f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "The Horror <em>Dungeon</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title mct-flicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "a5a60b4",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>In an almost pitch-dark dungeon hide the classic horror characters: Dracula, Freddy Krueger and the Wolf Man. Move your flashlight… if you dare.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      },
+      {
+       "id": "bb24e14",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Enter if you dare",
+        "link": {
+         "url": "/en/exhibits/#mazmorra",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "align": "center",
+        "_css_classes": "mct-btn mct-btn--red"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "986b98c",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "130",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "f2f62b1",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "dd4d49a",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Why you will love it",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "457b5d3",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "An experience that <em>stays with you</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "6aa78ea",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 20
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "f177eca",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "mct-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 24,
+       "column": "24",
+       "row": "24",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "692b982",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-users",
+         "library": "fa-solid"
+        },
+        "title_text": "Family fun",
+        "description_text": "Kids and adults play at spotting each figure's resemblance to its model.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature",
+        "_flex_size": "custom",
+        "_element_custom_width": {
+         "unit": "%",
+         "size": 23
+        },
+        "_element_width": "initial",
+        "_element_custom_width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "_element_custom_width_mobile": {
+         "unit": "%",
+         "size": 100
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "6ab17db",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-landmark",
+         "library": "fa-solid"
+        },
+        "title_text": "History in 3D",
+        "description_text": "From pre-Hispanic Mexico to the Revolution: learn by looking the protagonists in the eye.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature",
+        "_flex_size": "custom",
+        "_element_custom_width": {
+         "unit": "%",
+         "size": 23
+        },
+        "_element_width": "initial",
+        "_element_custom_width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "_element_custom_width_mobile": {
+         "unit": "%",
+         "size": 100
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "2e7a897",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-camera-retro",
+         "library": "fa-solid"
+        },
+        "title_text": "Unforgettable photos",
+        "description_text": "Pose with heroes, stars and monsters. Your social feed will thank you.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature",
+        "_flex_size": "custom",
+        "_element_custom_width": {
+         "unit": "%",
+         "size": 23
+        },
+        "_element_width": "initial",
+        "_element_custom_width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "_element_custom_width_mobile": {
+         "unit": "%",
+         "size": 100
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "47fa521",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-map-marker-alt",
+         "library": "fa-solid"
+        },
+        "title_text": "In the heart of Downtown",
+        "description_text": "A few blocks from Avenida Revolución, perfect to combine with food and shopping.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature",
+        "_flex_size": "custom",
+        "_element_custom_width": {
+         "unit": "%",
+         "size": 23
+        },
+        "_element_width": "initial",
+        "_element_custom_width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "_element_custom_width_mobile": {
+         "unit": "%",
+         "size": 100
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "c732f20",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "dff1839",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 42
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "faa5dfb",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Plan your visit",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "ab683b4",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "See you in <em>Downtown Tijuana</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "0c76470",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "fd000e0",
+          "text": "Calle 1ª (Artículo 123) #8281, esq. Av. Madero, Zona Centro, Tijuana, B.C. 22000",
+          "selected_icon": {
+           "value": "fas fa-map-marker-alt",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "https://www.google.com/maps/search/?api=1&query=Museo+de+Cera+Tijuana+Calle+1a+8281",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "c63bf59",
+          "text": "Monday to Sunday · 10:00 am to 6:00 pm",
+          "selected_icon": {
+           "value": "fas fa-clock",
+           "library": "fa-solid"
+          }
+         },
+         {
+          "_id": "98faad5",
+          "text": "(664) 688 2478",
+          "selected_icon": {
+           "value": "fas fa-phone",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "tel:+526646882478",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "812618f",
+          "text": "info@museodeceratijuana.com",
+          "selected_icon": {
+           "value": "fas fa-envelope",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "mailto:info@museodeceratijuana.com",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         }
+        ],
+        "space_between": {
+         "unit": "px",
+         "size": 14
+        },
+        "_css_classes": "mct-list"
+       },
+       "elements": []
+      },
+      {
+       "id": "56b039a",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_wrap": "wrap"
+       },
+       "elements": [
+        {
+         "id": "75a476f",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Hours & tickets",
+          "link": {
+           "url": "/en/visit/#tarifas",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn"
+         },
+         "elements": []
+        },
+        {
+         "id": "5fa8202",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Groups & schools",
+          "link": {
+           "url": "/en/groups-and-schools/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn mct-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "e55e314",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-right mct-zoom",
+      "width": {
+       "unit": "%",
+       "size": 55
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "35e4b4e",
+       "elType": "widget",
+       "widgetType": "google_maps",
+       "settings": {
+        "address": "Museo de Cera de Tijuana, Calle 1a 8281, Zona Centro, 22000 Tijuana, B.C.",
+        "zoom": {
+         "unit": "px",
+         "size": 16
+        },
+        "height": {
+         "unit": "px",
+         "size": 480
+        },
+        "_css_classes": "mct-map"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "4a3b920",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "c5673ff",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "98f835e",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Blog",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "a1b7ab8",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Stories, guides and <em>museum secrets</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "7443cfb",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 20
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "eee33cc",
+     "elType": "widget",
+     "widgetType": "posts",
+     "settings": {
+      "_skin": "cards",
+      "cards_columns": "3",
+      "cards_columns_tablet": "2",
+      "cards_columns_mobile": "1",
+      "cards_posts_per_page": 3,
+      "cards_show_excerpt": "yes",
+      "cards_excerpt_length": 22,
+      "cards_meta_data": [
+       "date"
+      ],
+      "cards_show_read_more": "yes",
+      "cards_read_more_text": "Read article »",
+      "cards_show_badge": "yes",
+      "cards_badge_taxonomy": "category",
+      "cards_thumbnail_size_size": "medium_large",
+      "posts_post_type": "post",
+      "cards_item_ratio": {
+       "unit": "px",
+       "size": 0.62
+      },
+      "_css_classes": "mct-posts"
+     },
+     "elements": []
+    },
+    {
+     "id": "8981cf1",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "padding": {
+       "unit": "px",
+       "top": "30",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "0df1bf8",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Visit the blog",
+        "link": {
+         "url": "/en/wax-museum-blog/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "align": "center",
+        "_css_classes": "mct-btn mct-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "9636ef8",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero",
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/fachada-centro-tijuana.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 70
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "54572a8",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-3d mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "ac07f4c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "See you Downtown",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "043a852",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Your next great story starts <em>in Downtown Tijuana</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "9955d50",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>More than 80 figures, ten halls and a dungeon that will test you. Come with family, friends or your school.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      },
+      {
+       "id": "3549ce3",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "flex_justify_content": "center",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_wrap": "wrap"
+       },
+       "elements": [
+        {
+         "id": "339c8f1",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Plan your visit",
+          "link": {
+           "url": "/en/visit/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn"
+         },
+         "elements": []
+        },
+        {
+         "id": "a67b396",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Get directions",
+          "link": {
+           "url": "https://www.google.com/maps/search/?api=1&query=Museo+de+Cera+Tijuana+Calle+1a+8281",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn mct-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

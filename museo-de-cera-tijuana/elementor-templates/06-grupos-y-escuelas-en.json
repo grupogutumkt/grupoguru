@@ -1,0 +1,520 @@
+{
+ "version": "0.4",
+ "title": "Groups & Schools (EN)",
+ "type": "page",
+ "content": [
+  {
+   "id": "c74d664",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero mct-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/visita-familiar.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 78
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "190",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "c216262",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Groups & schools",
+      "header_size": "p",
+      "_css_classes": "mct-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "09c57d7",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "The most <em>memorable</em> history lesson",
+      "header_size": "h1",
+      "_css_classes": "mct-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "57f2835",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Visits for schools, tour operators, companies and organized groups. Learning has never been this exciting.</p>",
+      "_css_classes": "mct-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5690644",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "24",
+     "bottom": "60",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "2be64b6",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "4a93c5b",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Benefits",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "8a1265b",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Designed to <em>learn and connect</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "a6a25f3",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 20
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "0e3bc58",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "mct-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 24,
+       "column": "24",
+       "row": "24",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "dcf053e",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-book-open",
+         "library": "fa-solid"
+        },
+        "title_text": "Linked to the curriculum",
+        "description_text": "Pre-Hispanic era, missions, Independence and Revolution: Mexican history you can see and remember.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      },
+      {
+       "id": "8a999b8",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-tags",
+         "library": "fa-solid"
+        },
+        "title_text": "Special rates",
+        "description_text": "Special prices for school and organized groups with advance booking.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      },
+      {
+       "id": "4e18829",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-route",
+         "library": "fa-solid"
+        },
+        "title_text": "Agencies & tours",
+        "description_text": "An ideal stop on Downtown Tijuana sightseeing tours.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      },
+      {
+       "id": "e2ee293",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-briefcase",
+         "library": "fa-solid"
+        },
+        "title_text": "Companies",
+        "description_text": "A different team-building activity for your staff.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "53da686",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "60",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "66cce56",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 44
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 12,
+       "column": "12",
+       "row": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "1a2af1c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Request your visit",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "aee34fd",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Book for your <em>group</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "629e1dd",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Fill out the form and we will get back to you to confirm the date, time and rate. You can also call us at <strong>+52 (664) 688 2478</strong>.</p>"
+       },
+       "elements": []
+      },
+      {
+       "id": "2b5559e",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "large",
+        "_css_classes": "mct-zoom mct-mask-reveal"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "12ec06d",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-glass mct-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 52
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "40",
+       "right": "34",
+       "bottom": "40",
+       "left": "34",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "e49c7bf",
+       "elType": "widget",
+       "widgetType": "form",
+       "settings": {
+        "form_name": "Group booking",
+        "form_fields": [
+         {
+          "_id": "039bf2d",
+          "custom_id": "name",
+          "field_type": "text",
+          "field_label": "Contact name",
+          "placeholder": "Full name",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "db006b0",
+          "custom_id": "institution",
+          "field_type": "text",
+          "field_label": "School, agency or company",
+          "placeholder": "",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "f384b82",
+          "custom_id": "email",
+          "field_type": "email",
+          "field_label": "Email",
+          "placeholder": "",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "dde3c93",
+          "custom_id": "phone",
+          "field_type": "tel",
+          "field_label": "Phone / WhatsApp",
+          "placeholder": "",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "f02b374",
+          "custom_id": "date",
+          "field_type": "date",
+          "field_label": "Preferred date",
+          "placeholder": "",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "83d7b1c",
+          "custom_id": "people",
+          "field_type": "number",
+          "field_label": "Number of people",
+          "placeholder": "",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "3b2a093",
+          "custom_id": "message",
+          "field_type": "textarea",
+          "field_label": "Comments",
+          "placeholder": "Ages, preferred time, special needs…",
+          "required": "",
+          "width": "100",
+          "width_mobile": "100"
+         }
+        ],
+        "button_text": "Send request",
+        "button_width": "100",
+        "submit_actions": [
+         "email"
+        ],
+        "email_to": "info@museodeceratijuana.com",
+        "email_subject": "Group visit request - website",
+        "email_content": "[all-fields]",
+        "success_message": "Thank you! We received your request and will contact you shortly.",
+        "show_labels": "yes",
+        "mark_required": "yes",
+        "button_size": "md",
+        "_css_classes": "mct-form"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

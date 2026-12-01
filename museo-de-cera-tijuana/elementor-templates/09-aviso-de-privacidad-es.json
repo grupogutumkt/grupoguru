@@ -1,0 +1,90 @@
+{
+ "version": "0.4",
+ "title": "Aviso de privacidad (ES)",
+ "type": "page",
+ "content": [
+  {
+   "id": "622e3ab",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 6,
+     "column": "6",
+     "row": "6",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "180",
+     "right": "24",
+     "bottom": "30",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "f4f6acf",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Legal",
+      "header_size": "p",
+      "_css_classes": "mct-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "1ff91ee",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Aviso de privacidad",
+      "header_size": "h1",
+      "_css_classes": "mct-title"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "789726d",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "20",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    },
+    "boxed_width": {
+     "unit": "px",
+     "size": 860
+    }
+   },
+   "elements": [
+    {
+     "id": "6f3a6cd",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><strong>Museo de Cera de Tijuana</strong>, con domicilio en Calle 1ª (Artículo 123) #8281, Zona Centro, Tijuana, B.C., C.P. 22000, es responsable del uso y protección de sus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p><h2>Datos que recabamos</h2><p>Nombre, correo electrónico, teléfono, institución y la información que usted nos proporcione voluntariamente a través de los formularios de este sitio.</p><h2>Finalidades</h2><p>Atender solicitudes de información, gestionar reservas de grupos y visitas, y enviar información sobre el museo cuando usted lo autorice.</p><h2>Derechos ARCO</h2><p>Usted puede acceder, rectificar, cancelar u oponerse al uso de sus datos personales enviando una solicitud a <a href='mailto:info@museodeceratijuana.com'>info@museodeceratijuana.com</a>.</p><h2>Cookies</h2><p>Este sitio puede utilizar cookies y tecnologías similares para mejorar la experiencia de navegación y obtener estadísticas de uso. Puede deshabilitarlas desde la configuración de su navegador.</p><h2>Cambios al aviso</h2><p>Cualquier modificación a este aviso de privacidad será publicada en esta página.</p>"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

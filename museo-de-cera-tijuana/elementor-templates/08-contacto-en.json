@@ -1,0 +1,387 @@
+{
+ "version": "0.4",
+ "title": "Contact (EN)",
+ "type": "page",
+ "content": [
+  {
+   "id": "1d54bbc",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero mct-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/fachada-centro-tijuana.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 64
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "190",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "a395698",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Contact",
+      "header_size": "p",
+      "_css_classes": "mct-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "c48e763",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Let's talk about <em>your visit</em>",
+      "header_size": "h1",
+      "_css_classes": "mct-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "afc261d",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Questions about hours, tickets or group visits? Write to us and we will be happy to help.</p>",
+      "_css_classes": "mct-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "7939df0",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "24",
+     "bottom": "110",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "9885004",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 40
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "6521251",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Contact information",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "2ba68ef",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Tijuana <em>Wax Museum</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "a2c8569",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "a6bc612",
+          "text": "Calle 1ª (Artículo 123) #8281, esq. Av. Madero, Zona Centro, Tijuana, B.C. 22000",
+          "selected_icon": {
+           "value": "fas fa-map-marker-alt",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "https://www.google.com/maps/search/?api=1&query=Museo+de+Cera+Tijuana+Calle+1a+8281",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "cd73941",
+          "text": "(664) 688 2478",
+          "selected_icon": {
+           "value": "fas fa-phone",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "tel:+526646882478",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "536c7bc",
+          "text": "info@museodeceratijuana.com",
+          "selected_icon": {
+           "value": "fas fa-envelope",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "mailto:info@museodeceratijuana.com",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "89f3356",
+          "text": "Monday to Sunday · 10:00 am to 6:00 pm",
+          "selected_icon": {
+           "value": "fas fa-clock",
+           "library": "fa-solid"
+          }
+         }
+        ],
+        "space_between": {
+         "unit": "px",
+         "size": 14
+        },
+        "_css_classes": "mct-list"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "1739df3",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-glass mct-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 56
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "40",
+       "right": "34",
+       "bottom": "40",
+       "left": "34",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "cf3cb9a",
+       "elType": "widget",
+       "widgetType": "form",
+       "settings": {
+        "form_name": "Contact",
+        "form_fields": [
+         {
+          "_id": "1d24d14",
+          "custom_id": "name",
+          "field_type": "text",
+          "field_label": "Name",
+          "placeholder": "Your name",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "df07621",
+          "custom_id": "email",
+          "field_type": "email",
+          "field_label": "Email",
+          "placeholder": "you@example.com",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "3b9c346",
+          "custom_id": "phone",
+          "field_type": "tel",
+          "field_label": "Phone",
+          "placeholder": "",
+          "required": "",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "578ff2e",
+          "custom_id": "subject",
+          "field_type": "text",
+          "field_label": "Subject",
+          "placeholder": "",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "16668f5",
+          "custom_id": "message",
+          "field_type": "textarea",
+          "field_label": "Message",
+          "placeholder": "How can we help you?",
+          "required": "true",
+          "width": "100",
+          "width_mobile": "100"
+         }
+        ],
+        "button_text": "Send message",
+        "button_width": "100",
+        "submit_actions": [
+         "email"
+        ],
+        "email_to": "info@museodeceratijuana.com",
+        "email_subject": "New message from the website",
+        "email_content": "[all-fields]",
+        "success_message": "Thanks for reaching out! We will reply shortly.",
+        "show_labels": "yes",
+        "mark_required": "yes",
+        "button_size": "md",
+        "_css_classes": "mct-form"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "9884606",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "css_classes": "mct-reveal",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "79c3db9",
+     "elType": "widget",
+     "widgetType": "google_maps",
+     "settings": {
+      "address": "Museo de Cera de Tijuana, Calle 1a 8281, Zona Centro, 22000 Tijuana, B.C.",
+      "zoom": {
+       "unit": "px",
+       "size": 16
+      },
+      "height": {
+       "unit": "px",
+       "size": 480
+      },
+      "_css_classes": "mct-map"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

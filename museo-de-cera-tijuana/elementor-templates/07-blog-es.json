@@ -1,0 +1,141 @@
+{
+ "version": "0.4",
+ "title": "Blog (ES)",
+ "type": "page",
+ "content": [
+  {
+   "id": "dacd2ef",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero mct-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/taller-escultor-cera.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 64
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "190",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "d422ccd",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Blog",
+      "header_size": "p",
+      "_css_classes": "mct-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "31212bd",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Historias, guías y <em>secretos del museo</em>",
+      "header_size": "h1",
+      "_css_classes": "mct-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "a2e2f5a",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Qué hacer en Tijuana, historia de México, detrás de escena y todo lo que necesitas para tu visita.</p>",
+      "_css_classes": "mct-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f041cdd",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "100",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "dd9c209",
+     "elType": "widget",
+     "widgetType": "posts",
+     "settings": {
+      "_skin": "cards",
+      "cards_columns": "3",
+      "cards_columns_tablet": "2",
+      "cards_columns_mobile": "1",
+      "cards_posts_per_page": 9,
+      "cards_show_excerpt": "yes",
+      "cards_excerpt_length": 22,
+      "cards_meta_data": [
+       "date"
+      ],
+      "cards_show_read_more": "yes",
+      "cards_read_more_text": "Leer artículo »",
+      "cards_show_badge": "yes",
+      "cards_badge_taxonomy": "category",
+      "cards_thumbnail_size_size": "medium_large",
+      "posts_post_type": "post",
+      "cards_item_ratio": {
+       "unit": "px",
+       "size": 0.62
+      },
+      "pagination_type": "numbers_and_prev_next",
+      "pagination_prev_label": "« Anterior",
+      "pagination_next_label": "Siguiente »",
+      "_css_classes": "mct-posts"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

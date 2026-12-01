@@ -1,0 +1,90 @@
+{
+ "version": "0.4",
+ "title": "Privacy policy (EN)",
+ "type": "page",
+ "content": [
+  {
+   "id": "e8a0778",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 6,
+     "column": "6",
+     "row": "6",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "180",
+     "right": "24",
+     "bottom": "30",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "67fd6c8",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Legal",
+      "header_size": "p",
+      "_css_classes": "mct-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "517a58f",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Privacy policy",
+      "header_size": "h1",
+      "_css_classes": "mct-title"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "ba47be0",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "20",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    },
+    "boxed_width": {
+     "unit": "px",
+     "size": 860
+    }
+   },
+   "elements": [
+    {
+     "id": "4ebf352",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><strong>Museo de Cera de Tijuana</strong>, located at Calle 1ª (Artículo 123) #8281, Zona Centro, Tijuana, B.C. 22000, Mexico, is responsible for the use and protection of your personal data in accordance with Mexico's Federal Law on the Protection of Personal Data Held by Private Parties.</p><h2>Data we collect</h2><p>Name, email, phone number, institution and any information you voluntarily provide through the forms on this website.</p><h2>Purposes</h2><p>To answer information requests, manage group bookings and visits, and send information about the museum when you authorize it.</p><h2>Your rights</h2><p>You may access, rectify, cancel or object to the use of your personal data by sending a request to <a href='mailto:info@museodeceratijuana.com'>info@museodeceratijuana.com</a>.</p><h2>Cookies</h2><p>This website may use cookies and similar technologies to improve your browsing experience and obtain usage statistics. You can disable them in your browser settings.</p><h2>Changes</h2><p>Any changes to this privacy policy will be published on this page.</p>"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

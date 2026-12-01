@@ -1,0 +1,327 @@
+{
+ "version": "0.4",
+ "title": "Galería (ES)",
+ "type": "page",
+ "content": [
+  {
+   "id": "87c8a3c",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero mct-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 68
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "190",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "1a253e8",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Galería",
+      "header_size": "p",
+      "_css_classes": "mct-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "f65a0e2",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Un vistazo a la <em>magia de la cera</em>",
+      "header_size": "h1",
+      "_css_classes": "mct-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "2a73cac",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Recorre con la mirada nuestras salas, personajes y rincones antes de vivirlos en persona.</p>",
+      "_css_classes": "mct-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "267f854",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "24",
+     "bottom": "110",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "c5a00f4",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "ead6a54",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Galería de fotos",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "d227c72",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Salas, personajes y <em>escenarios</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "7213a74",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 20
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "4de293a",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "b545068",
+       "elType": "widget",
+       "widgetType": "image-gallery",
+       "settings": {
+        "wp_gallery": [
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/hero-gran-salon.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/hero-prehispanico.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/sala-misiones-baja-california.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/sala-leyendas.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/taller-escultor-cera.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/visita-familiar.jpg"
+         }
+        ],
+        "thumbnail_size": "medium_large",
+        "gallery_columns": "3",
+        "gallery_columns_mobile": "1",
+        "gallery_link": "file",
+        "open_lightbox": "yes",
+        "image_spacing": "custom",
+        "image_spacing_custom": {
+         "unit": "px",
+         "size": 18
+        },
+        "_css_classes": "mct-gallery"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "215bdfa",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-glass mct-center mct-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "60",
+     "right": "30",
+     "bottom": "60",
+     "left": "30",
+     "isLinked": false
+    },
+    "margin": {
+     "unit": "px",
+     "top": "0",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "55b28c7",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Comparte tu visita",
+      "header_size": "p",
+      "align": "center",
+      "_css_classes": "mct-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "ef5bd0c",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Etiquétanos con <em>#MuseoDeCeraTijuana</em>",
+      "header_size": "h2",
+      "align": "center",
+      "_css_classes": "mct-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "2dcbb6b",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Tus fotos con Moctezuma, Pedro Infante o Drácula pueden aparecer en nuestras redes sociales.</p>",
+      "_css_classes": "mct-lead mct-center"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

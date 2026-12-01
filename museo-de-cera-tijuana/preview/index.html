@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Museo de Cera Tijuana</title>
+<meta name="description" content="Vista previa del diseño del sitio del Museo de Cera de Tijuana: slider panorámico 3D, efectos motion y versión bilingüe ES/EN.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,400;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+<link rel="stylesheet" href="assets/css/museo.css">
+<style>
+  /* Solo para la vista previa: emula contenedores de Elementor */
+  :root { color-scheme: dark; }
+  body { margin: 0; }
+  .pv-section { padding: clamp(80px, 11vw, 140px) 0; }
+  .pv-row { display: flex; gap: clamp(30px, 5vw, 64px); align-items: center; }
+  .pv-row > * { flex: 1 1 0; min-width: 0; }
+  .pv-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .pv-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .pv-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 30px 0; }
+  .pv-stats div { text-align: left; }
+  .pv-stats b { display: block; font-family: var(--mct-font-display); color: var(--mct-oro-claro); font-size: clamp(2.2rem, 4vw, 3.6rem); font-weight: 600; line-height: 1; }
+  .pv-stats span { color: var(--mct-cera-2); font-size: .7rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 700; }
+  .pv-head { text-align: center; max-width: 820px; margin: 0 auto 50px; }
+  .pv-head .mct-kicker { justify-content: center; }
+  .pv-head .mct-lead { margin-inline: auto; }
+  .mct-card { color: var(--mct-cera-2); }
+  .mct-card h3 { font-size: 1.5rem; }
+  .mct-feature h3 { font-size: 1.15rem; margin: 18px 0 8px; }
+  .mct-feature svg { width: 38px; height: 38px; fill: var(--mct-oro); }
+  .pv-map { border-radius: var(--mct-radius); overflow: hidden; border: 1px solid var(--mct-linea); min-height: 420px; background: var(--mct-negro-2); }
+  .pv-map iframe { width: 100%; height: 440px; border: 0; filter: grayscale(.6) invert(.92) hue-rotate(180deg) contrast(.9); display: block; }
+  .pv-list { list-style: none; padding: 0; margin: 20px 0 28px; }
+  .pv-list li { display: flex; gap: 14px; margin-bottom: 14px; }
+  .pv-list svg { width: 20px; height: 20px; fill: var(--mct-oro); flex-shrink: 0; margin-top: 4px; }
+  .pv-post { border-radius: var(--mct-radius); overflow: hidden; border: 1px solid var(--mct-linea); background: var(--mct-negro-2); transition: transform .5s var(--mct-ease), border-color .5s; display: block; color: inherit; }
+  .pv-post:hover { transform: translateY(-8px); border-color: var(--mct-oro); color: inherit; }
+  .pv-post img { aspect-ratio: 16/10; object-fit: cover; width: 100%; display: block; }
+  .pv-post div { padding: 22px 24px 26px; }
+  .pv-post small { color: var(--mct-oro); letter-spacing: .2em; text-transform: uppercase; font-weight: 800; font-size: .66rem; }
+  .pv-post h3 { font-size: 1.15rem; margin: 10px 0 8px; }
+  .pv-post p { font-size: .94rem; margin: 0; }
+  .pv-cta { min-height: 72vh; display: grid; place-items: center; text-align: center; background: url(assets/img/fachada-centro-tijuana.jpg) center/cover; }
+  .pv-cta .mct-kicker { justify-content: center; }
+  .pv-cta-inner { position: relative; z-index: 2; padding: 0 var(--mct-gutter); }
+  .pv-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .pv-center .pv-btns { justify-content: center; }
+  .pv-linterna { min-height: 92vh; display: grid; place-items: center; text-align: center; background: url(assets/img/hero-mazmorra-terror.jpg) center/cover; }
+  .pv-linterna .mct-kicker { justify-content: center; }
+  .pv-note { position: fixed; left: 16px; bottom: 16px; z-index: 1001; max-width: 330px; padding: 12px 16px; border-radius: 12px; background: rgba(21,17,13,.92); border: 1px solid var(--mct-linea); font-size: .78rem; line-height: 1.5; color: var(--mct-cera-2); }
+  .pv-note b { color: var(--mct-oro-claro); }
+  .pv-note button { all: unset; cursor: pointer; float: right; color: var(--mct-oro); margin-left: 10px; }
+  @media (max-width: 960px) {
+    .pv-row { flex-direction: column; align-items: stretch; }
+    .pv-grid-3, .pv-grid-4 { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 620px) {
+    .pv-grid-3, .pv-grid-4 { grid-template-columns: 1fr; }
+    .pv-stats { grid-template-columns: 1fr 1fr; }
+    .pv-note { display: none; }
+  }
+</style>
+</head>
+<body class="mct-site">
+
+<header class="mct-header" role="banner">
+  <div class="mct-header__inner">
+    <a class="mct-logo" href="#" rel="home"><img src="assets/img/logo-museo-de-cera-tijuana.png" alt="Museo de Cera de Tijuana" width="235" height="64"></a>
+    <nav class="mct-nav" id="mct-nav">
+      <ul class="menu">
+        <li class="current-menu-item"><a href="#" data-en="Home">Inicio</a></li>
+        <li class="menu-item-has-children"><a href="#museo" data-en="The Museum">El Museo</a>
+          <ul class="sub-menu">
+            <li><a href="#museo" data-en="Our History">Historia</a></li>
+            <li><a href="#por-que" data-en="Why you will love it">¿Por qué te gustará?</a></li>
+            <li><a href="#museo" data-en="The art of wax">El arte de la cera</a></li>
+          </ul>
+        </li>
+        <li class="menu-item-has-children"><a href="#salas" data-en="Exhibits">Salas</a>
+          <ul class="sub-menu">
+            <li><a href="#salas" data-en="Pre-Hispanic Era">Época Prehispánica</a></li>
+            <li><a href="#salas" data-en="Missions &amp; Tijuana History">Misiones e Historia de Tijuana</a></li>
+            <li><a href="#salas" data-en="Legends &amp; Stories">Leyendas e Historias</a></li>
+            <li><a href="#salas" data-en="Heroes of Mexico">Héroes de México</a></li>
+            <li><a href="#salas" data-en="Showbiz Icons">Ídolos del Espectáculo</a></li>
+            <li><a href="#mazmorra" data-en="Horror Dungeon">Mazmorra del Terror</a></li>
+          </ul>
+        </li>
+        <li><a href="#salas" data-en="Gallery">Galería</a></li>
+        <li class="menu-item-has-children"><a href="#visita" data-en="Visit">Visítanos</a>
+          <ul class="sub-menu">
+            <li><a href="#visita" data-en="Hours &amp; Tickets">Horarios y Tarifas</a></li>
+            <li><a href="#visita" data-en="Groups &amp; Schools">Grupos y Escuelas</a></li>
+            <li><a href="#visita" data-en="How to get here">Cómo llegar</a></li>
+            <li><a href="#visita" data-en="FAQ">Preguntas frecuentes</a></li>
+          </ul>
+        </li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#visita" data-en="Contact">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="mct-header__actions">
+      <nav class="mct-lang" aria-label="Idioma"><a href="#" data-lang="es" class="is-current">ES</a><a href="#" data-lang="en">EN</a></nav>
+      <a class="mct-btn" href="#visita" data-en="Tickets">Boletos</a>
+      <button class="mct-burger" type="button" aria-controls="mct-nav" aria-expanded="false" aria-label="Abrir menú"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+
+<!-- ============ SLIDER PANORÁMICO 3D (widget Elementor: Slider Panorámico 3D) ============ -->
+<section class="mct-hero" data-delay="7000" aria-roledescription="carousel" aria-label="Salas destacadas">
+  <div class="swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide">
+        <div class="mct-hero__depth"><div class="mct-hero__bg" style="background-image:url('assets/img/hero-gran-salon.jpg')"></div></div>
+        <div class="mct-hero__shade"></div>
+        <div class="mct-hero__content"><div class="mct-hero__content-inner">
+          <p class="mct-kicker mct-hero__kicker mct-anim" data-en="Since 1993 · Downtown Tijuana">Desde 1993 · Centro de Tijuana</p>
+          <h1 class="mct-hero__title" data-en="Tijuana <em>Wax Museum</em>">Museo de Cera de <em>Tijuana</em></h1>
+          <p class="mct-hero__text mct-anim" data-en="More than 80 wax figures of heroes, legends and movie stars await you at the second most important wax museum in Latin America.">Más de 80 figuras de cera de héroes, leyendas y estrellas del cine te esperan en el segundo museo de cera más importante de Latinoamérica.</p>
+          <div class="mct-hero__ctas mct-anim"><a class="mct-btn" href="#visita" data-en="Plan your visit">Planea tu visita</a><a class="mct-btn mct-btn--ghost" href="#salas" data-en="Explore the halls">Explora las salas</a></div>
+        </div></div>
+      </div>
+      <div class="swiper-slide">
+        <div class="mct-hero__depth"><div class="mct-hero__bg" style="background-image:url('assets/img/hero-prehispanico.jpg');background-position:left center"></div></div>
+        <div class="mct-hero__shade"></div>
+        <div class="mct-hero__content"><div class="mct-hero__content-inner">
+          <p class="mct-kicker mct-hero__kicker mct-anim" data-en="Hall 01 · Pre-Hispanic Era">Sala 01 · Época Prehispánica</p>
+          <h2 class="mct-hero__title" data-en="The splendor of <em>Tenochtitlan</em>">El esplendor de <em>Tenochtitlan</em></h2>
+          <p class="mct-hero__text mct-anim" data-en="Travel to the heart of ancient Mexico and look Moctezuma in the eye, among feathered headdresses, jade and legendary temples.">Viaja al corazón del México antiguo y mira a los ojos a Moctezuma, entre penachos, jade y templos legendarios.</p>
+          <div class="mct-hero__ctas mct-anim"><a class="mct-btn" href="#salas" data-en="Discover the hall">Descubre la sala</a></div>
+        </div></div>
+      </div>
+      <div class="swiper-slide">
+        <div class="mct-hero__depth"><div class="mct-hero__bg" style="background-image:url('assets/img/hero-heroes-de-mexico.jpg')"></div></div>
+        <div class="mct-hero__shade"></div>
+        <div class="mct-hero__content"><div class="mct-hero__content-inner">
+          <p class="mct-kicker mct-hero__kicker mct-anim" data-en="Hall 04 · Heroes of Mexico">Sala 04 · Héroes de México</p>
+          <h2 class="mct-hero__title" data-en="Heroes who forged <em>a nation</em>">Héroes que forjaron <em>una nación</em></h2>
+          <p class="mct-hero__text mct-anim" data-en="Hidalgo, Zapata and the protagonists of Independence and the Revolution, recreated with breathtaking realism.">Hidalgo, Zapata y los protagonistas de la Independencia y la Revolución, recreados con un realismo que impresiona.</p>
+          <div class="mct-hero__ctas mct-anim"><a class="mct-btn" href="#salas" data-en="Meet the heroes">Conoce a los héroes</a></div>
+        </div></div>
+      </div>
+      <div class="swiper-slide">
+        <div class="mct-hero__depth"><div class="mct-hero__bg" style="background-image:url('assets/img/sala-idolos-espectaculo.jpg')"></div></div>
+        <div class="mct-hero__shade"></div>
+        <div class="mct-hero__content"><div class="mct-hero__content-inner">
+          <p class="mct-kicker mct-hero__kicker mct-anim" data-en="Hall 05 · Showbiz Icons">Sala 05 · Ídolos del Espectáculo</p>
+          <h2 class="mct-hero__title" data-en="Stars that <em>never fade</em>">Estrellas que <em>nunca se apagan</em></h2>
+          <p class="mct-hero__text mct-anim" data-en="Cantinflas, Pedro Infante, Marilyn Monroe and Elvis Presley: pose next to film and music legends.">Cantinflas, Pedro Infante, Marilyn Monroe y Elvis Presley: posa junto a las leyendas del cine y la música.</p>
+          <div class="mct-hero__ctas mct-anim"><a class="mct-btn" href="#salas" data-en="See the hall">Ver la sala</a></div>
+        </div></div>
+      </div>
+      <div class="swiper-slide">
+        <div class="mct-hero__depth"><div class="mct-hero__bg" style="background-image:url('assets/img/hero-mazmorra-terror.jpg')"></div></div>
+        <div class="mct-hero__shade"></div>
+        <div class="mct-hero__content"><div class="mct-hero__content-inner">
+          <p class="mct-kicker mct-hero__kicker mct-anim" data-en="Hall 06 · For the brave only">Sala 06 · Solo para valientes</p>
+          <h2 class="mct-hero__title" data-en="Do you dare to enter <em>the dungeon</em>?">¿Te atreves a entrar a <em>la mazmorra</em>?</h2>
+          <p class="mct-hero__text mct-anim" data-en="In near darkness, Dracula, Freddy Krueger and the Wolf Man are waiting. Your courage is about to be tested.">Casi a oscuras te esperan Drácula, Freddy Krueger y el Hombre Lobo. Tu valor está a punto de ponerse a prueba.</p>
+          <div class="mct-hero__ctas mct-anim"><a class="mct-btn mct-btn--red" href="#mazmorra" data-en="Enter if you dare">Entra si te atreves</a></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+  <canvas class="mct-hero__particles" aria-hidden="true"></canvas>
+  <div class="mct-hero__ui">
+    <div class="mct-hero__count"><b>01</b> / 05</div>
+    <div class="mct-hero__progress"><i></i></div>
+    <div class="mct-hero__arrows">
+      <button class="mct-hero__arrow mct-hero__arrow--prev" type="button" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="mct-hero__arrow mct-hero__arrow--next" type="button" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="mct-hero__thumbs">
+      <button class="mct-hero__thumb" type="button" style="background-image:url('assets/img/hero-gran-salon.jpg')"><span data-en="The museum">El museo</span></button>
+      <button class="mct-hero__thumb" type="button" style="background-image:url('assets/img/hero-prehispanico.jpg')"><span data-en="Pre-Hispanic">Prehispánico</span></button>
+      <button class="mct-hero__thumb" type="button" style="background-image:url('assets/img/hero-heroes-de-mexico.jpg')"><span data-en="Heroes">Héroes</span></button>
+      <button class="mct-hero__thumb" type="button" style="background-image:url('assets/img/sala-idolos-espectaculo.jpg')"><span data-en="Showbiz">Espectáculo</span></button>
+      <button class="mct-hero__thumb" type="button" style="background-image:url('assets/img/hero-mazmorra-terror.jpg')"><span data-en="Horror">Terror</span></button>
+    </div>
+  </div>
+  <div class="mct-hero__scroll" aria-hidden="true" data-en="Scroll to explore">Desliza para explorar</div>
+</section>
+
+<div class="mct-marquee" aria-hidden="true"><div class="mct-marquee__track">
+  <span class="mct-marquee__item">Moctezuma</span><span class="mct-marquee__item">Miguel Hidalgo</span><span class="mct-marquee__item">Emiliano Zapata</span><span class="mct-marquee__item">J.F. Kennedy</span><span class="mct-marquee__item">Gandhi</span><span class="mct-marquee__item">Juan Pablo II</span><span class="mct-marquee__item">Cantinflas</span><span class="mct-marquee__item">Marilyn Monroe</span><span class="mct-marquee__item">Pedro Infante</span><span class="mct-marquee__item">Elvis Presley</span><span class="mct-marquee__item">Drácula</span><span class="mct-marquee__item">Freddy Krueger</span>
+</div></div>
+
+<!-- ============ INTRO ============ -->
+<section class="pv-section" id="museo">
+  <div class="mct-container pv-row">
+    <div class="mct-zoom mct-mask-reveal"><img src="assets/img/visita-familiar.jpg" alt="Familia tomándose una selfie con una figura de cera en el Museo de Cera de Tijuana" loading="lazy" width="1024" height="579"></div>
+    <div class="mct-reveal-right">
+      <p class="mct-kicker" data-en="Tijuana Wax Museum">Museo de Cera de Tijuana</p>
+      <h2 data-en="The second most important wax museum in <em>Latin America</em>">El segundo museo de cera más importante de <em>Latinoamérica</em></h2>
+      <p data-en="Opened in <strong>1993</strong>, the <strong>Tijuana Wax Museum</strong> brings together more than <strong>80 replicas</strong> of historical figures, artists and film and television legends. A tour where the history of Mexico and the world can be seen face to face.">Inaugurado en <strong>1993</strong>, el <strong>Museo de Cera de Tijuana</strong> reúne más de <strong>80 réplicas</strong> de personajes históricos, artistas y leyendas del cine y la televisión. Un recorrido donde la historia de México y del mundo se puede mirar de frente.</p>
+      <div class="pv-stats">
+        <div><b data-count="1993">1993</b><span data-en="Opening year">Año de apertura</span></div>
+        <div><b data-count="80" data-suffix="+">80+</b><span data-en="Wax figures">Figuras de cera</span></div>
+        <div><b data-count="10">10</b><span data-en="Halls">Salas</span></div>
+        <div><b data-count="4">4</b><span data-en="Themed areas">Áreas temáticas</span></div>
+      </div>
+      <a class="mct-btn" href="#por-que" data-en="Discover our story">Conoce nuestra historia</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SALAS: tarjetas 3D ============ -->
+<section class="pv-section" id="salas" style="padding-top:20px">
+  <div class="mct-container">
+    <div class="pv-head mct-reveal">
+      <p class="mct-kicker" data-en="The tour">Recorrido</p>
+      <h2 data-en="Four worlds, <em>ten halls</em>">Cuatro mundos, <em>diez salas</em></h2>
+      <p class="mct-lead" data-en="Pre-Hispanic Mexico, Baja California missions, legends and stories and heroes of Mexico, plus showbiz icons and a corner made for chills.">Época prehispánica, misiones de Baja California, leyendas e historias y héroes de México, más los ídolos del espectáculo y un rincón para pasar miedo.</p>
+    </div>
+    <div class="pv-grid-3 mct-stagger">
+      <a class="mct-card mct-tilt" href="#salas" style="background-image:url('assets/img/hero-prehispanico.jpg')"><span class="mct-card__num" data-en="HALL 01">SALA 01</span><h3 data-en="Pre-Hispanic Era">Época Prehispánica</h3><p data-en="The splendor of Tenochtitlan and the civilizations that gave birth to Mexico, face to face with Moctezuma.">El esplendor de Tenochtitlan y las civilizaciones que dieron origen a México, frente a frente con Moctezuma.</p></a>
+      <a class="mct-card mct-tilt" href="#salas" style="background-image:url('assets/img/sala-misiones-baja-california.jpg')"><span class="mct-card__num" data-en="HALL 02">SALA 02</span><h3 data-en="Missions &amp; Tijuana History">Misiones e Historia de Tijuana</h3><p data-en="The missionary period of Baja California and the evolution of our border city.">El periodo misionero de Baja California y la evolución de nuestra ciudad fronteriza.</p></a>
+      <a class="mct-card mct-tilt" href="#salas" style="background-image:url('assets/img/sala-leyendas.jpg')"><span class="mct-card__num" data-en="HALL 03">SALA 03</span><h3 data-en="Legends &amp; Stories">Leyendas e Historias</h3><p data-en="Tales from our collective memory and people who changed the world: J.F. Kennedy, Gandhi and John Paul II.">Relatos de la memoria colectiva y personajes que cambiaron el mundo: J.F. Kennedy, Gandhi y Juan Pablo II.</p></a>
+      <a class="mct-card mct-tilt" href="#salas" style="background-image:url('assets/img/hero-heroes-de-mexico.jpg')"><span class="mct-card__num" data-en="HALL 04">SALA 04</span><h3 data-en="Heroes of Mexico">Héroes de México</h3><p data-en="Miguel Hidalgo, Emiliano Zapata and those who forged the nation.">Miguel Hidalgo, Emiliano Zapata y quienes forjaron la nación.</p></a>
+      <a class="mct-card mct-tilt" href="#salas" style="background-image:url('assets/img/sala-idolos-espectaculo.jpg')"><span class="mct-card__num" data-en="HALL 05">SALA 05</span><h3 data-en="Showbiz Icons">Ídolos del Espectáculo</h3><p data-en="Cantinflas, Pedro Infante, Marilyn Monroe and Elvis Presley.">Cantinflas, Pedro Infante, Marilyn Monroe y Elvis Presley.</p></a>
+      <a class="mct-card mct-tilt" href="#mazmorra" style="background-image:url('assets/img/hero-mazmorra-terror.jpg')"><span class="mct-card__num" data-en="HALL 06">SALA 06</span><h3 data-en="Horror Dungeon">Mazmorra del Terror</h3><p data-en="Dracula, Freddy Krueger and the Wolf Man. For the brave only.">Drácula, Freddy Krueger y el Hombre Lobo. Solo para valientes.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAZMORRA: efecto linterna ============ -->
+<section class="mct-linterna pv-linterna" id="mazmorra">
+  <div class="mct-linterna__content mct-container">
+    <p class="mct-kicker mct-flicker" data-en="For the brave only">Solo para valientes</p>
+    <h2 class="mct-flicker" data-en="The Horror <em>Dungeon</em>">La Mazmorra del <em>Terror</em></h2>
+    <p class="mct-lead" style="margin:0 auto 30px" data-en="In an almost pitch-dark dungeon hide the classic horror characters: Dracula, Freddy Krueger and the Wolf Man. Move your flashlight… if you dare.">En una mazmorra casi a oscuras se esconden los personajes clásicos del terror: Drácula, Freddy Krueger y el Hombre Lobo. Mueve tu linterna… si te atreves.</p>
+    <a class="mct-btn mct-btn--red" href="#visita" data-en="Enter if you dare">Entra si te atreves</a>
+  </div>
+</section>
+
+<!-- ============ POR QUÉ ============ -->
+<section class="pv-section" id="por-que">
+  <div class="mct-container">
+    <div class="pv-head mct-reveal">
+      <p class="mct-kicker" data-en="Why you will love it">¿Por qué te gustará?</p>
+      <h2 data-en="An experience that <em>stays with you</em>">Una experiencia que <em>se queda contigo</em></h2>
+    </div>
+    <div class="pv-grid-4 mct-stagger">
+      <div class="mct-glass mct-feature"><svg viewBox="0 0 24 24"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 2c-2.3 0-7 1.2-7 3.5V19h14v-2.5C15 14.2 10.3 13 8 13Zm8 0h-1a4.5 4.5 0 0 1 2 3.5V19h6v-2.5c0-2.3-4.7-3.5-7-3.5Z"/></svg><h3 data-en="Family fun">Diversión en familia</h3><p data-en="Kids and adults play at spotting each figure's resemblance to its model.">Niños y adultos juegan a descubrir el parecido de cada figura con su modelo.</p></div>
+      <div class="mct-glass mct-feature"><svg viewBox="0 0 24 24"><path d="M12 2 2 7v2h20V7L12 2ZM4 11v7h3v-7H4Zm6 0v7h4v-7h-4Zm7 0v7h3v-7h-3ZM2 20v2h20v-2H2Z"/></svg><h3 data-en="History in 3D">Historia en 3D</h3><p data-en="From pre-Hispanic Mexico to the Revolution: learn by looking the protagonists in the eye.">Del México prehispánico a la Revolución: aprende mirando a los protagonistas a los ojos.</p></div>
+      <div class="mct-glass mct-feature"><svg viewBox="0 0 24 24"><path d="M9 3 7.2 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9Zm3 15a5 5 0 1 1 0-10 5 5 0 0 1 0 10Zm0-2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg><h3 data-en="Unforgettable photos">Fotos inolvidables</h3><p data-en="Pose with heroes, stars and monsters. Your social feed will thank you.">Posa junto a héroes, estrellas y monstruos. Tus redes sociales te lo agradecerán.</p></div>
+      <div class="mct-glass mct-feature"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><h3 data-en="In the heart of Downtown">En el corazón del Centro</h3><p data-en="A few blocks from Avenida Revolución, perfect to combine with food and shopping.">A unas cuadras de la Avenida Revolución, ideal para combinar con comida y compras.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISITA + MAPA ============ -->
+<section class="pv-section" id="visita" style="padding-top:20px">
+  <div class="mct-container pv-row">
+    <div class="mct-reveal-left">
+      <p class="mct-kicker" data-en="Plan your visit">Planea tu visita</p>
+      <h2 data-en="See you in <em>Downtown Tijuana</em>">Te esperamos en la <em>Zona Centro</em></h2>
+      <ul class="pv-list">
+        <li><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg><span>Calle 1ª (Artículo 123) #8281, esq. Av. Madero, Zona Centro, Tijuana, B.C. 22000</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3Z"/></svg><span data-en="Monday to Sunday · 10:00 am to 6:00 pm">Lunes a domingo · 10:00 a 18:00 h</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1l-2.2 2.2Z"/></svg><a href="tel:+526646882478">(664) 688 2478</a></li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg><a href="mailto:info@museodeceratijuana.com">info@museodeceratijuana.com</a></li>
+      </ul>
+      <div class="pv-btns"><a class="mct-btn" href="#visita" data-en="Hours &amp; tickets">Horarios y tarifas</a><a class="mct-btn mct-btn--ghost" href="#visita" data-en="Groups &amp; schools">Grupos y escuelas</a></div>
+    </div>
+    <div class="pv-map mct-reveal-right"><iframe title="Mapa" loading="lazy" src="https://maps.google.com/maps?q=Museo%20de%20Cera%20de%20Tijuana%2C%20Calle%201a%208281%2C%20Zona%20Centro%2C%20Tijuana&t=m&z=16&output=embed&iwloc=near"></iframe></div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section class="pv-section" id="blog" style="padding-top:20px">
+  <div class="mct-container">
+    <div class="pv-head mct-reveal">
+      <p class="mct-kicker">Blog</p>
+      <h2 data-en="Stories, guides and <em>museum secrets</em>">Historias, guías y <em>secretos del museo</em></h2>
+    </div>
+    <div class="pv-grid-3 mct-stagger">
+      <a class="pv-post" href="#"><img src="assets/img/visita-familiar.jpg" alt="" loading="lazy"><div><small data-en="Travel guides">Guías de viaje</small><h3 data-en="Things to Do in Tijuana: 10 Reasons to Visit the Wax Museum">Qué hacer en Tijuana: 10 razones para visitar el Museo de Cera</h3><p data-en="Start with a Downtown classic: 80+ wax figures, ten themed halls and a dungeon that will test your courage.">Empieza por un clásico del Centro: más de 80 figuras, diez salas y una mazmorra que pondrá a prueba tu valor.</p></div></a>
+      <a class="pv-post" href="#"><img src="assets/img/taller-escultor-cera.jpg" alt="" loading="lazy"><div><small data-en="Behind the scenes">Detrás de escena</small><h3 data-en="How Is a Wax Figure Made? The Art Behind Every Replica">¿Cómo se hace una figura de cera? El arte detrás de cada réplica</h3><p data-en="Sculpting, molds, wax and hair inserted strand by strand.">Escultura, moldes, cera y cabello colocado hebra por hebra.</p></div></a>
+      <a class="pv-post" href="#"><img src="assets/img/hero-mazmorra-terror.jpg" alt="" loading="lazy"><div><small data-en="Our exhibits">Nuestras salas</small><h3 data-en="The Horror Dungeon: Dracula, Freddy Krueger and the Wolf Man Await">La Mazmorra del Terror: Drácula, Freddy Krueger y el Hombre Lobo te esperan</h3><p data-en="Cinema's most famous monsters await in the museum's most chilling corner.">Los monstruos más famosos del cine te esperan en el rincón más escalofriante.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="mct-page-hero pv-cta">
+  <div class="pv-cta-inner mct-reveal-3d pv-center">
+    <p class="mct-kicker" data-en="See you Downtown">Te esperamos en el Centro</p>
+    <h2 style="max-width:18ch;margin:0 auto 18px" data-en="Your next great story starts <em>in Downtown Tijuana</em>">Tu próxima gran historia empieza <em>en el Centro de Tijuana</em></h2>
+    <p class="mct-lead" style="margin:0 auto 30px" data-en="More than 80 figures, ten halls and a dungeon that will test you.">Más de 80 figuras, diez salas y una mazmorra que te pondrá a prueba.</p>
+    <div class="pv-btns"><a class="mct-btn" href="#visita" data-en="Plan your visit">Planea tu visita</a><a class="mct-btn mct-btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Museo+de+Cera+Tijuana+Calle+1a+8281" target="_blank" rel="noopener" data-en="Get directions">Cómo llegar</a></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="mct-footer" role="contentinfo">
+  <div class="mct-container">
+    <div class="mct-footer__grid">
+      <div>
+        <a class="mct-logo" href="#"><img src="assets/img/logo-museo-de-cera-tijuana.png" alt="Museo de Cera de Tijuana" width="235" height="64"></a>
+        <p style="margin-top:20px;max-width:36ch" data-en="Since 1993, the second most important wax museum in Latin America. More than 80 wax figures in the heart of Downtown Tijuana.">Desde 1993, el segundo museo de cera más importante de Latinoamérica. Más de 80 figuras de cera en el corazón del Centro de Tijuana.</p>
+      </div>
+      <div>
+        <h4 data-en="Explore">Explora</h4>
+        <ul><li><a href="#museo" data-en="History">Historia</a></li><li><a href="#salas" data-en="Exhibits">Salas</a></li><li><a href="#salas" data-en="Gallery">Galería</a></li><li><a href="#visita" data-en="Visit">Visítanos</a></li><li><a href="#visita" data-en="Groups &amp; schools">Grupos y escuelas</a></li><li><a href="#blog">Blog</a></li></ul>
+      </div>
+      <div>
+        <h4 data-en="Opening hours">Horario</h4>
+        <p data-en="Monday to Sunday · 10:00 am to 6:00 pm">Lunes a domingo · 10:00 a 18:00 h</p>
+        <p><a href="#visita" data-en="See ticket prices →">Ver tarifas →</a></p>
+      </div>
+      <div>
+        <h4 data-en="Visit us">Visítanos</h4>
+        <ul><li>Calle 1ª #8281, esq. Av. Madero, Zona Centro, Tijuana, B.C. 22000</li><li><a href="tel:+526646882478">(664) 688 2478</a></li><li><a href="mailto:info@museodeceratijuana.com">info@museodeceratijuana.com</a></li></ul>
+      </div>
+    </div>
+    <div class="mct-footer__giant" aria-hidden="true">Museo de Cera</div>
+    <div class="mct-footer__bottom"><span data-en="© 2026 Tijuana Wax Museum. All rights reserved.">© 2026 Museo de Cera de Tijuana. Todos los derechos reservados.</span><span><a href="#" data-en="Privacy policy">Aviso de privacidad</a></span></div>
+  </div>
+</footer>
+
+<a class="mct-float-cta" href="#visita"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v4a2 2 0 1 1 0 4v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 1 1 0-4Z"/></svg><span data-en="Plan your visit">Planea tu visita</span></a>
+
+<div class="pv-note" id="pv-note"><button type="button" aria-label="Cerrar" onclick="this.parentNode.remove()">✕</button><b>Vista previa del diseño.</b> <span data-en="Images are AI illustrations (Magnific); replace them with real museum photos before launch. Prices and hours: please confirm.">Las imágenes son ilustraciones con IA (Magnific); sustitúyelas por fotos reales del museo antes de publicar. Confirma precios y horarios.</span></div>
+
+<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="assets/js/museo.js"></script>
+<script>
+/* Solo vista previa: cambio de idioma ES/EN y contadores. En WordPress esto lo hace Polylang. */
+(function () {
+  var nodes = document.querySelectorAll('[data-en]');
+  nodes.forEach(function (n) { n.setAttribute('data-es', n.innerHTML); });
+  function setLang(l) {
+    try { localStorage.setItem('mct-lang', l); } catch (e) {}
+    document.documentElement.lang = l;
+    nodes.forEach(function (n) {
+      n.innerHTML = n.getAttribute(l === 'en' ? 'data-en' : 'data-es');
+      if (n.classList.contains('mct-hero__title')) { delete n.dataset.mctSplit; }
+    });
+    resplit();
+    document.querySelectorAll('.mct-lang a').forEach(function (a) { a.classList.toggle('is-current', a.dataset.lang === l); });
+  }
+  function resplit() {
+    document.querySelectorAll('.mct-hero__title').forEach(function (el) {
+      if (el.dataset.mctSplit) return;
+      el.dataset.mctSplit = '1';
+      var i = 0;
+      (function walk(node) {
+        Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+          if (c.nodeType === 3) {
+            var f = document.createDocumentFragment();
+            c.textContent.split(/(\s+)/).forEach(function (w) {
+              if (!w) return;
+              if (/^\s+$/.test(w)) { f.appendChild(document.createTextNode(' ')); return; }
+              var s = document.createElement('span'); s.style.display = 'inline-block'; s.style.whiteSpace = 'nowrap';
+              Array.prototype.forEach.call(w, function (ch) { var x = document.createElement('span'); x.className = 'mct-char'; x.textContent = ch; x.style.transitionDelay = (0.25 + (i++) * 0.028).toFixed(3) + 's'; s.appendChild(x); });
+              f.appendChild(s);
+            });
+            c.parentNode.replaceChild(f, c);
+          } else if (c.nodeType === 1) walk(c);
+        });
+      })(el);
+    });
+  }
+  document.querySelectorAll('.mct-lang a').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); setLang(a.dataset.lang); });
+  });
+  var saved = null; try { saved = localStorage.getItem('mct-lang'); } catch (e) {}
+  if (saved === 'en') setLang('en');
+
+  // Contadores animados
+  var io = new IntersectionObserver(function (en) {
+    en.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      var el = e.target, end = +el.dataset.count, suf = el.dataset.suffix || '', t0 = performance.now();
+      (function f(t) { var p = Math.min(1, (t - t0) / 2000); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suf; if (p < 1) requestAnimationFrame(f); })(t0);
+    });
+  }, { threshold: .5 });
+  document.querySelectorAll('[data-count]').forEach(function (c) { io.observe(c); });
+})();
+</script>
+</body>
+</html>

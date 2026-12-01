@@ -1,0 +1,2095 @@
+{
+ "version": "0.4",
+ "title": "Inicio (ES)",
+ "type": "page",
+ "content": [
+  {
+   "id": "bff2107",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "fd4fd3d",
+     "elType": "widget",
+     "widgetType": "mct-slider-3d",
+     "settings": {
+      "slides": [
+       {
+        "_id": "1cbd315",
+        "image": {
+         "url": "https://mct-assets.local/img/hero-gran-salon.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "El museo",
+        "kicker": "Desde 1993 · Centro de Tijuana",
+        "title": "Museo de Cera de <em>Tijuana</em>",
+        "text": "Más de 80 figuras de cera de héroes, leyendas y estrellas del cine te esperan en el segundo museo de cera más importante de Latinoamérica.",
+        "btn_text": "Planea tu visita",
+        "btn_link": {
+         "url": "/visita/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "Explora las salas",
+        "btn2_link": {
+         "url": "/salas/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       },
+       {
+        "_id": "c9ae7ef",
+        "image": {
+         "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Prehispánico",
+        "kicker": "Sala 01 · Época Prehispánica",
+        "title": "El esplendor de <em>Tenochtitlan</em>",
+        "text": "Viaja al corazón del México antiguo y mira a los ojos a Moctezuma, entre penachos, jade y templos legendarios.",
+        "btn_text": "Descubre la sala",
+        "btn_link": {
+         "url": "/salas/#prehispanica",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "",
+        "btn2_link": {
+         "url": "",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "left center"
+       },
+       {
+        "_id": "afb4d15",
+        "image": {
+         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Héroes",
+        "kicker": "Sala 04 · Héroes de México",
+        "title": "Héroes que forjaron <em>una nación</em>",
+        "text": "Hidalgo, Zapata y los protagonistas de la Independencia y la Revolución, recreados con un realismo que impresiona.",
+        "btn_text": "Conoce a los héroes",
+        "btn_link": {
+         "url": "/salas/#heroes",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "",
+        "btn2_link": {
+         "url": "",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       },
+       {
+        "_id": "2e026d2",
+        "image": {
+         "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Espectáculo",
+        "kicker": "Sala 05 · Ídolos del Espectáculo",
+        "title": "Estrellas que <em>nunca se apagan</em>",
+        "text": "Cantinflas, Pedro Infante, Marilyn Monroe y Elvis Presley: posa junto a las leyendas del cine y la música.",
+        "btn_text": "Ver la sala",
+        "btn_link": {
+         "url": "/salas/#espectaculo",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "",
+        "btn2_link": {
+         "url": "",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       },
+       {
+        "_id": "9de7402",
+        "image": {
+         "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Terror",
+        "kicker": "Sala 06 · Solo para valientes",
+        "title": "¿Te atreves a entrar a <em>la mazmorra</em>?",
+        "text": "Casi a oscuras te esperan Drácula, Freddy Krueger y el Hombre Lobo. Tu valor está a punto de ponerse a prueba.",
+        "btn_text": "Entra si te atreves",
+        "btn_link": {
+         "url": "/salas/#mazmorra",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "",
+        "btn2_link": {
+         "url": "",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       }
+      ],
+      "delay": 7000,
+      "show_thumbs": "yes",
+      "show_particles": "yes",
+      "title_tag": "h1",
+      "scroll_label": "Desliza para explorar"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "eafe7b3",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "de295ed",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[mct_marquee]"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "8fe7ebd",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "css_classes": "mct-section",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "130",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "86a8aee",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "f61cf68",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/visita-familiar.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "large",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "mct-zoom mct-mask-reveal"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "cef9d81",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e5dfcbf",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Museo de Cera de Tijuana",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "12cf0f5",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "El segundo museo de cera más importante de <em>Latinoamérica</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "3bd55c2",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Inaugurado en <strong>1993</strong>, el <strong>Museo de Cera de Tijuana</strong> reúne más de <strong>80 réplicas</strong> de personajes históricos, artistas y leyendas del cine y la televisión. Un recorrido donde la historia de México y del mundo se puede mirar de frente.</p><p>Es un museo en el que tanto niños como mayores se divierten buscando el parecido de las figuras con sus modelos, o viendo representaciones en tres dimensiones de los habitantes del pasado.</p>"
+       },
+       "elements": []
+      },
+      {
+       "id": "ccc3a3a",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_wrap": "wrap",
+        "css_classes": "mct-stats",
+        "flex_gap": {
+         "unit": "px",
+         "size": 20,
+         "column": "20",
+         "row": "20",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "5580e26",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 1993,
+          "suffix": "",
+          "title": "Año de apertura",
+          "thousand_separator": "",
+          "duration": 2200
+         },
+         "elements": []
+        },
+        {
+         "id": "aa833b6",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 80,
+          "suffix": "+",
+          "title": "Figuras de cera",
+          "thousand_separator": "",
+          "duration": 2200
+         },
+         "elements": []
+        },
+        {
+         "id": "b362517",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 10,
+          "suffix": "",
+          "title": "Salas",
+          "thousand_separator": "",
+          "duration": 2200
+         },
+         "elements": []
+        },
+        {
+         "id": "4f068b7",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 4,
+          "suffix": "",
+          "title": "Áreas temáticas",
+          "thousand_separator": "",
+          "duration": 2200
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "b532844",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Conoce nuestra historia",
+        "link": {
+         "url": "/historia/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "mct-btn"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "83ce007",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "03ff8fe",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "8d883e3",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Recorrido",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "9f235fe",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Cuatro mundos, <em>diez salas</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "e0c3265",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Época prehispánica, misiones de Baja California, leyendas e historias y héroes de México, más los ídolos del espectáculo y un rincón para pasar miedo.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "6102405",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 30
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "0c3d4ab",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "mct-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 24,
+       "column": "24",
+       "row": "24",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "37f3907",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/salas/#prehispanica",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "770e244",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>SALA 01</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "24d131f",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Época Prehispánica",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "4b48430",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>El esplendor de Tenochtitlan, los grandes tlatoanis y las civilizaciones que dieron origen a México, frente a frente con Moctezuma.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "e48c683",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/sala-misiones-baja-california.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/salas/#misiones",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "108ebad",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>SALA 02</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "a541ea4",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Misiones e Historia de Tijuana",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "633f4da",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>El periodo misionero de Baja California y la evolución de nuestra ciudad fronteriza, de las misiones a la Tijuana de hoy.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "5bbb094",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/sala-leyendas.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/salas/#leyendas",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "82576ab",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>SALA 03</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "3de0ac9",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Leyendas e Historias",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "c4b7a5f",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Relatos que viven en la memoria colectiva y personajes que cambiaron el mundo: J.F. Kennedy, Gandhi y Juan Pablo II.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "07935cb",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/salas/#heroes",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "f6ceb7c",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>SALA 04</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "fdcc179",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Héroes de México",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "c71e09a",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Los protagonistas de la Independencia y la Revolución: Miguel Hidalgo, Emiliano Zapata y quienes forjaron la nación.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "1e627de",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/salas/#espectaculo",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "b84df65",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>SALA 05</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "be0c0ea",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Ídolos del Espectáculo",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "3c120ff",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Cantinflas, Pedro Infante, Marilyn Monroe y Elvis Presley: estrellas del cine y la música que nunca se apagan.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "fd6d9d5",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/salas/#mazmorra",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "db98c12",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>SALA 06</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "b6938fd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Mazmorra del Terror",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "7f478da",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Casi a oscuras te esperan Drácula, Freddy Krueger y el Hombre Lobo. Solo para valientes.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "ad79ce1",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "padding": {
+       "unit": "px",
+       "top": "30",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "979f5b7",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Ver todas las salas",
+        "link": {
+         "url": "/salas/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "align": "center",
+        "_css_classes": "mct-btn mct-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "e964e32",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-linterna",
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "min_height": {
+     "unit": "vh",
+     "size": 92
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "0872524",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "mct-linterna__content mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "f231f73",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<p class='mct-kicker mct-flicker'>Solo para valientes</p>"
+       },
+       "elements": []
+      },
+      {
+       "id": "63d511f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "La Mazmorra del <em>Terror</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title mct-flicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "2d11973",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>En una mazmorra casi a oscuras se esconden los personajes clásicos del terror: Drácula, Freddy Krueger y el Hombre Lobo. Mueve tu linterna… si te atreves.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      },
+      {
+       "id": "c60dd07",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Entra si te atreves",
+        "link": {
+         "url": "/salas/#mazmorra",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "align": "center",
+        "_css_classes": "mct-btn mct-btn--red"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "caaa13d",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "130",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "b4bcb55",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "d95c725",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "¿Por qué te gustará?",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "0408a07",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Una experiencia que <em>se queda contigo</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "e2673f3",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 20
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "bde1159",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "mct-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 24,
+       "column": "24",
+       "row": "24",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "4cd411e",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-users",
+         "library": "fa-solid"
+        },
+        "title_text": "Diversión en familia",
+        "description_text": "Niños y adultos juegan a descubrir el parecido de cada figura con su modelo.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature",
+        "_flex_size": "custom",
+        "_element_custom_width": {
+         "unit": "%",
+         "size": 23
+        },
+        "_element_width": "initial",
+        "_element_custom_width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "_element_custom_width_mobile": {
+         "unit": "%",
+         "size": 100
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "54620dc",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-landmark",
+         "library": "fa-solid"
+        },
+        "title_text": "Historia en 3D",
+        "description_text": "Del México prehispánico a la Revolución: aprende mirando a los protagonistas a los ojos.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature",
+        "_flex_size": "custom",
+        "_element_custom_width": {
+         "unit": "%",
+         "size": 23
+        },
+        "_element_width": "initial",
+        "_element_custom_width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "_element_custom_width_mobile": {
+         "unit": "%",
+         "size": 100
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "a944e51",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-camera-retro",
+         "library": "fa-solid"
+        },
+        "title_text": "Fotos inolvidables",
+        "description_text": "Posa junto a héroes, estrellas y monstruos. Tus redes sociales te lo agradecerán.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature",
+        "_flex_size": "custom",
+        "_element_custom_width": {
+         "unit": "%",
+         "size": 23
+        },
+        "_element_width": "initial",
+        "_element_custom_width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "_element_custom_width_mobile": {
+         "unit": "%",
+         "size": 100
+        }
+       },
+       "elements": []
+      },
+      {
+       "id": "52b7cc9",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-map-marker-alt",
+         "library": "fa-solid"
+        },
+        "title_text": "En el corazón del Centro",
+        "description_text": "A unas cuadras de la Avenida Revolución, ideal para combinar con comida y compras.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature",
+        "_flex_size": "custom",
+        "_element_custom_width": {
+         "unit": "%",
+         "size": 23
+        },
+        "_element_width": "initial",
+        "_element_custom_width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "_element_custom_width_mobile": {
+         "unit": "%",
+         "size": 100
+        }
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "3d5c03a",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "abd73e0",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 42
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "fd45de0",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Planea tu visita",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "aec5ce2",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Te esperamos en la <em>Zona Centro</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "956fec7",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "4668678",
+          "text": "Calle 1ª (Artículo 123) #8281, esq. Av. Madero, Zona Centro, Tijuana, B.C. 22000",
+          "selected_icon": {
+           "value": "fas fa-map-marker-alt",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "https://www.google.com/maps/search/?api=1&query=Museo+de+Cera+Tijuana+Calle+1a+8281",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "5e5345c",
+          "text": "Lunes a domingo · 10:00 a 18:00 h",
+          "selected_icon": {
+           "value": "fas fa-clock",
+           "library": "fa-solid"
+          }
+         },
+         {
+          "_id": "c47325f",
+          "text": "(664) 688 2478",
+          "selected_icon": {
+           "value": "fas fa-phone",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "tel:+526646882478",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "72330b4",
+          "text": "info@museodeceratijuana.com",
+          "selected_icon": {
+           "value": "fas fa-envelope",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "mailto:info@museodeceratijuana.com",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         }
+        ],
+        "space_between": {
+         "unit": "px",
+         "size": 14
+        },
+        "_css_classes": "mct-list"
+       },
+       "elements": []
+      },
+      {
+       "id": "11a6d1b",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_wrap": "wrap"
+       },
+       "elements": [
+        {
+         "id": "b5d6ac1",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Horarios y tarifas",
+          "link": {
+           "url": "/visita/#tarifas",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn"
+         },
+         "elements": []
+        },
+        {
+         "id": "9db7db1",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Grupos y escuelas",
+          "link": {
+           "url": "/grupos-y-escuelas/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn mct-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "f838093",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-right mct-zoom",
+      "width": {
+       "unit": "%",
+       "size": 55
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e38f97a",
+       "elType": "widget",
+       "widgetType": "google_maps",
+       "settings": {
+        "address": "Museo de Cera de Tijuana, Calle 1a 8281, Zona Centro, 22000 Tijuana, B.C.",
+        "zoom": {
+         "unit": "px",
+         "size": 16
+        },
+        "height": {
+         "unit": "px",
+         "size": 480
+        },
+        "_css_classes": "mct-map"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "1280200",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "d2237f4",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "b0b6d5f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Blog",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "88ebcfa",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Historias, guías y <em>secretos del museo</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "284b9d0",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 20
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "2bde3f4",
+     "elType": "widget",
+     "widgetType": "posts",
+     "settings": {
+      "_skin": "cards",
+      "cards_columns": "3",
+      "cards_columns_tablet": "2",
+      "cards_columns_mobile": "1",
+      "cards_posts_per_page": 3,
+      "cards_show_excerpt": "yes",
+      "cards_excerpt_length": 22,
+      "cards_meta_data": [
+       "date"
+      ],
+      "cards_show_read_more": "yes",
+      "cards_read_more_text": "Leer artículo »",
+      "cards_show_badge": "yes",
+      "cards_badge_taxonomy": "category",
+      "cards_thumbnail_size_size": "medium_large",
+      "posts_post_type": "post",
+      "cards_item_ratio": {
+       "unit": "px",
+       "size": 0.62
+      },
+      "_css_classes": "mct-posts"
+     },
+     "elements": []
+    },
+    {
+     "id": "972cf5b",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "padding": {
+       "unit": "px",
+       "top": "30",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "77febe4",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Ver el blog",
+        "link": {
+         "url": "/blog/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "align": "center",
+        "_css_classes": "mct-btn mct-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "cafa6c7",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero",
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/fachada-centro-tijuana.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 70
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "de90220",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-3d mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "cf2f088",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Te esperamos en el Centro",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "e4287a7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Tu próxima gran historia empieza <em>en el Centro de Tijuana</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "e4ecc66",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Más de 80 figuras, diez salas y una mazmorra que te pondrá a prueba. Ven en familia, con amigos o con tu escuela.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      },
+      {
+       "id": "6b2fb03",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "flex_justify_content": "center",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_wrap": "wrap"
+       },
+       "elements": [
+        {
+         "id": "df5822d",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Planea tu visita",
+          "link": {
+           "url": "/visita/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn"
+         },
+         "elements": []
+        },
+        {
+         "id": "52aabb7",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Cómo llegar",
+          "link": {
+           "url": "https://www.google.com/maps/search/?api=1&query=Museo+de+Cera+Tijuana+Calle+1a+8281",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn mct-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

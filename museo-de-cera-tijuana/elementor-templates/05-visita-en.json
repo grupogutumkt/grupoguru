@@ -1,0 +1,1262 @@
+{
+ "version": "0.4",
+ "title": "Visit: Hours, Tickets & Directions (EN)",
+ "type": "page",
+ "content": [
+  {
+   "id": "8e347ae",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero mct-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/fachada-centro-tijuana.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 78
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "190",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "63a865f",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Plan your visit",
+      "header_size": "p",
+      "_css_classes": "mct-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "025e27a",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Hours, tickets and <em>directions</em>",
+      "header_size": "h1",
+      "_css_classes": "mct-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "39b7fa3",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Everything you need to know to enjoy the Tijuana Wax Museum in the heart of Downtown.</p>",
+      "_css_classes": "mct-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "d02d73f",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "_element_id": "tarifas",
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "24",
+     "bottom": "110",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "9cd4e16",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "5cc90f1",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Tickets",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "825b0a6",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Choose your <em>ticket</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "b5df2a5",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Prices in Mexican pesos. Ask about current promotions at the box office.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "436adf2",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 20
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "fe0d12f",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "mct-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 20,
+       "column": "20",
+       "row": "20",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "136524f",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-glass mct-price mct-tilt mct-price--featured",
+        "width": {
+         "unit": "%",
+         "size": 23.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 6,
+         "column": "6",
+         "row": "6",
+         "isLinked": true
+        },
+        "flex_align_items": "center",
+        "padding": {
+         "unit": "px",
+         "top": "40",
+         "right": "28",
+         "bottom": "40",
+         "left": "28",
+         "isLinked": false
+        },
+        "_attributes": "data-badge|Most popular"
+       },
+       "elements": [
+        {
+         "id": "390ce02",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "General admission",
+          "header_size": "p",
+          "align": "center",
+          "_css_classes": "mct-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "8957abd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "$100",
+          "header_size": "p",
+          "align": "center",
+          "_css_classes": "mct-price__amount"
+         },
+         "elements": []
+        },
+        {
+         "id": "4abcbf6",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Adults · MXN</p>",
+          "_css_classes": "mct-center"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "2ad587f",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-glass mct-price mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 23.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 6,
+         "column": "6",
+         "row": "6",
+         "isLinked": true
+        },
+        "flex_align_items": "center",
+        "padding": {
+         "unit": "px",
+         "top": "40",
+         "right": "28",
+         "bottom": "40",
+         "left": "28",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "50ae4ac",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Kids",
+          "header_size": "p",
+          "align": "center",
+          "_css_classes": "mct-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "8616982",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "$60",
+          "header_size": "p",
+          "align": "center",
+          "_css_classes": "mct-price__amount"
+         },
+         "elements": []
+        },
+        {
+         "id": "685c1f4",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Ages 3 to 11 · MXN</p>",
+          "_css_classes": "mct-center"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "61d6e7b",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-glass mct-price mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 23.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 6,
+         "column": "6",
+         "row": "6",
+         "isLinked": true
+        },
+        "flex_align_items": "center",
+        "padding": {
+         "unit": "px",
+         "top": "40",
+         "right": "28",
+         "bottom": "40",
+         "left": "28",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "ef151d4",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Students · Seniors",
+          "header_size": "p",
+          "align": "center",
+          "_css_classes": "mct-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "9c8deb5",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "$70",
+          "header_size": "p",
+          "align": "center",
+          "_css_classes": "mct-price__amount"
+         },
+         "elements": []
+        },
+        {
+         "id": "7dece05",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>With valid ID · MXN</p>",
+          "_css_classes": "mct-center"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "6e37847",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-glass mct-price mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 23.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 6,
+         "column": "6",
+         "row": "6",
+         "isLinked": true
+        },
+        "flex_align_items": "center",
+        "padding": {
+         "unit": "px",
+         "top": "40",
+         "right": "28",
+         "bottom": "40",
+         "left": "28",
+         "isLinked": false
+        }
+       },
+       "elements": [
+        {
+         "id": "51c7cf8",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "School groups",
+          "header_size": "p",
+          "align": "center",
+          "_css_classes": "mct-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "4805a05",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "From $50",
+          "header_size": "p",
+          "align": "center",
+          "_css_classes": "mct-price__amount"
+         },
+         "elements": []
+        },
+        {
+         "id": "bc9b5b4",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Per student · booking required</p>",
+          "_css_classes": "mct-center"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "68edd9b",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "40",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "bbe55bd",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "9f26314",
+          "text": "Monday to Sunday · 10:00 am to 6:00 pm",
+          "selected_icon": {
+           "value": "fas fa-clock",
+           "library": "fa-solid"
+          }
+         },
+         {
+          "_id": "a8e18b6",
+          "text": "Approximate tour length: 1 hour",
+          "selected_icon": {
+           "value": "fas fa-hourglass-half",
+           "library": "fa-solid"
+          }
+         },
+         {
+          "_id": "6ffc3e2",
+          "text": "Info: (664) 688 2478",
+          "selected_icon": {
+           "value": "fas fa-phone",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "tel:+526646882478",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         }
+        ],
+        "space_between": {
+         "unit": "px",
+         "size": 14
+        },
+        "_css_classes": "mct-list"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "94c1edd",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "_element_id": "como-llegar",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "60",
+     "right": "24",
+     "bottom": "110",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "ddca69c",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 42
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 12,
+       "column": "12",
+       "row": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "cc27d4f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "How to get here",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "d649ac7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "In the heart of <em>Downtown</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "ff71922",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>The museum is located at <strong>Calle 1ª #8281, corner of Av. Madero</strong>, a few blocks from iconic <strong>Avenida Revolución</strong>.</p><ul><li><strong>From San Diego:</strong> cross at San Ysidro or El Chaparral and take a taxi or rideshare to Zona Centro (Downtown).</li><li><strong>By car:</strong> there are public parking lots on nearby Downtown streets.</li><li><strong>On foot:</strong> perfect if you are already strolling down Avenida Revolución.</li></ul>"
+       },
+       "elements": []
+      },
+      {
+       "id": "5db46a8",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Open in Google Maps",
+        "link": {
+         "url": "https://www.google.com/maps/search/?api=1&query=Museo+de+Cera+Tijuana+Calle+1a+8281",
+         "is_external": "on",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "mct-btn"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "3352633",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-right mct-zoom",
+      "width": {
+       "unit": "%",
+       "size": 55
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e71057e",
+       "elType": "widget",
+       "widgetType": "google_maps",
+       "settings": {
+        "address": "Museo de Cera de Tijuana, Calle 1a 8281, Zona Centro, 22000 Tijuana, B.C.",
+        "zoom": {
+         "unit": "px",
+         "size": 16
+        },
+        "height": {
+         "unit": "px",
+         "size": 500
+        },
+        "_css_classes": "mct-map"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "1af7d96",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "110",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "9ea71ba",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 46
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 12,
+       "column": "12",
+       "row": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "fc6a26c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Visitor tips",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "ab247cd",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Make the most of <em>your visit</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "2a3c3d9",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "141a393",
+          "text": "Bring a charged phone: photos with the figures are the best souvenir.",
+          "selected_icon": {
+           "value": "fas fa-camera",
+           "library": "fa-solid"
+          }
+         },
+         {
+          "_id": "09ba40d",
+          "text": "Coming with more than 15 people? Ask for a group rate.",
+          "selected_icon": {
+           "value": "fas fa-users",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "/en/groups-and-schools/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "190d9f5",
+          "text": "Save the Horror Dungeon for last… if you dare.",
+          "selected_icon": {
+           "value": "fas fa-ghost",
+           "library": "fa-solid"
+          }
+         },
+         {
+          "_id": "744a003",
+          "text": "Combine your visit with Downtown food and Avenida Revolución.",
+          "selected_icon": {
+           "value": "fas fa-utensils",
+           "library": "fa-solid"
+          }
+         }
+        ],
+        "space_between": {
+         "unit": "px",
+         "size": 14
+        },
+        "_css_classes": "mct-list"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "7b6066f",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "9e020db",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/visita-familiar.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "large",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "mct-zoom mct-mask-reveal"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "54996ed",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "_element_id": "faq",
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "9fc82fd",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "efd5e14",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "FAQ",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "4164d63",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "We answer <em>your questions</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "9f8c0d8",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 20
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "af287eb",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "9ae13bb",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "cd5646e",
+          "tab_title": "Where is the Tijuana Wax Museum located?",
+          "tab_content": "<p>We are at Calle 1ª (Artículo 123) #8281, corner of Av. Madero, Zona Centro (Downtown), Tijuana, B.C. 22000, a few blocks from Avenida Revolución.</p>"
+         },
+         {
+          "_id": "eb4c99f",
+          "tab_title": "What are the museum's opening hours?",
+          "tab_content": "<p>We are open Monday to Sunday from 10:00 am to 6:00 pm. Hours may change during special seasons; we recommend calling +52 (664) 688 2478 before your visit.</p>"
+         },
+         {
+          "_id": "766a2e2",
+          "tab_title": "How long does the tour take?",
+          "tab_content": "<p>Most visitors enjoy the full tour of the ten halls in about an hour, but you can take as long as you like for photos.</p>"
+         },
+         {
+          "_id": "7c2b65d",
+          "tab_title": "Is the museum suitable for children?",
+          "tab_content": "<p>Yes! The museum is designed for the whole family. Just keep in mind that the Horror Dungeon is dark and may scare little ones; hold their hand as you go through it.</p>"
+         },
+         {
+          "_id": "73f4557",
+          "tab_title": "Do you welcome school and tour groups?",
+          "tab_content": "<p>Yes. Schools, tour operators and companies can request a group visit from our Groups & Schools page or by emailing info@museodeceratijuana.com.</p>"
+         },
+         {
+          "_id": "a1f9753",
+          "tab_title": "How do I get there from San Diego?",
+          "tab_content": "<p>Cross at the San Ysidro or El Chaparral port of entry and take a taxi or rideshare to Zona Centro (Downtown); it is a short ride. Remember to bring valid ID for your return.</p>"
+         }
+        ],
+        "title_html_tag": "h3",
+        "_css_classes": "mct-accordion"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "144692c",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero",
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 70
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "47053d9",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-3d mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "74b7348",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "See you Downtown",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "eebb8a7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Your next great story starts <em>in Downtown Tijuana</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "4091afe",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>More than 80 figures, ten halls and a dungeon that will test you. Come with family, friends or your school.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      },
+      {
+       "id": "0c60992",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "flex_justify_content": "center",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_wrap": "wrap"
+       },
+       "elements": [
+        {
+         "id": "72f060e",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Plan your visit",
+          "link": {
+           "url": "/en/visit/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn"
+         },
+         "elements": []
+        },
+        {
+         "id": "97d9842",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Get directions",
+          "link": {
+           "url": "https://www.google.com/maps/search/?api=1&query=Museo+de+Cera+Tijuana+Calle+1a+8281",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn mct-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}
