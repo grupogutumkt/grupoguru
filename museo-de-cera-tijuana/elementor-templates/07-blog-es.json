@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "dacd2ef",
+   "id": "c216262",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -19,7 +19,7 @@
     },
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/taller-escultor-cera.jpg",
+     "url": "https://mct-assets.local/img/figura-leonardo-da-vinci.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -49,7 +49,7 @@
    },
    "elements": [
     {
-     "id": "d422ccd",
+     "id": "474a39b",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -60,7 +60,7 @@
      "elements": []
     },
     {
-     "id": "31212bd",
+     "id": "86e68d1",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -71,7 +71,7 @@
      "elements": []
     },
     {
-     "id": "a2e2f5a",
+     "id": "c0116b3",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -84,7 +84,7 @@
    "isInner": false
   },
   {
-   "id": "f041cdd",
+   "id": "57f2835",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -100,7 +100,7 @@
    },
    "elements": [
     {
-     "id": "dd9c209",
+     "id": "09c57d7",
      "elType": "widget",
      "widgetType": "posts",
      "settings": {

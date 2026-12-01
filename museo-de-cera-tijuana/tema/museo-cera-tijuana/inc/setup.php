@@ -180,18 +180,28 @@ function mct_setup_media( &$log ) {
 /** Textos ALT optimizados para SEO de imágenes. */
 function mct_image_alts() {
 	return array(
-		'hero-gran-salon'               => 'Gran salón del Museo de Cera de Tijuana con figuras de cera de personajes históricos',
-		'hero-prehispanico'             => 'Figura de cera de tlatoani mexica en la sala de la Época Prehispánica del Museo de Cera de Tijuana',
-		'hero-mazmorra-terror'          => 'Mazmorra del terror del Museo de Cera de Tijuana con Drácula y el Hombre Lobo',
-		'hero-heroes-de-mexico'         => 'Figuras de cera de héroes de la Revolución Mexicana en el Museo de Cera de Tijuana',
-		'sala-misiones-baja-california' => 'Sala del periodo misional de Baja California con figura de cera de misionero',
-		'sala-leyendas'                 => 'Ambientación de leyenda mexicana: mujer de blanco junto al río a la luz de la luna',
-		'sala-idolos-espectaculo'       => 'Sala de ídolos del espectáculo y la época de oro del cine en el Museo de Cera de Tijuana',
-		'visita-familiar'               => 'Familia tomándose una selfie con una figura de cera en el Museo de Cera de Tijuana',
-		'fachada-centro-tijuana'        => 'Centro histórico de Tijuana, ubicación del Museo de Cera en la Zona Centro',
-		'taller-escultor-cera'          => 'Artista retocando una figura de cera en el taller del museo',
-		'og-museo-de-cera-tijuana'      => 'Museo de Cera de Tijuana: más de 80 figuras de cera desde 1993',
-		'logo-museo-de-cera-tijuana'    => 'Logotipo del Museo de Cera de Tijuana',
+		'fachada-museo-de-cera-tijuana'      => 'Edificio del Museo de Cera de Tijuana con su torre de reloj en la Zona Centro',
+		'fachada-entrada-museo'              => 'Entrada del Museo de Cera de Tijuana, Wax Museum',
+		'fachada-torre-reloj'                => 'Torre de reloj del Museo de Cera de Tijuana en la Calle 1ª',
+		'banner-calle-museo'                 => 'Museo de Cera de Tijuana visto desde la Calle 1ª, Zona Centro',
+		'sala-historia-prehispanica'         => 'Figuras de cera de la época prehispánica en la Sala de Historia',
+		'figura-miguel-hidalgo'              => 'Figura de cera de Miguel Hidalgo tocando la campana de Dolores',
+		'figura-venustiano-carranza'         => 'Figura de cera de Venustiano Carranza en la Sala de Política',
+		'figura-mahatma-gandhi'              => 'Figura de cera de Mahatma Gandhi en el Museo de Cera de Tijuana',
+		'figura-cantinflas'                  => 'Figura de cera de Cantinflas en la Sala de Celebridades',
+		'sala-celebridades'                  => 'Sala de Celebridades del Museo de Cera de Tijuana',
+		'figura-maria-felix'                 => 'Figura de cera de María Félix, La Doña',
+		'figura-lola-beltran'                => 'Figura de cera de Lola Beltrán en el Museo de Cera de Tijuana',
+		'figura-ramon-ayala'                 => 'Figura de cera de Ramón Ayala con su acordeón',
+		'figura-harrison-ford'               => 'Figura de cera de Harrison Ford en el Museo de Cera de Tijuana',
+		'figura-leonardo-da-vinci'           => 'Detalle de la figura de cera de Leonardo da Vinci',
+		'sala-terror-hombre-lobo'            => 'Figura de cera del Hombre Lobo en la Mazmorra del Terror',
+		'sala-terror-vampiro'                => 'Figura de cera de vampiro en la Mazmorra del Terror',
+		'textura-collage-figuras'            => 'Collage de figuras de cera del Museo de Cera de Tijuana',
+		'og-museo-de-cera-tijuana'           => 'Museo de Cera de Tijuana: el segundo museo de cera de Latinoamérica',
+		'logo-oficial-museo-de-cera'         => 'Logotipo del Museo de Cera de Tijuana',
+		'logo-oficial-museo-de-cera-claro'   => 'Logotipo del Museo de Cera de Tijuana',
+		'icono-sitio-museo-de-cera'          => 'Ícono del Museo de Cera de Tijuana',
 	);
 }
 
@@ -316,9 +326,9 @@ function mct_menu_structure( $lang ) {
 		array( 'home', $es ? 'Inicio' : 'Home' ),
 		array(
 			'historia',
-			$es ? 'El Museo' : 'The Museum',
+			$es ? 'Nosotros' : 'About',
 			array(
-				array( 'historia', $es ? 'Historia' : 'Our History', '' ),
+				array( 'historia', $es ? 'Historia' : 'Our history', '' ),
 				array( 'historia', $es ? '¿Por qué te gustará?' : 'Why you will love it', '#por-que' ),
 				array( 'historia', $es ? 'El arte de la cera' : 'The art of wax', '#arte' ),
 			),
@@ -327,12 +337,10 @@ function mct_menu_structure( $lang ) {
 			'salas',
 			$es ? 'Salas' : 'Exhibits',
 			array(
-				array( 'salas', $es ? 'Época Prehispánica' : 'Pre-Hispanic Era', '#prehispanica' ),
-				array( 'salas', $es ? 'Misiones e Historia de Tijuana' : 'Missions & Tijuana History', '#misiones' ),
-				array( 'salas', $es ? 'Leyendas e Historias' : 'Legends & Stories', '#leyendas' ),
-				array( 'salas', $es ? 'Héroes de México' : 'Heroes of Mexico', '#heroes' ),
-				array( 'salas', $es ? 'Ídolos del Espectáculo' : 'Showbiz Icons', '#espectaculo' ),
-				array( 'salas', $es ? 'Mazmorra del Terror' : 'Horror Dungeon', '#mazmorra' ),
+				array( 'salas', $es ? 'Sala de Historia' : 'History Hall', '#historia' ),
+				array( 'salas', $es ? 'Sala de Política' : 'Politics Hall', '#politica' ),
+				array( 'salas', $es ? 'Sala de Celebridades' : 'Celebrities Hall', '#celebridades' ),
+				array( 'salas', $es ? 'Mazmorra del Terror' : 'Horror Dungeon', '#terror' ),
 			),
 		),
 		array( 'galeria', $es ? 'Galería' : 'Gallery' ),
@@ -341,8 +349,8 @@ function mct_menu_structure( $lang ) {
 			$es ? 'Visítanos' : 'Visit',
 			array(
 				array( 'visita', $es ? 'Horarios y Tarifas' : 'Hours & Tickets', '#tarifas' ),
-				array( 'grupos', $es ? 'Grupos y Escuelas' : 'Groups & Schools', '' ),
 				array( 'visita', $es ? 'Cómo llegar' : 'How to get here', '#como-llegar' ),
+				array( 'grupos', $es ? 'Grupos y Escuelas' : 'Groups & Schools', '' ),
 				array( 'visita', $es ? 'Preguntas frecuentes' : 'FAQ', '#faq' ),
 			),
 		),
@@ -448,14 +456,14 @@ function mct_setup_reading( $pages, $map, &$log ) {
 	update_option( 'permalink_structure', '/%postname%/' );
 	update_option( 'timezone_string', 'America/Tijuana' );
 	update_option( 'WPLANG', 'es_MX' );
-	if ( ! empty( $map['logo-museo-de-cera-tijuana.png'] ) && ! has_custom_logo() ) {
-		set_theme_mod( 'custom_logo', (int) $map['logo-museo-de-cera-tijuana.png'] );
+	if ( ! empty( $map['logo-oficial-museo-de-cera-claro.png'] ) && ! has_custom_logo() ) {
+		set_theme_mod( 'custom_logo', (int) $map['logo-oficial-museo-de-cera-claro.png'] );
 	}
 	if ( ! empty( $map['icono-sitio-museo-de-cera.png'] ) && ! get_option( 'site_icon' ) ) {
 		update_option( 'site_icon', (int) $map['icono-sitio-museo-de-cera.png'] );
 	}
-	if ( ! empty( $map['hero-gran-salon.jpg'] ) ) {
-		update_option( 'mct_hero_preload', wp_get_attachment_url( $map['hero-gran-salon.jpg'] ) );
+	if ( ! empty( $map['fachada-museo-de-cera-tijuana.jpg'] ) ) {
+		update_option( 'mct_hero_preload', wp_get_attachment_url( $map['fachada-museo-de-cera-tijuana.jpg'] ) );
 	}
 	flush_rewrite_rules();
 	$log[] = 'Portada estática, enlaces /%postname%/, zona horaria America/Tijuana y logo configurados.';
@@ -542,14 +550,18 @@ function mct_setup_rank_math( $map, &$log ) {
 	$t['email']                = $i['email'];
 	$t['price_range']          = $i['price_range'];
 	$t['opening_hours']        = array();
-	foreach ( array( 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday' ) as $d ) {
+	// Horario de invierno (el más corto) para no anunciar horas en que el museo pudiera estar cerrado.
+	foreach ( array( 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday' ) as $d ) {
+		$t['opening_hours'][] = array( 'day' => $d, 'time' => '10:00-17:00' );
+	}
+	foreach ( array( 'Saturday', 'Sunday' ) as $d ) {
 		$t['opening_hours'][] = array( 'day' => $d, 'time' => '10:00-18:00' );
 	}
 	$t['opening_hours_format'] = 'off';
 	$t['geo']                  = $i['lat'] . ', ' . $i['lng'];
-	if ( ! empty( $map['logo-museo-de-cera-tijuana.png'] ) ) {
-		$t['knowledgegraph_logo']    = wp_get_attachment_url( $map['logo-museo-de-cera-tijuana.png'] );
-		$t['knowledgegraph_logo_id'] = $map['logo-museo-de-cera-tijuana.png'];
+	if ( ! empty( $map['logo-oficial-museo-de-cera-claro.png'] ) ) {
+		$t['knowledgegraph_logo']    = wp_get_attachment_url( $map['logo-oficial-museo-de-cera-claro.png'] );
+		$t['knowledgegraph_logo_id'] = $map['logo-oficial-museo-de-cera-claro.png'];
 	}
 	if ( ! empty( $map['og-museo-de-cera-tijuana.jpg'] ) ) {
 		$t['open_graph_image']    = wp_get_attachment_url( $map['og-museo-de-cera-tijuana.jpg'] );

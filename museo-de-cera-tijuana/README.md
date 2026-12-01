@@ -12,8 +12,8 @@ Sitio completo para el **Museo de Cera de Tijuana**: diseño oscuro y elegante (
 | `elementor-templates/*.json` | Cada página como plantilla de Elementor (importables una por una) |
 | `seo/estrategia-seo.md` | Estrategia SEO: keywords, arquitectura, schema, SEO local, plan de contenidos |
 | `seo/mapa-seo.csv` | Título SEO, meta description y focus keywords de cada URL |
-| `preview/index.html` | Vista previa estática de la portada (abre en el navegador) |
-| `docs/imagenes.md` | Lista de imágenes generadas con Magnific, prompts y cómo descargar la versión 2K |
+| `preview/` | Vista previa multipágina (14 páginas) con fotos reales |
+| `docs/imagenes.md` | Lista de fotos reales usadas, dónde aparece cada una y notas |
 | `build/` | Generador en Python del XML y las plantillas (por si quieres modificar textos y regenerar) |
 
 ## Requisitos
@@ -31,7 +31,7 @@ Sitio completo para el **Museo de Cera de Tijuana**: diseño oscuro y elegante (
 3. **Polylang** (*Idiomas → Idiomas*): crea primero **Español (es_MX)** y márcalo como **predeterminado**; después agrega **English (en_US)**. En *Idiomas → Ajustes → URL*: “El idioma se establece a partir del nombre del directorio” y “Ocultar el nombre del idioma predeterminado” (así ES queda en `/` y EN en `/en/`).
 4. **Importa el contenido**: *Herramientas → Importar → WordPress* → sube `museo-de-cera-tijuana.WordPress.xml` → asigna el autor a tu usuario. (No marques “Descargar adjuntos”; las imágenes las sube el paso 5.)
 5. **Configuración en un clic**: *Apariencia → Museo de Cera: Configuración* → **Ejecutar configuración**. Esto:
-   - sube las 13 imágenes del tema a la Biblioteca de medios con textos ALT optimizados;
+   - sube las fotos del museo incluidas en el tema a la Biblioteca de medios con textos ALT optimizados;
    - reemplaza las imágenes de ejemplo dentro de todas las páginas de Elementor;
    - asigna imágenes destacadas, idiomas y traducciones ES ⇄ EN;
    - crea el **menú principal** y el **menú del pie** en ES y EN con todos los submenús;
@@ -42,16 +42,20 @@ Sitio completo para el **Museo de Cera de Tijuana**: diseño oscuro y elegante (
 
 ## Menú del sitio
 
-No fue posible abrir web.archive.org desde el entorno donde se construyó el sitio, así que el menú se armó con el contenido que nos compartiste. Si el menú original tenía otros nombres u orden, ajústalo en *Apariencia → Menús* (hay un menú por idioma).
+Basado en el sitio actual (Inicio, Salas, Contacto y sus salas de Historia, Política, Celebridades y Terror) y ampliado para SEO y conversión. Se edita en *Apariencia → Menús* (un menú por idioma).
 
 - **Inicio**
-- **El Museo** → Historia · ¿Por qué te gustará? · El arte de la cera
-- **Salas** → Época Prehispánica · Misiones e Historia de Tijuana · Leyendas e Historias · Héroes de México · Ídolos del Espectáculo · Mazmorra del Terror
+- **Nosotros** → Historia · ¿Por qué te gustará? · El arte de la cera
+- **Salas** → Sala de Historia · Sala de Política · Sala de Celebridades · Mazmorra del Terror
 - **Galería**
-- **Visítanos** → Horarios y Tarifas · Grupos y Escuelas · Cómo llegar · Preguntas frecuentes
+- **Visítanos** → Horarios y Tarifas · Cómo llegar · Grupos y Escuelas · Preguntas frecuentes
 - **Blog**
 - **Contacto**
 - Selector **ES | EN** y botón **Boletos**
+
+## Vista previa multipágina
+
+`preview/` contiene las 14 páginas en HTML estático (Inicio, Nosotros, Salas, Galería, Visítanos, Grupos, Blog + 5 artículos, Contacto y Aviso de privacidad) con las fotos reales y cambio ES/EN. Se regenera con `python3 build/generar_preview.py`.
 
 ## Cómo editar con Elementor Pro
 
@@ -77,13 +81,13 @@ No fue posible abrir web.archive.org desde el entorno donde se construyó el sit
 
 ## ⚠️ Antes de publicar
 
-1. **Confirma horarios y tarifas.** El horario (lunes a domingo 10:00–18:00) y los precios de ejemplo ($100 general, $60 niños, $70 estudiantes/INAPAM, desde $50 grupos escolares) **no son oficiales**: las fuentes públicas no coinciden. Edítalos en la página *Visítanos*, en `mct_info()` y vuelve a ejecutar la configuración para Rank Math.
-2. **Sustituye las imágenes por fotos reales del museo.** Las imágenes son ilustraciones generadas con IA (Magnific) para el diseño; no muestran las figuras reales de la colección. Usar fotos reales evita expectativas equivocadas y mejora el SEO de imágenes.
-3. **Logo**: se incluye un logotipo provisional (vela dentro de un arco). Sube el logo oficial en *Apariencia → Personalizar → Identidad del sitio*.
-4. **Coordenadas**: `lat 32.5339 / lng -117.0376` son aproximadas; ajústalas en `mct_info()` con el pin exacto de Google Maps.
-5. **Formularios**: llegan a `info@museodeceratijuana.com`. Configura SMTP (p. ej. WP Mail SMTP) para asegurar la entrega.
+1. **Tarifas**: los precios ($100 general, $60 niños, $70 estudiantes/INAPAM, $50 grupos escolares) son **de ejemplo**. El horario sí viene del sitio actual (verano L–V 10–18, S–D 10–19; invierno L–V 10–17, S–D 10–18).
+2. **Fotos**: todas las imágenes son las fotos reales del museo que nos compartiste (fachada, salas y figuras), optimizadas a máx. 1920 px. Algunas originales son pequeñas (Hidalgo y prehispánico 1024 px, fachada de entrada 800 px); si tienes versiones más grandes, reemplázalas con el mismo nombre.
+3. **Logotipo**: se usa el logo oficial; `logo-oficial-museo-de-cera-claro.png` es la versión con letras marfil para fondo oscuro (header y footer) y `logo-oficial-museo-de-cera.png` la versión para fondo claro.
+4. **Coordenadas**: `lat 32.5339 / lng -117.0376` son aproximadas; ajústalas en `mct_info()`.
+5. **Formularios**: llegan a `info@museodeceratijuana.com`. Configura SMTP (p. ej. WP Mail SMTP).
 6. **Aviso de privacidad**: es una base; revísalo con tu asesor legal.
-7. Da de alta y verifica el sitio en **Google Search Console** y conecta **Rank Math Analytics**; envía `sitemap_index.xml`.
+7. Da de alta el sitio en **Google Search Console**, conecta **Rank Math Analytics** y envía `sitemap_index.xml`.
 
 ## Regenerar el XML
 

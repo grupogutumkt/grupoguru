@@ -1,6 +1,6 @@
 /* ==========================================================================
    MUSEO DE CERA TIJUANA — Sistema de diseño
-   Paleta: negro museo · cera marfil · oro antiguo · carmesí · jade prehispánico
+   Paleta (del logotipo oficial): negro museo · marfil · oro #CC9B4F · rojo #BF1E2D
    Tipografías: Cinzel (display) · Playfair Display (acento) · Manrope (texto)
    ========================================================================== */
 
@@ -11,14 +11,14 @@
   --mct-cera: #f3e6cf;
   --mct-cera-2: #d9c8aa;
   --mct-gris: #a39a8c;
-  --mct-oro: #c9a15b;
-  --mct-oro-claro: #e8c98a;
-  --mct-oro-oscuro: #8a6a2f;
-  --mct-carmesi: #8e1b23;
-  --mct-carmesi-claro: #b8323b;
+  --mct-oro: #cc9b4f;
+  --mct-oro-claro: #e9c27f;
+  --mct-oro-oscuro: #8f6a2c;
+  --mct-carmesi: #bf1e2d;
+  --mct-carmesi-claro: #d8343f;
   --mct-jade: #1f6f5c;
   --mct-rosa: #d6336c;
-  --mct-linea: rgba(201, 161, 91, 0.28);
+  --mct-linea: rgba(204, 155, 79, 0.28);
 
   --mct-font-display: "Cinzel", "Trajan Pro", Georgia, serif;
   --mct-font-accent: "Playfair Display", Georgia, serif;

@@ -13,7 +13,7 @@ define( 'MCT_URI', trailingslashit( get_stylesheet_directory_uri() ) );
 
 /**
  * Datos del museo (NAP). Edítalos aquí o con el filtro `mct_info`.
- * IMPORTANTE: confirma horarios y tarifas antes de publicar.
+ * Horario tomado del sitio actual (por temporada). Confirma tarifas antes de publicar.
  */
 function mct_info( $key = null ) {
 	$info = apply_filters(
@@ -33,9 +33,9 @@ function mct_info( $key = null ) {
 			'lat'         => '32.5339',
 			'lng'         => '-117.0376',
 			'founded'     => '1993',
-			'hours_es'    => 'Lunes a domingo · 10:00 a 18:00 h',
-			'hours_en'    => 'Monday to Sunday · 10:00 am to 6:00 pm',
-			'opening'     => array( 'Mo-Su 10:00-18:00' ),
+			'hours_es'    => 'Verano: L–V 10:00–18:00 · S–D 10:00–19:00 | Invierno: L–V 10:00–17:00 · S–D 10:00–18:00',
+			'hours_en'    => 'Summer: Mon–Fri 10am–6pm · Sat–Sun 10am–7pm | Winter: Mon–Fri 10am–5pm · Sat–Sun 10am–6pm',
+			'opening'     => array( 'Mo-Fr 10:00-17:00', 'Sa-Su 10:00-18:00' ),
 			'price_range' => '$',
 			'maps_url'    => 'https://www.google.com/maps/search/?api=1&query=Museo+de+Cera+Tijuana+Calle+1a+8281',
 			'facebook'    => '',

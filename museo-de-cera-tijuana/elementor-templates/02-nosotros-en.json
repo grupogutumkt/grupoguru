@@ -1,0 +1,764 @@
+{
+ "version": "0.4",
+ "title": "About us (EN)",
+ "type": "page",
+ "content": [
+  {
+   "id": "d49b58a",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero mct-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/fachada-torre-reloj.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 78
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "190",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "be27a20",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Our history",
+      "header_size": "p",
+      "_css_classes": "mct-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "25556a6",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Over three decades bringing <em>history to life</em>",
+      "header_size": "h1",
+      "_css_classes": "mct-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "6dc20ab",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Since 1993, the Tijuana Wax Museum has been the place where heroes, legends and stars come face to face with you.</p>",
+      "_css_classes": "mct-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "9c1ddfc",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "130",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "03a50c4",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 52
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 12,
+       "column": "12",
+       "row": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "67955ce",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "History",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "a3d6ae5",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "A one-of-a-kind museum <em>on the border</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "f07c181",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Opened in <strong>1993</strong>, the Tijuana Wax Museum is considered the <strong>second of its kind in all of Latin America</strong>, with more than <strong>80 replicas</strong> of historical figures, artists and film and television legends.</p><p>It has <strong>ten halls across four themed areas</strong>: Pre-Hispanic Mexico; the Missionary Period of Baja California and Tijuana history; Legends &amp; Stories; and Heroes of Mexico. There you can see replicas of figures such as Hidalgo, Moctezuma, Zapata, J.F. Kennedy, Gandhi and Pope John Paul II, as well as showbiz icons: Cantinflas, Marilyn Monroe, Pedro Infante, Elvis Presley…</p><p>And there is always a corner for a good scare: in an almost pitch-dark dungeon you will find the classic horror characters, such as Dracula, Freddy Krueger and the Wolf Man.</p>"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "7089584",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 42
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "a058ace",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class='mct-timeline'><div class='mct-timeline__item mct-reveal'><div class='mct-timeline__year'>1993</div><h3>Doors open</h3><p>The Tijuana Wax Museum opens in Downtown Tijuana, on Calle 1ª at the corner of Av. Madero.</p></div><div class='mct-timeline__item mct-reveal'><div class='mct-timeline__year'>80+</div><h3>A growing collection</h3><p>More than 80 replicas of historical figures, artists and film and television legends.</p></div><div class='mct-timeline__item mct-reveal'><div class='mct-timeline__year'>10 halls</div><h3>Four themed areas</h3><p>Pre-Hispanic Mexico, the missionary period of Baja California and Tijuana history, legends and stories, and heroes of Mexico.</p></div><div class='mct-timeline__item mct-reveal'><div class='mct-timeline__year'>Today</div><h3>A Tijuana classic</h3><p>Considered the second wax museum of its kind in Latin America, welcoming families, schools and travelers from around the world.</p></div></div>"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "b0aba10",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "_element_id": "por-que",
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "ec7c5e6",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "960e1c7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Why you will love it",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "d4a20bb",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Fun and learning <em>for all ages</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "521b224",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>It is a museum where kids and adults alike will have fun spotting the resemblance between the figures and their models, or seeing three-dimensional portrayals of the people of the past.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "013443e",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 20
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "abbb6bf",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "mct-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 24,
+       "column": "24",
+       "row": "24",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "dfbb2cf",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-child",
+         "library": "fa-solid"
+        },
+        "title_text": "For kids",
+        "description_text": "They learn history through play and discovery.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      },
+      {
+       "id": "c81bf2f",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-graduation-cap",
+         "library": "fa-solid"
+        },
+        "title_text": "For students",
+        "description_text": "A visual complement to Mexican history classes.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      },
+      {
+       "id": "99aead3",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-globe-americas",
+         "library": "fa-solid"
+        },
+        "title_text": "For travelers",
+        "description_text": "A gateway to the history of Mexico and Baja California.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      },
+      {
+       "id": "d047714",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-ghost",
+         "library": "fa-solid"
+        },
+        "title_text": "For the brave",
+        "description_text": "The horror dungeon will put your nerves to the test.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "7bfc953",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "_element_id": "arte",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "b39ef1b",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 50
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "3b2f6d1",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/figura-leonardo-da-vinci.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "large",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "mct-zoom mct-mask-reveal"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "0143dfc",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 46
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 12,
+       "column": "12",
+       "row": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "ae612b2",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "The art of wax",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "5d46c76",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Every figure is a <em>work of art</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "22eb831",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Behind every replica is a meticulous handcrafted process: research, sculpting, molds, wax casting, hair inserted strand by strand and layers of paint that mimic human skin. The result: three-dimensional portraits that seem about to speak.</p>"
+       },
+       "elements": []
+      },
+      {
+       "id": "b0233f5",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "See how it is made",
+        "link": {
+         "url": "/en/how-is-a-wax-figure-made/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "mct-btn mct-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "014404e",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero",
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/banner-calle-museo.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 70
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "df2a674",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-3d mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "d6781c0",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "See you Downtown",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "7de2a2a",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Your next great story starts <em>in Downtown Tijuana</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "331d3f9",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>More than 80 figures, ten halls and a dungeon that will test you. Come with family, friends or your school.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      },
+      {
+       "id": "f6c1f7e",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "flex_justify_content": "center",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_wrap": "wrap"
+       },
+       "elements": [
+        {
+         "id": "df034d7",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Plan your visit",
+          "link": {
+           "url": "/en/visit/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn"
+         },
+         "elements": []
+        },
+        {
+         "id": "4ee3103",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Get directions",
+          "link": {
+           "url": "https://www.google.com/maps/search/?api=1&query=Museo+de+Cera+Tijuana+Calle+1a+8281",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn mct-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

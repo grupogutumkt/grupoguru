@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "f59573a",
+   "id": "f65a0e2",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -19,7 +19,7 @@
     },
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/fachada-centro-tijuana.jpg",
+     "url": "https://mct-assets.local/img/banner-calle-museo.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -49,7 +49,7 @@
    },
    "elements": [
     {
-     "id": "59f94a2",
+     "id": "7a5d210",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -60,7 +60,7 @@
      "elements": []
     },
     {
-     "id": "887cf17",
+     "id": "aebf2fd",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -71,7 +71,7 @@
      "elements": []
     },
     {
-     "id": "5139949",
+     "id": "1a253e8",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -84,7 +84,7 @@
    "isInner": false
   },
   {
-   "id": "1b953d0",
+   "id": "f1cde50",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -108,7 +108,7 @@
    },
    "elements": [
     {
-     "id": "6128e15",
+     "id": "d227c72",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -133,7 +133,7 @@
      },
      "elements": [
       {
-       "id": "ce07a9f",
+       "id": "2a73cac",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -145,7 +145,7 @@
        "elements": []
       },
       {
-       "id": "df78db3",
+       "id": "87c8a3c",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -157,7 +157,7 @@
        "elements": []
       },
       {
-       "id": "95c3cca",
+       "id": "ead6a54",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -170,7 +170,7 @@
      "isInner": true
     },
     {
-     "id": "aadce64",
+     "id": "c5a00f4",
      "elType": "widget",
      "widgetType": "spacer",
      "settings": {
@@ -182,7 +182,7 @@
      "elements": []
     },
     {
-     "id": "a946663",
+     "id": "d313098",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -208,7 +208,7 @@
      },
      "elements": [
       {
-       "id": "eaee0c3",
+       "id": "267f854",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -246,7 +246,7 @@
        },
        "elements": [
         {
-         "id": "3002fbe",
+         "id": "7213a74",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -258,7 +258,7 @@
          "elements": []
         },
         {
-         "id": "eed7f64",
+         "id": "b545068",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -270,7 +270,7 @@
          "elements": []
         },
         {
-         "id": "35437a9",
+         "id": "4de293a",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -283,7 +283,7 @@
        "isInner": true
       },
       {
-       "id": "bdd29d5",
+       "id": "215bdfa",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -320,7 +320,7 @@
        },
        "elements": [
         {
-         "id": "5951d0f",
+         "id": "55b28c7",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -332,7 +332,7 @@
          "elements": []
         },
         {
-         "id": "46cc352",
+         "id": "ef5bd0c",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -344,7 +344,7 @@
          "elements": []
         },
         {
-         "id": "1c13298",
+         "id": "2dcbb6b",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -357,7 +357,7 @@
        "isInner": true
       },
       {
-       "id": "6a81d51",
+       "id": "54c0d7c",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -394,7 +394,7 @@
        },
        "elements": [
         {
-         "id": "f539bf5",
+         "id": "e789c6b",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -406,7 +406,7 @@
          "elements": []
         },
         {
-         "id": "df8c305",
+         "id": "4b03b25",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -418,7 +418,7 @@
          "elements": []
         },
         {
-         "id": "1ab725d",
+         "id": "2a5aba7",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -431,7 +431,7 @@
        "isInner": true
       },
       {
-       "id": "cf389e0",
+       "id": "bf72a57",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -468,7 +468,7 @@
        },
        "elements": [
         {
-         "id": "8de936d",
+         "id": "47a8145",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -480,7 +480,7 @@
          "elements": []
         },
         {
-         "id": "cb4a1d0",
+         "id": "fb40b87",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -492,7 +492,7 @@
          "elements": []
         },
         {
-         "id": "17424d3",
+         "id": "4b28b07",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -508,7 +508,7 @@
      "isInner": true
     },
     {
-     "id": "68d4e36",
+     "id": "baa45b3",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -525,21 +525,21 @@
      },
      "elements": [
       {
-       "id": "6c61569",
+       "id": "04c8748",
        "elType": "widget",
        "widgetType": "icon-list",
        "settings": {
         "icon_list": [
          {
-          "_id": "adb39da",
-          "text": "Lunes a domingo · 10:00 a 18:00 h",
+          "_id": "97792c5",
+          "text": "Verano: L–V 10–18 h, S–D 10–19 h · Invierno: L–V 10–17 h, S–D 10–18 h",
           "selected_icon": {
            "value": "fas fa-clock",
            "library": "fa-solid"
           }
          },
          {
-          "_id": "adcf3fa",
+          "_id": "4a773d3",
           "text": "Duración aproximada del recorrido: 1 hora",
           "selected_icon": {
            "value": "fas fa-hourglass-half",
@@ -547,7 +547,7 @@
           }
          },
          {
-          "_id": "3bd2a1e",
+          "_id": "bf15b4a",
           "text": "Informes: (664) 688 2478",
           "selected_icon": {
            "value": "fas fa-phone",
@@ -576,7 +576,7 @@
    "isInner": false
   },
   {
-   "id": "6662241",
+   "id": "6128e15",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -602,7 +602,7 @@
    },
    "elements": [
     {
-     "id": "63a9f1b",
+     "id": "ce07a9f",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -638,7 +638,7 @@
      },
      "elements": [
       {
-       "id": "bb404fa",
+       "id": "59f94a2",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -649,7 +649,7 @@
        "elements": []
       },
       {
-       "id": "cecae5f",
+       "id": "887cf17",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -660,7 +660,7 @@
        "elements": []
       },
       {
-       "id": "9183297",
+       "id": "5139949",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -669,7 +669,7 @@
        "elements": []
       },
       {
-       "id": "0df2b1f",
+       "id": "f59573a",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
@@ -689,7 +689,7 @@
      "isInner": true
     },
     {
-     "id": "0315df9",
+     "id": "95c3cca",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -718,7 +718,7 @@
      },
      "elements": [
       {
-       "id": "e824a80",
+       "id": "df78db3",
        "elType": "widget",
        "widgetType": "google_maps",
        "settings": {
@@ -742,7 +742,7 @@
    "isInner": false
   },
   {
-   "id": "f5675fc",
+   "id": "df8c305",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -767,7 +767,7 @@
    },
    "elements": [
     {
-     "id": "1616c52",
+     "id": "1c13298",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -803,7 +803,7 @@
      },
      "elements": [
       {
-       "id": "9193f7b",
+       "id": "aadce64",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -814,7 +814,7 @@
        "elements": []
       },
       {
-       "id": "68359fe",
+       "id": "3002fbe",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -825,13 +825,13 @@
        "elements": []
       },
       {
-       "id": "251dcac",
+       "id": "46cc352",
        "elType": "widget",
        "widgetType": "icon-list",
        "settings": {
         "icon_list": [
          {
-          "_id": "709589d",
+          "_id": "eed7f64",
           "text": "Trae tu celular con batería: las fotos con las figuras son el mejor recuerdo.",
           "selected_icon": {
            "value": "fas fa-camera",
@@ -839,7 +839,7 @@
           }
          },
          {
-          "_id": "19655b7",
+          "_id": "35437a9",
           "text": "¿Vienes con más de 15 personas? Solicita tarifa de grupo.",
           "selected_icon": {
            "value": "fas fa-users",
@@ -853,7 +853,7 @@
           }
          },
          {
-          "_id": "6767134",
+          "_id": "eaee0c3",
           "text": "Deja la Mazmorra del Terror para el final… si te atreves.",
           "selected_icon": {
            "value": "fas fa-ghost",
@@ -861,7 +861,7 @@
           }
          },
          {
-          "_id": "160e286",
+          "_id": "5951d0f",
           "text": "Combina tu visita con la gastronomía del Centro y la Avenida Revolución.",
           "selected_icon": {
            "value": "fas fa-utensils",
@@ -881,7 +881,7 @@
      "isInner": true
     },
     {
-     "id": "fda3e76",
+     "id": "f539bf5",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -909,12 +909,12 @@
      },
      "elements": [
       {
-       "id": "04511de",
+       "id": "bdd29d5",
        "elType": "widget",
        "widgetType": "image",
        "settings": {
         "image": {
-         "url": "https://mct-assets.local/img/visita-familiar.jpg",
+         "url": "https://mct-assets.local/img/fachada-entrada-museo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -937,7 +937,7 @@
    "isInner": false
   },
   {
-   "id": "33e991c",
+   "id": "1b953d0",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -961,7 +961,7 @@
    },
    "elements": [
     {
-     "id": "e5ab755",
+     "id": "8de936d",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -986,7 +986,7 @@
      },
      "elements": [
       {
-       "id": "24ac18d",
+       "id": "1ab725d",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -998,7 +998,7 @@
        "elements": []
       },
       {
-       "id": "e38d32e",
+       "id": "6a81d51",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1013,7 +1013,7 @@
      "isInner": true
     },
     {
-     "id": "45c1e67",
+     "id": "cb4a1d0",
      "elType": "widget",
      "widgetType": "spacer",
      "settings": {
@@ -1025,7 +1025,7 @@
      "elements": []
     },
     {
-     "id": "2407047",
+     "id": "68d4e36",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1042,38 +1042,38 @@
      },
      "elements": [
       {
-       "id": "22a62bc",
+       "id": "6c61569",
        "elType": "widget",
        "widgetType": "accordion",
        "settings": {
         "tabs": [
          {
-          "_id": "5157dad",
+          "_id": "17424d3",
           "tab_title": "¿Dónde se encuentra el Museo de Cera de Tijuana?",
           "tab_content": "<p>Estamos en la Calle 1ª (Artículo 123) #8281, esquina con Av. Madero, Zona Centro, Tijuana, B.C., C.P. 22000, a unas cuadras de la Avenida Revolución.</p>"
          },
          {
-          "_id": "e872ca4",
+          "_id": "cf389e0",
           "tab_title": "¿Cuál es el horario del museo?",
-          "tab_content": "<p>Abrimos de lunes a domingo de 10:00 a 18:00 h. En temporadas especiales el horario puede cambiar; te recomendamos llamar al (664) 688 2478 antes de tu visita.</p>"
+          "tab_content": "<p>En temporada de verano abrimos de lunes a viernes de 10:00 a 18:00 h y sábado y domingo de 10:00 a 19:00 h. En temporada de invierno, de lunes a viernes de 10:00 a 17:00 h y sábado y domingo de 10:00 a 18:00 h.</p>"
          },
          {
-          "_id": "bb423cb",
+          "_id": "a946663",
           "tab_title": "¿Cuánto dura el recorrido?",
           "tab_content": "<p>La mayoría de los visitantes disfruta el recorrido completo por las diez salas en aproximadamente una hora, aunque puedes tomarte el tiempo que quieras para las fotos.</p>"
          },
          {
-          "_id": "399df1f",
+          "_id": "adb39da",
           "tab_title": "¿El museo es apto para niños?",
           "tab_content": "<p>¡Sí! Es un museo pensado para toda la familia. Solo ten en cuenta que la Mazmorra del Terror es oscura y puede asustar a los más pequeños; recórrela de su mano.</p>"
          },
          {
-          "_id": "8b21cd5",
+          "_id": "adcf3fa",
           "tab_title": "¿Atienden grupos escolares y turísticos?",
           "tab_content": "<p>Sí. Escuelas, agencias y empresas pueden solicitar su visita grupal desde la página de Grupos y Escuelas o escribiendo a info@museodeceratijuana.com.</p>"
          },
          {
-          "_id": "482f2c0",
+          "_id": "3bd2a1e",
           "tab_title": "¿Cómo llego desde San Diego?",
           "tab_content": "<p>Cruza por la garita de San Ysidro o El Chaparral y toma un taxi o transporte por aplicación hacia la Zona Centro; el trayecto es corto. Recuerda llevar identificación vigente para tu regreso.</p>"
          }
@@ -1090,7 +1090,7 @@
    "isInner": false
   },
   {
-   "id": "9a627a5",
+   "id": "6662241",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1098,7 +1098,7 @@
     "css_classes": "mct-page-hero",
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+     "url": "https://mct-assets.local/img/figura-miguel-hidalgo.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -1128,7 +1128,7 @@
    },
    "elements": [
     {
-     "id": "32a3a9b",
+     "id": "0315df9",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1153,7 +1153,7 @@
      },
      "elements": [
       {
-       "id": "ff00971",
+       "id": "bb404fa",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1165,7 +1165,7 @@
        "elements": []
       },
       {
-       "id": "feee310",
+       "id": "cecae5f",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1177,7 +1177,7 @@
        "elements": []
       },
       {
-       "id": "f219413",
+       "id": "9183297",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1187,7 +1187,7 @@
        "elements": []
       },
       {
-       "id": "1171233",
+       "id": "e824a80",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1213,7 +1213,7 @@
        },
        "elements": [
         {
-         "id": "b4c47c0",
+         "id": "0df2b1f",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -1230,7 +1230,7 @@
          "elements": []
         },
         {
-         "id": "06e5318",
+         "id": "63a9f1b",
          "elType": "widget",
          "widgetType": "button",
          "settings": {

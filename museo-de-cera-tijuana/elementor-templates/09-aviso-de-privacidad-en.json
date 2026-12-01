@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "e8a0778",
+   "id": "b6a57d7",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -27,7 +27,7 @@
    },
    "elements": [
     {
-     "id": "67fd6c8",
+     "id": "3e233fe",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -38,7 +38,7 @@
      "elements": []
     },
     {
-     "id": "517a58f",
+     "id": "be00dad",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -52,7 +52,7 @@
    "isInner": false
   },
   {
-   "id": "ba47be0",
+   "id": "700ae27",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -72,7 +72,7 @@
    },
    "elements": [
     {
-     "id": "4ebf352",
+     "id": "ecb353c",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {

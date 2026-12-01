@@ -6,7 +6,7 @@ from elementor import (con, heading, kicker, text, button, image, html, shortcod
 
 SLUGS = {
     "home": ("inicio", "home"),
-    "historia": ("historia", "history"),
+    "historia": ("nosotros", "about"),
     "salas": ("salas", "exhibits"),
     "galeria": ("galeria", "gallery"),
     "visita": ("visita", "visit"),
@@ -70,32 +70,24 @@ def cta_band(lang, bg="fachada-centro-tijuana.jpg"):
 
 
 SALAS_ES = [
-    ("prehispanica", "hero-prehispanico.jpg", "01", "Época Prehispánica",
-     "El esplendor de Tenochtitlan, los grandes tlatoanis y las civilizaciones que dieron origen a México, frente a frente con Moctezuma."),
-    ("misiones", "sala-misiones-baja-california.jpg", "02", "Misiones e Historia de Tijuana",
-     "El periodo misionero de Baja California y la evolución de nuestra ciudad fronteriza, de las misiones a la Tijuana de hoy."),
-    ("leyendas", "sala-leyendas.jpg", "03", "Leyendas e Historias",
-     "Relatos que viven en la memoria colectiva y personajes que cambiaron el mundo: J.F. Kennedy, Gandhi y Juan Pablo II."),
-    ("heroes", "hero-heroes-de-mexico.jpg", "04", "Héroes de México",
-     "Los protagonistas de la Independencia y la Revolución: Miguel Hidalgo, Emiliano Zapata y quienes forjaron la nación."),
-    ("espectaculo", "sala-idolos-espectaculo.jpg", "05", "Ídolos del Espectáculo",
-     "Cantinflas, Pedro Infante, Marilyn Monroe y Elvis Presley: estrellas del cine y la música que nunca se apagan."),
-    ("mazmorra", "hero-mazmorra-terror.jpg", "06", "Mazmorra del Terror",
-     "Casi a oscuras te esperan Drácula, Freddy Krueger y el Hombre Lobo. Solo para valientes."),
+    ("historia", "figura-miguel-hidalgo.jpg", "01", "Sala de Historia",
+     "Del esplendor prehispánico a la Independencia: Hidalgo, Cuauhtémoc, Hernán Cortés y los protagonistas que forjaron México."),
+    ("politica", "figura-venustiano-carranza.jpg", "02", "Sala de Política",
+     "Líderes que cambiaron el rumbo de su tiempo: Venustiano Carranza, Mahatma Gandhi, Barack Obama y más."),
+    ("celebridades", "figura-cantinflas.jpg", "03", "Sala de Celebridades",
+     "Cantinflas, María Félix, Lola Beltrán, Ramón Ayala y estrellas de Hollywood para la foto perfecta."),
+    ("terror", "sala-terror-hombre-lobo.jpg", "04", "Mazmorra del Terror",
+     "Casi a oscuras te esperan Drácula, el Hombre Lobo y Freddy Krueger. Solo para valientes."),
 ]
 SALAS_EN = [
-    ("prehispanica", "hero-prehispanico.jpg", "01", "Pre-Hispanic Era",
-     "The splendor of Tenochtitlan, the great tlatoanis and the civilizations that gave birth to Mexico, face to face with Moctezuma."),
-    ("misiones", "sala-misiones-baja-california.jpg", "02", "Missions & Tijuana History",
-     "The missionary period of Baja California and the evolution of our border city, from the missions to today's Tijuana."),
-    ("leyendas", "sala-leyendas.jpg", "03", "Legends & Stories",
-     "Tales that live in our collective memory and people who changed the world: J.F. Kennedy, Gandhi and Pope John Paul II."),
-    ("heroes", "hero-heroes-de-mexico.jpg", "04", "Heroes of Mexico",
-     "The protagonists of Independence and the Revolution: Miguel Hidalgo, Emiliano Zapata and those who forged the nation."),
-    ("espectaculo", "sala-idolos-espectaculo.jpg", "05", "Showbiz Icons",
-     "Cantinflas, Pedro Infante, Marilyn Monroe and Elvis Presley: film and music stars that never fade."),
-    ("mazmorra", "hero-mazmorra-terror.jpg", "06", "Horror Dungeon",
-     "In near darkness, Dracula, Freddy Krueger and the Wolf Man await. For the brave only."),
+    ("historia", "figura-miguel-hidalgo.jpg", "01", "History Hall",
+     "From pre-Hispanic splendor to Independence: Hidalgo, Cuauhtémoc, Hernán Cortés and the protagonists who forged Mexico."),
+    ("politica", "figura-venustiano-carranza.jpg", "02", "Politics Hall",
+     "Leaders who changed the course of their time: Venustiano Carranza, Mahatma Gandhi, Barack Obama and more."),
+    ("celebridades", "figura-cantinflas.jpg", "03", "Celebrities Hall",
+     "Cantinflas, María Félix, Lola Beltrán, Ramón Ayala and Hollywood stars for the perfect photo."),
+    ("terror", "sala-terror-hombre-lobo.jpg", "04", "Horror Dungeon",
+     "In near darkness, Dracula, the Wolf Man and Freddy Krueger await. For the brave only."),
 ]
 
 
@@ -107,7 +99,7 @@ def sala_cards(lang):
             html("<span class='mct-card__num'>%s</span>" % ("SALA " + num if lang == "es" else "HALL " + num)),
             heading(title, "h3", "mct-card__title"),
             text("<p>%s</p>" % desc),
-            cls="mct-card mct-tilt", bg=bg, width=31.5, boxed=False, justify="flex-end",
+            cls="mct-card mct-tilt", bg=bg, width=23.5, boxed=False, justify="flex-end",
             href=U("salas", lang, "#" + anchor), pad_=pad(30), gap=4,
         ))
     return con(*cards, cls="mct-stagger", row=True, wrap=True, boxed=False, gap=24)
@@ -117,37 +109,37 @@ def sala_cards(lang):
 def page_home(lang):
     L = (lambda es, en: es if lang == "es" else en)
     slides = [
-        dict(img="hero-gran-salon.jpg", thumb=L("El museo", "The museum"),
+        dict(img="fachada-museo-de-cera-tijuana.jpg", thumb=L("El museo", "The museum"), focus="center top",
              kicker=L("Desde 1993 · Centro de Tijuana", "Since 1993 · Downtown Tijuana"),
              title=L("Museo de Cera de <em>Tijuana</em>", "Tijuana <em>Wax Museum</em>"),
-             text=L("Más de 80 figuras de cera de héroes, leyendas y estrellas del cine te esperan en el segundo museo de cera más importante de Latinoamérica.",
-                    "More than 80 wax figures of heroes, legends and movie stars await you at the second most important wax museum in Latin America."),
+             text=L("El segundo museo de cera más importante de Latinoamérica: más de 80 figuras de héroes, líderes, estrellas y monstruos te esperan.",
+                    "The second most important wax museum in Latin America: more than 80 figures of heroes, leaders, stars and monsters await you."),
              btn=L("Planea tu visita", "Plan your visit"), url=U("visita", lang),
              btn2=L("Explora las salas", "Explore the halls"), url2=U("salas", lang)),
-        dict(img="hero-prehispanico.jpg", thumb=L("Prehispánico", "Pre-Hispanic"),
-             kicker=L("Sala 01 · Época Prehispánica", "Hall 01 · Pre-Hispanic Era"),
-             title=L("El esplendor de <em>Tenochtitlan</em>", "The splendor of <em>Tenochtitlan</em>"),
-             text=L("Viaja al corazón del México antiguo y mira a los ojos a Moctezuma, entre penachos, jade y templos legendarios.",
-                    "Travel to the heart of ancient Mexico and look Moctezuma in the eye, among feathered headdresses, jade and legendary temples."),
-             btn=L("Descubre la sala", "Discover the hall"), url=U("salas", lang, "#prehispanica"), focus="left center"),
-        dict(img="hero-heroes-de-mexico.jpg", thumb=L("Héroes", "Heroes"),
-             kicker=L("Sala 04 · Héroes de México", "Hall 04 · Heroes of Mexico"),
+        dict(img="figura-miguel-hidalgo.jpg", thumb=L("Historia", "History"), focus="center top",
+             kicker=L("Sala 01 · Historia de México", "Hall 01 · Mexican History"),
              title=L("Héroes que forjaron <em>una nación</em>", "Heroes who forged <em>a nation</em>"),
-             text=L("Hidalgo, Zapata y los protagonistas de la Independencia y la Revolución, recreados con un realismo que impresiona.",
-                    "Hidalgo, Zapata and the protagonists of Independence and the Revolution, recreated with breathtaking realism."),
-             btn=L("Conoce a los héroes", "Meet the heroes"), url=U("salas", lang, "#heroes")),
-        dict(img="sala-idolos-espectaculo.jpg", thumb=L("Espectáculo", "Showbiz"),
-             kicker=L("Sala 05 · Ídolos del Espectáculo", "Hall 05 · Showbiz Icons"),
+             text=L("Miguel Hidalgo toca la campana de Dolores. Cuauhtémoc, Hernán Cortés y el México prehispánico completan el recorrido.",
+                    "Miguel Hidalgo rings the bell of Dolores. Cuauhtémoc, Hernán Cortés and pre-Hispanic Mexico complete the tour."),
+             btn=L("Descubre la sala", "Discover the hall"), url=U("salas", lang, "#historia")),
+        dict(img="figura-cantinflas.jpg", thumb=L("Celebridades", "Celebrities"), focus="center top",
+             kicker=L("Sala 03 · Celebridades", "Hall 03 · Celebrities"),
              title=L("Estrellas que <em>nunca se apagan</em>", "Stars that <em>never fade</em>"),
-             text=L("Cantinflas, Pedro Infante, Marilyn Monroe y Elvis Presley: posa junto a las leyendas del cine y la música.",
-                    "Cantinflas, Pedro Infante, Marilyn Monroe and Elvis Presley: pose next to film and music legends."),
-             btn=L("Ver la sala", "See the hall"), url=U("salas", lang, "#espectaculo")),
-        dict(img="hero-mazmorra-terror.jpg", thumb=L("Terror", "Horror"),
-             kicker=L("Sala 06 · Solo para valientes", "Hall 06 · For the brave only"),
+             text=L("Cantinflas, María Félix, Lola Beltrán y Ramón Ayala: posa junto a las leyendas del cine y la música.",
+                    "Cantinflas, María Félix, Lola Beltrán and Ramón Ayala: pose next to legends of film and music."),
+             btn=L("Ver celebridades", "See the celebrities"), url=U("salas", lang, "#celebridades")),
+        dict(img="figura-maria-felix.jpg", thumb=L("La Doña", "La Doña"), focus="center top",
+             kicker=L("Época de oro del cine mexicano", "Golden age of Mexican cinema"),
+             title=L("La mirada de <em>María Félix</em>", "The gaze of <em>María Félix</em>"),
+             text=L("Cada figura es un retrato tridimensional: la mirada, los gestos y el vestuario de una época irrepetible.",
+                    "Every figure is a three-dimensional portrait: the gaze, the gestures and the wardrobe of an unrepeatable era."),
+             btn=L("Ver la galería", "See the gallery"), url=U("galeria", lang)),
+        dict(img="sala-terror-hombre-lobo.jpg", thumb=L("Terror", "Horror"),
+             kicker=L("Sala 04 · Solo para valientes", "Hall 04 · For the brave only"),
              title=L("¿Te atreves a entrar a <em>la mazmorra</em>?", "Do you dare to enter <em>the dungeon</em>?"),
-             text=L("Casi a oscuras te esperan Drácula, Freddy Krueger y el Hombre Lobo. Tu valor está a punto de ponerse a prueba.",
-                    "In near darkness, Dracula, Freddy Krueger and the Wolf Man are waiting. Your courage is about to be tested."),
-             btn=L("Entra si te atreves", "Enter if you dare"), url=U("salas", lang, "#mazmorra")),
+             text=L("Casi a oscuras te esperan Drácula, el Hombre Lobo y Freddy Krueger. Tu valor está a punto de ponerse a prueba.",
+                    "In near darkness, Dracula, the Wolf Man and Freddy Krueger await. Your courage is about to be tested."),
+             btn=L("Entra si te atreves", "Enter if you dare"), url=U("salas", lang, "#terror")),
     ]
     intro = con(
         con(image("visita-familiar.jpg", "mct-zoom mct-mask-reveal", tilt=True), width=48, boxed=False),
@@ -182,7 +174,7 @@ def page_home(lang):
             heading(L("La Mazmorra del <em>Terror</em>", "The Horror <em>Dungeon</em>"), "h2", "mct-title mct-flicker", "center"),
             text("<p>" + L("En una mazmorra casi a oscuras se esconden los personajes clásicos del terror: Drácula, Freddy Krueger y el Hombre Lobo. Mueve tu linterna… si te atreves.",
                            "In an almost pitch-dark dungeon hide the classic horror characters: Dracula, Freddy Krueger and the Wolf Man. Move your flashlight… if you dare.") + "</p>", "mct-lead mct-center"),
-            button(L("Entra si te atreves", "Enter if you dare"), U("salas", lang, "#mazmorra"), "mct-btn--red", "center"),
+            button(L("Entra si te atreves", "Enter if you dare"), U("salas", lang, "#terror"), "mct-btn--red", "center"),
             cls="mct-linterna__content mct-center", gap=10, align="center",
         ),
         cls="mct-linterna", bg="hero-mazmorra-terror.jpg", min_h=92, justify="center", pad_=pad(120, 24), boxed=True,
@@ -218,7 +210,7 @@ def page_home(lang):
             heading(L("Te esperamos en la <em>Zona Centro</em>", "See you in <em>Downtown Tijuana</em>"), "h2"),
             icon_list([
                 ("fas fa-map-marker-alt", ADDRESS, MAPS_URL),
-                ("fas fa-clock", L("Lunes a domingo · 10:00 a 18:00 h", "Monday to Sunday · 10:00 am to 6:00 pm"), ""),
+                ("fas fa-clock", L("Verano: L–V 10–18 h, S–D 10–19 h · Invierno: L–V 10–17 h, S–D 10–18 h", "Summer: Mon–Fri 10am–6pm, Sat–Sun 10am–7pm · Winter: Mon–Fri 10am–5pm, Sat–Sun 10am–6pm"), ""),
                 ("fas fa-phone", PHONE, TEL),
                 ("fas fa-envelope", EMAIL, "mailto:" + EMAIL),
             ]),
@@ -271,7 +263,7 @@ def page_historia(lang):
         "<div class='mct-timeline__item mct-reveal'><div class='mct-timeline__year'>Today</div><h3>A Tijuana classic</h3><p>Considered the second wax museum of its kind in Latin America, welcoming families, schools and travelers from around the world.</p></div>"
         "</div>")
     els = [
-        page_hero("hero-gran-salon.jpg", L("Nuestra historia", "Our history"),
+        page_hero("fachada-torre-reloj.jpg", L("Nuestra historia", "Our history"),
                   L("Más de tres décadas dando <em>vida a la historia</em>", "Over three decades bringing <em>history to life</em>"),
                   L("Desde 1993, el Museo de Cera de Tijuana es el lugar donde héroes, leyendas y estrellas se encuentran contigo.",
                     "Since 1993, the Tijuana Wax Museum has been the place where heroes, legends and stars come face to face with you.")),
@@ -318,7 +310,7 @@ def page_historia(lang):
     ]
     return dict(
         group="historia",
-        title=L("Historia del Museo de Cera de Tijuana", "History of the Tijuana Wax Museum"),
+        title=L("Nosotros", "About us"),
         rm_title=L("Historia del Museo de Cera de Tijuana | Desde 1993", "History of the Tijuana Wax Museum | Since 1993"),
         rm_desc=L("Inaugurado en 1993, el Museo de Cera de Tijuana es el segundo de su tipo en Latinoamérica, con más de 80 figuras en 10 salas y 4 áreas temáticas.",
                   "Opened in 1993, the Tijuana Wax Museum is the second of its kind in Latin America, with 80+ wax figures in 10 halls and 4 themed areas."),
@@ -333,28 +325,28 @@ def page_salas(lang):
     L = (lambda es, en: es if lang == "es" else en)
     salas = SALAS_ES if lang == "es" else SALAS_EN
     long = {
-        "prehispanica": L("<p>Antes de la llegada de los españoles, Mesoamérica albergó civilizaciones de enorme riqueza cultural. En esta sala, la grandeza de Tenochtitlan cobra vida a través de figuras que representan a sus gobernantes, guerreros y sacerdotes, encabezados por <strong>Moctezuma</strong>.</p><p>Observa los penachos, la joyería de jade y la indumentaria que hablan de un imperio que asombró al mundo.</p>",
-                          "<p>Before the arrival of the Spanish, Mesoamerica was home to civilizations of enormous cultural richness. In this hall, the greatness of Tenochtitlan comes to life through figures representing its rulers, warriors and priests, led by <strong>Moctezuma</strong>.</p><p>Notice the feathered headdresses, jade jewelry and garments that speak of an empire that amazed the world.</p>"),
-        "misiones": L("<p>Las misiones fundadas en la península fueron el origen de muchas de las comunidades de <strong>Baja California</strong>. Esta área recorre el periodo misionero y el encuentro con los pueblos originarios de la región, para después llegar a la historia de <strong>Tijuana</strong>, la ciudad fronteriza que hoy recibe al mundo.</p>",
-                      "<p>The missions founded on the peninsula were the origin of many of <strong>Baja California</strong>'s communities. This area explores the missionary period and the encounter with the region's native peoples, and then continues with the history of <strong>Tijuana</strong>, the border city that welcomes the world today.</p>"),
-        "leyendas": L("<p>Historias que se cuentan de generación en generación y personajes que transformaron el rumbo de la humanidad. Aquí encontrarás líderes universales como <strong>John F. Kennedy</strong>, <strong>Mahatma Gandhi</strong> y <strong>Juan Pablo II</strong>, figuras que invitan a conversar sobre paz, liderazgo y fe.</p>",
-                      "<p>Stories passed down from generation to generation and people who changed the course of humanity. Here you will find world leaders such as <strong>John F. Kennedy</strong>, <strong>Mahatma Gandhi</strong> and <strong>Pope John Paul II</strong>, figures that spark conversations about peace, leadership and faith.</p>"),
-        "heroes": L("<p>De la Independencia a la Revolución, los <strong>Héroes de México</strong> te esperan con la mirada firme de quienes cambiaron la historia. <strong>Miguel Hidalgo</strong>, <strong>Emiliano Zapata</strong> y otros protagonistas aparecen recreados con vestuario y ambientación de época.</p><p>Una sala ideal para estudiantes y para quienes quieren entender el México de hoy.</p>",
-                    "<p>From Independence to the Revolution, the <strong>Heroes of Mexico</strong> await you with the steady gaze of those who changed history. <strong>Miguel Hidalgo</strong>, <strong>Emiliano Zapata</strong> and other protagonists are recreated with period costumes and settings.</p><p>A perfect hall for students and anyone who wants to understand today's Mexico.</p>"),
-        "espectaculo": L("<p>Luces, cámara… ¡cera! Los grandes <strong>ídolos del espectáculo</strong> se reúnen en una sala llena de glamour: <strong>Cantinflas</strong>, <strong>Pedro Infante</strong>, <strong>Marilyn Monroe</strong> y <strong>Elvis Presley</strong>, entre otros. El rincón favorito para las fotos.</p>",
-                         "<p>Lights, camera… wax! The great <strong>showbiz icons</strong> gather in a hall full of glamour: <strong>Cantinflas</strong>, <strong>Pedro Infante</strong>, <strong>Marilyn Monroe</strong> and <strong>Elvis Presley</strong>, among others. Everyone's favorite photo spot.</p>"),
-        "mazmorra": L("<p>No falta un rincón para pasar miedo. En una mazmorra, casi a oscuras, se encuentran los personajes clásicos del terror: <strong>Drácula</strong>, <strong>Freddy Krueger</strong> y el <strong>Hombre Lobo</strong>. ¿Te atreves a recorrerla?</p>",
-                      "<p>There is always a corner for a good scare. In an almost pitch-dark dungeon you will find the classic horror characters: <strong>Dracula</strong>, <strong>Freddy Krueger</strong> and the <strong>Wolf Man</strong>. Do you dare to walk through it?</p>"),
+        "historia": L("<p>Del esplendor de Tenochtitlan al grito de Independencia. Aquí conviven la <strong>época prehispánica</strong>, el <strong>periodo misionero de Baja California</strong>, la <strong>historia de Tijuana</strong> y los <strong>héroes de México</strong>: Miguel Hidalgo, Cuauhtémoc, Hernán Cortés, Moctezuma y Emiliano Zapata.</p>",
+                      "<p>From the splendor of Tenochtitlan to the cry of Independence. Here you will find <strong>pre-Hispanic Mexico</strong>, the <strong>missionary period of Baja California</strong>, <strong>Tijuana history</strong> and the <strong>heroes of Mexico</strong>: Miguel Hidalgo, Cuauhtémoc, Hernán Cortés, Moctezuma and Emiliano Zapata.</p>"),
+        "politica": L("<p>Líderes que marcaron su tiempo, de la Revolución Mexicana a la política mundial: <strong>Venustiano Carranza</strong>, <strong>Mahatma Gandhi</strong>, <strong>Barack Obama</strong>, <strong>J.F. Kennedy</strong> y <strong>Juan Pablo II</strong>. Figuras para conversar sobre paz, liderazgo y fe.</p>",
+                      "<p>Leaders who left their mark, from the Mexican Revolution to world politics: <strong>Venustiano Carranza</strong>, <strong>Mahatma Gandhi</strong>, <strong>Barack Obama</strong>, <strong>J.F. Kennedy</strong> and <strong>Pope John Paul II</strong>. Figures that spark conversations about peace, leadership and faith.</p>"),
+        "celebridades": L("<p>Luces, cámara… ¡cera! <strong>Cantinflas</strong>, <strong>María Félix</strong>, <strong>Lola Beltrán</strong>, <strong>Ramón Ayala</strong>, <strong>Pedro Infante</strong>, <strong>Harrison Ford</strong>, <strong>Leonardo da Vinci</strong>, <strong>Marilyn Monroe</strong> y <strong>Elvis Presley</strong>: ídolos del cine, la música y la cultura, listos para tu mejor foto.</p>",
+                          "<p>Lights, camera… wax! <strong>Cantinflas</strong>, <strong>María Félix</strong>, <strong>Lola Beltrán</strong>, <strong>Ramón Ayala</strong>, <strong>Pedro Infante</strong>, <strong>Harrison Ford</strong>, <strong>Leonardo da Vinci</strong>, <strong>Marilyn Monroe</strong> and <strong>Elvis Presley</strong>: icons of film, music and culture, ready for your best photo.</p>"),
+        "terror": L("<p>No falta un rincón para pasar miedo. En una mazmorra, casi a oscuras, se encuentran los personajes clásicos del terror: <strong>Drácula</strong>, el <strong>Hombre Lobo</strong> y <strong>Freddy Krueger</strong>. ¿Te atreves a recorrerla?</p>",
+                    "<p>There is always a corner for a good scare. In an almost pitch-dark dungeon you will find the classic horror characters: <strong>Dracula</strong>, the <strong>Wolf Man</strong> and <strong>Freddy Krueger</strong>. Do you dare to walk through it?</p>"),
     }
+    main_img = {"historia": "sala-historia-prehispanica.jpg", "politica": "figura-mahatma-gandhi.jpg",
+                "celebridades": "sala-celebridades.jpg", "terror": "sala-terror-hombre-lobo.jpg"}
+    extra_imgs = {"historia": ["figura-miguel-hidalgo.jpg", "figura-venustiano-carranza.jpg"],
+                  "celebridades": ["figura-maria-felix.jpg", "figura-lola-beltran.jpg", "figura-ramon-ayala.jpg", "figura-harrison-ford.jpg"]}
     els = [
-        page_hero("hero-prehispanico.jpg", L("10 salas · 4 áreas temáticas", "10 halls · 4 themed areas"),
+        page_hero("sala-celebridades.jpg", L("10 salas · 4 áreas temáticas", "10 halls · 4 themed areas"),
                   L("Salas del <em>Museo de Cera</em>", "Museum <em>Exhibits</em>"),
                   L("Un recorrido de la época prehispánica a las estrellas de Hollywood, con más de 80 figuras de cera y un rincón para pasar miedo.",
                     "A journey from pre-Hispanic times to Hollywood stars, with more than 80 wax figures and a corner made for chills.")),
         con(sala_cards(lang), pad_=pad(110, 24, 40, 24)),
     ]
     for i, (anchor, bg, num, title, desc) in enumerate(salas):
-        if anchor == "mazmorra":
+        if anchor == "terror":
             els.append(con(
                 con(html("<p class='mct-kicker mct-flicker'>%s %s</p>" % (L("Sala", "Hall"), num)),
                     heading(title, "h2", "mct-title mct-flicker", "center"),
@@ -363,19 +355,22 @@ def page_salas(lang):
                     cls="mct-linterna__content mct-center", gap=10, align="center"),
                 cls="mct-linterna", bg=bg, min_h=92, justify="center", pad_=pad(120, 24), anchor=anchor))
             continue
-        img_col = con(image(bg, "mct-zoom mct-mask-reveal", tilt=True), width=52, boxed=False)
+        img_col = con(image(main_img[anchor], "mct-zoom mct-mask-reveal", tilt=True), width=52, boxed=False)
         txt_col = con(kicker("%s %s" % (L("Sala", "Hall"), num)), heading(title, "h2"), text(long[anchor]),
                       width=42, boxed=False, gap=10, cls="mct-reveal-right" if i % 2 == 0 else "mct-reveal-left")
         cols = [img_col, txt_col] if i % 2 == 0 else [txt_col, img_col]
         els.append(con(*cols, row=True, gap=60, align="center", anchor=anchor, pad_=pad(100, 24)))
+        if anchor in extra_imgs:
+            els.append(con(*[con(image(n, "mct-zoom", "medium_large"), width=23.5 if len(extra_imgs[anchor]) > 2 else 48, boxed=False)
+                             for n in extra_imgs[anchor]], row=True, wrap=True, gap=20, cls="mct-stagger", pad_=pad(0, 24, 40, 24)))
     els.append(cta_band(lang, "hero-gran-salon.jpg"))
     return dict(
         group="salas",
         title=L("Salas del Museo de Cera", "Wax Museum Exhibits"),
         rm_title=L("Salas del Museo de Cera de Tijuana | Héroes, Leyendas y Terror", "Tijuana Wax Museum Exhibits | Heroes, Legends & Horror"),
-        rm_desc=L("Recorre las 10 salas del Museo de Cera de Tijuana: época prehispánica, misiones, héroes de México, ídolos del espectáculo y la mazmorra del terror.",
-                  "Tour the 10 halls of the Tijuana Wax Museum: pre-Hispanic Mexico, Baja California missions, heroes of Mexico, showbiz icons and the horror dungeon."),
-        kw=L("salas museo de cera tijuana,figuras de cera,héroes de méxico,mazmorra del terror",
+        rm_desc=L("Recorre las salas del Museo de Cera de Tijuana: historia de México, política, celebridades como Cantinflas y María Félix, y la mazmorra del terror.",
+                  "Tour the halls of the Tijuana Wax Museum: Mexican history, politics, celebrities like Cantinflas and María Félix, and the horror dungeon."),
+        kw=L("salas museo de cera tijuana,figuras de cera,celebridades de cera,mazmorra del terror",
              "tijuana wax museum exhibits,wax figures,heroes of mexico,horror dungeon"),
         featured="hero-prehispanico.jpg", elements=els, pillar=True,
     )
@@ -384,9 +379,11 @@ def page_salas(lang):
 # =====================================================================  GALERÍA
 def page_galeria(lang):
     L = (lambda es, en: es if lang == "es" else en)
-    imgs = ["hero-gran-salon.jpg", "hero-prehispanico.jpg", "hero-heroes-de-mexico.jpg",
-            "sala-idolos-espectaculo.jpg", "hero-mazmorra-terror.jpg", "sala-misiones-baja-california.jpg",
-            "sala-leyendas.jpg", "taller-escultor-cera.jpg", "visita-familiar.jpg"]
+    imgs = ["fachada-museo-de-cera-tijuana.jpg", "figura-cantinflas.jpg", "figura-mahatma-gandhi.jpg",
+            "sala-terror-hombre-lobo.jpg", "figura-maria-felix.jpg", "sala-historia-prehispanica.jpg",
+            "figura-ramon-ayala.jpg", "figura-lola-beltran.jpg", "figura-miguel-hidalgo.jpg",
+            "sala-celebridades.jpg", "figura-venustiano-carranza.jpg", "figura-harrison-ford.jpg",
+            "sala-terror-vampiro.jpg", "figura-leonardo-da-vinci.jpg", "fachada-entrada-museo.jpg"]
     els = [
         page_hero("sala-idolos-espectaculo.jpg", L("Galería", "Gallery"),
                   L("Un vistazo a la <em>magia de la cera</em>", "A glimpse of the <em>magic of wax</em>"),
@@ -424,8 +421,8 @@ def faq_items(lang):
          L("Estamos en la Calle 1ª (Artículo 123) #8281, esquina con Av. Madero, Zona Centro, Tijuana, B.C., C.P. 22000, a unas cuadras de la Avenida Revolución.",
            "We are at Calle 1ª (Artículo 123) #8281, corner of Av. Madero, Zona Centro (Downtown), Tijuana, B.C. 22000, a few blocks from Avenida Revolución.")),
         (L("¿Cuál es el horario del museo?", "What are the museum's opening hours?"),
-         L("Abrimos de lunes a domingo de 10:00 a 18:00 h. En temporadas especiales el horario puede cambiar; te recomendamos llamar al (664) 688 2478 antes de tu visita.",
-           "We are open Monday to Sunday from 10:00 am to 6:00 pm. Hours may change during special seasons; we recommend calling +52 (664) 688 2478 before your visit.")),
+         L("En temporada de verano abrimos de lunes a viernes de 10:00 a 18:00 h y sábado y domingo de 10:00 a 19:00 h. En temporada de invierno, de lunes a viernes de 10:00 a 17:00 h y sábado y domingo de 10:00 a 18:00 h.",
+           "In summer season we are open Monday to Friday 10am–6pm and Saturday–Sunday 10am–7pm. In winter season, Monday to Friday 10am–5pm and Saturday–Sunday 10am–6pm.")),
         (L("¿Cuánto dura el recorrido?", "How long does the tour take?"),
          L("La mayoría de los visitantes disfruta el recorrido completo por las diez salas en aproximadamente una hora, aunque puedes tomarte el tiempo que quieras para las fotos.",
            "Most visitors enjoy the full tour of the ten halls in about an hour, but you can take as long as you like for photos.")),
@@ -476,7 +473,7 @@ def page_visita(lang):
                 row=True, wrap=True, boxed=False, gap=20, cls="mct-stagger",
             ),
             con(
-                icon_list([("fas fa-clock", L("Lunes a domingo · 10:00 a 18:00 h", "Monday to Sunday · 10:00 am to 6:00 pm"), ""),
+                icon_list([("fas fa-clock", L("Verano: L–V 10–18 h, S–D 10–19 h · Invierno: L–V 10–17 h, S–D 10–18 h", "Summer: Mon–Fri 10am–6pm, Sat–Sun 10am–7pm · Winter: Mon–Fri 10am–5pm, Sat–Sun 10am–6pm"), ""),
                            ("fas fa-hourglass-half", L("Duración aproximada del recorrido: 1 hora", "Approximate tour length: 1 hour"), ""),
                            ("fas fa-phone", L("Informes: ", "Info: ") + PHONE, TEL)]),
                 boxed=False, align="center", pad_=pad(40, 0, 0, 0),
@@ -635,7 +632,7 @@ def page_contacto(lang):
                     ("fas fa-map-marker-alt", ADDRESS, MAPS_URL),
                     ("fas fa-phone", PHONE, TEL),
                     ("fas fa-envelope", EMAIL, "mailto:" + EMAIL),
-                    ("fas fa-clock", L("Lunes a domingo · 10:00 a 18:00 h", "Monday to Sunday · 10:00 am to 6:00 pm"), ""),
+                    ("fas fa-clock", L("Verano: L–V 10–18 h, S–D 10–19 h · Invierno: L–V 10–17 h, S–D 10–18 h", "Summer: Mon–Fri 10am–6pm, Sat–Sun 10am–7pm · Winter: Mon–Fri 10am–5pm, Sat–Sun 10am–6pm"), ""),
                 ]),
                 width=40, boxed=False, gap=14, cls="mct-reveal-left",
             ),

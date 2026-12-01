@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "c74d664",
+   "id": "748ef23",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -19,7 +19,7 @@
     },
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/visita-familiar.jpg",
+     "url": "https://mct-assets.local/img/fachada-entrada-museo.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -49,7 +49,7 @@
    },
    "elements": [
     {
-     "id": "c216262",
+     "id": "0c60992",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -60,7 +60,7 @@
      "elements": []
     },
     {
-     "id": "09c57d7",
+     "id": "47053d9",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -71,7 +71,7 @@
      "elements": []
     },
     {
-     "id": "57f2835",
+     "id": "144692c",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -84,7 +84,7 @@
    "isInner": false
   },
   {
-   "id": "5690644",
+   "id": "e9ee4f3",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -107,7 +107,7 @@
    },
    "elements": [
     {
-     "id": "2be64b6",
+     "id": "90e1108",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -132,7 +132,7 @@
      },
      "elements": [
       {
-       "id": "4a93c5b",
+       "id": "8974ff8",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -144,7 +144,7 @@
        "elements": []
       },
       {
-       "id": "8a1265b",
+       "id": "41236a5",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -159,7 +159,7 @@
      "isInner": true
     },
     {
-     "id": "a6a25f3",
+     "id": "a52901c",
      "elType": "widget",
      "widgetType": "spacer",
      "settings": {
@@ -171,7 +171,7 @@
      "elements": []
     },
     {
-     "id": "0e3bc58",
+     "id": "274a3f0",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -197,7 +197,7 @@
      },
      "elements": [
       {
-       "id": "dcf053e",
+       "id": "f32d188",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -215,7 +215,7 @@
        "elements": []
       },
       {
-       "id": "8a999b8",
+       "id": "e9f1add",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -233,7 +233,7 @@
        "elements": []
       },
       {
-       "id": "4e18829",
+       "id": "a17fc29",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -251,7 +251,7 @@
        "elements": []
       },
       {
-       "id": "e2ee293",
+       "id": "002a04d",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -275,7 +275,7 @@
    "isInner": false
   },
   {
-   "id": "53da686",
+   "id": "58243f0",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -299,7 +299,7 @@
    },
    "elements": [
     {
-     "id": "66cce56",
+     "id": "03e4c31",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -335,7 +335,7 @@
      },
      "elements": [
       {
-       "id": "1a2af1c",
+       "id": "52db3ec",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -346,7 +346,7 @@
        "elements": []
       },
       {
-       "id": "aee34fd",
+       "id": "292413c",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -357,7 +357,7 @@
        "elements": []
       },
       {
-       "id": "629e1dd",
+       "id": "d5589f6",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -366,12 +366,12 @@
        "elements": []
       },
       {
-       "id": "2b5559e",
+       "id": "54e4e90",
        "elType": "widget",
        "widgetType": "image",
        "settings": {
         "image": {
-         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+         "url": "https://mct-assets.local/img/figura-miguel-hidalgo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -385,7 +385,7 @@
      "isInner": true
     },
     {
-     "id": "12ec06d",
+     "id": "70d83f4",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -414,14 +414,14 @@
      },
      "elements": [
       {
-       "id": "e49c7bf",
+       "id": "c01ad77",
        "elType": "widget",
        "widgetType": "form",
        "settings": {
         "form_name": "Group booking",
         "form_fields": [
          {
-          "_id": "039bf2d",
+          "_id": "8fd2d8a",
           "custom_id": "name",
           "field_type": "text",
           "field_label": "Contact name",
@@ -431,7 +431,7 @@
           "width_mobile": "100"
          },
          {
-          "_id": "db006b0",
+          "_id": "fcfee41",
           "custom_id": "institution",
           "field_type": "text",
           "field_label": "School, agency or company",
@@ -441,7 +441,7 @@
           "width_mobile": "100"
          },
          {
-          "_id": "f384b82",
+          "_id": "91e3a11",
           "custom_id": "email",
           "field_type": "email",
           "field_label": "Email",
@@ -451,7 +451,7 @@
           "width_mobile": "100"
          },
          {
-          "_id": "dde3c93",
+          "_id": "e59eea1",
           "custom_id": "phone",
           "field_type": "tel",
           "field_label": "Phone / WhatsApp",
@@ -461,7 +461,7 @@
           "width_mobile": "100"
          },
          {
-          "_id": "f02b374",
+          "_id": "38815a3",
           "custom_id": "date",
           "field_type": "date",
           "field_label": "Preferred date",
@@ -471,7 +471,7 @@
           "width_mobile": "100"
          },
          {
-          "_id": "83d7b1c",
+          "_id": "4778568",
           "custom_id": "people",
           "field_type": "number",
           "field_label": "Number of people",
@@ -481,7 +481,7 @@
           "width_mobile": "100"
          },
          {
-          "_id": "3b2a093",
+          "_id": "9817895",
           "custom_id": "message",
           "field_type": "textarea",
           "field_label": "Comments",

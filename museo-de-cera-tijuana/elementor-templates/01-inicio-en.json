@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "ef3d6b7",
+   "id": "e55e314",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -20,15 +20,15 @@
    },
    "elements": [
     {
-     "id": "6b13088",
+     "id": "35e4b4e",
      "elType": "widget",
      "widgetType": "mct-slider-3d",
      "settings": {
       "slides": [
        {
-        "_id": "e903859",
+        "_id": "0c76470",
         "image": {
-         "url": "https://mct-assets.local/img/hero-gran-salon.jpg",
+         "url": "https://mct-assets.local/img/fachada-museo-de-cera-tijuana.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -36,7 +36,7 @@
         "thumb_label": "The museum",
         "kicker": "Since 1993 · Downtown Tijuana",
         "title": "Tijuana <em>Wax Museum</em>",
-        "text": "More than 80 wax figures of heroes, legends and movie stars await you at the second most important wax museum in Latin America.",
+        "text": "The second most important wax museum in Latin America: more than 80 figures of heroes, leaders, stars and monsters await you.",
         "btn_text": "Plan your visit",
         "btn_link": {
          "url": "/en/visit/",
@@ -51,23 +51,23 @@
          "nofollow": "",
          "custom_attributes": ""
         },
-        "focus": "center center"
+        "focus": "center top"
        },
        {
-        "_id": "01352b9",
+        "_id": "75a476f",
         "image": {
-         "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+         "url": "https://mct-assets.local/img/figura-miguel-hidalgo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
         },
-        "thumb_label": "Pre-Hispanic",
-        "kicker": "Hall 01 · Pre-Hispanic Era",
-        "title": "The splendor of <em>Tenochtitlan</em>",
-        "text": "Travel to the heart of ancient Mexico and look Moctezuma in the eye, among feathered headdresses, jade and legendary temples.",
+        "thumb_label": "History",
+        "kicker": "Hall 01 · Mexican History",
+        "title": "Heroes who forged <em>a nation</em>",
+        "text": "Miguel Hidalgo rings the bell of Dolores. Cuauhtémoc, Hernán Cortés and pre-Hispanic Mexico complete the tour.",
         "btn_text": "Discover the hall",
         "btn_link": {
-         "url": "/en/exhibits/#prehispanica",
+         "url": "/en/exhibits/#historia",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -79,51 +79,23 @@
          "nofollow": "",
          "custom_attributes": ""
         },
-        "focus": "left center"
+        "focus": "center top"
        },
        {
-        "_id": "fcde573",
+        "_id": "5fa8202",
         "image": {
-         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+         "url": "https://mct-assets.local/img/figura-cantinflas.jpg",
          "id": "",
          "alt": "",
          "source": "library"
         },
-        "thumb_label": "Heroes",
-        "kicker": "Hall 04 · Heroes of Mexico",
-        "title": "Heroes who forged <em>a nation</em>",
-        "text": "Hidalgo, Zapata and the protagonists of Independence and the Revolution, recreated with breathtaking realism.",
-        "btn_text": "Meet the heroes",
-        "btn_link": {
-         "url": "/en/exhibits/#heroes",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        },
-        "btn2_text": "",
-        "btn2_link": {
-         "url": "",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        },
-        "focus": "center center"
-       },
-       {
-        "_id": "78b3d3e",
-        "image": {
-         "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "thumb_label": "Showbiz",
-        "kicker": "Hall 05 · Showbiz Icons",
+        "thumb_label": "Celebrities",
+        "kicker": "Hall 03 · Celebrities",
         "title": "Stars that <em>never fade</em>",
-        "text": "Cantinflas, Pedro Infante, Marilyn Monroe and Elvis Presley: pose next to film and music legends.",
-        "btn_text": "See the hall",
+        "text": "Cantinflas, María Félix, Lola Beltrán and Ramón Ayala: pose next to legends of film and music.",
+        "btn_text": "See the celebrities",
         "btn_link": {
-         "url": "/en/exhibits/#espectaculo",
+         "url": "/en/exhibits/#celebridades",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -135,23 +107,51 @@
          "nofollow": "",
          "custom_attributes": ""
         },
-        "focus": "center center"
+        "focus": "center top"
        },
        {
-        "_id": "27a7f27",
+        "_id": "56b039a",
         "image": {
-         "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+         "url": "https://mct-assets.local/img/figura-maria-felix.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "La Doña",
+        "kicker": "Golden age of Mexican cinema",
+        "title": "The gaze of <em>María Félix</em>",
+        "text": "Every figure is a three-dimensional portrait: the gaze, the gestures and the wardrobe of an unrepeatable era.",
+        "btn_text": "See the gallery",
+        "btn_link": {
+         "url": "/en/gallery/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "",
+        "btn2_link": {
+         "url": "",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center top"
+       },
+       {
+        "_id": "dff1839",
+        "image": {
+         "url": "https://mct-assets.local/img/sala-terror-hombre-lobo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
         },
         "thumb_label": "Horror",
-        "kicker": "Hall 06 · For the brave only",
+        "kicker": "Hall 04 · For the brave only",
         "title": "Do you dare to enter <em>the dungeon</em>?",
-        "text": "In near darkness, Dracula, Freddy Krueger and the Wolf Man are waiting. Your courage is about to be tested.",
+        "text": "In near darkness, Dracula, the Wolf Man and Freddy Krueger await. Your courage is about to be tested.",
         "btn_text": "Enter if you dare",
         "btn_link": {
-         "url": "/en/exhibits/#mazmorra",
+         "url": "/en/exhibits/#terror",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -178,7 +178,7 @@
    "isInner": false
   },
   {
-   "id": "965d285",
+   "id": "98f835e",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -194,7 +194,7 @@
    },
    "elements": [
     {
-     "id": "07d3f23",
+     "id": "c732f20",
      "elType": "widget",
      "widgetType": "shortcode",
      "settings": {
@@ -206,7 +206,7 @@
    "isInner": false
   },
   {
-   "id": "f1a695d",
+   "id": "40a1f3f",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -232,7 +232,7 @@
    },
    "elements": [
     {
-     "id": "1673de3",
+     "id": "e4287a7",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -260,12 +260,12 @@
      },
      "elements": [
       {
-       "id": "ce6adb0",
+       "id": "cf2f088",
        "elType": "widget",
        "widgetType": "image",
        "settings": {
         "image": {
-         "url": "https://mct-assets.local/img/visita-familiar.jpg",
+         "url": "https://mct-assets.local/img/fachada-entrada-museo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -285,7 +285,7 @@
      "isInner": true
     },
     {
-     "id": "eed4536",
+     "id": "b776882",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -321,7 +321,7 @@
      },
      "elements": [
       {
-       "id": "1013d01",
+       "id": "e4ecc66",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -332,7 +332,7 @@
        "elements": []
       },
       {
-       "id": "b776882",
+       "id": "df5822d",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -343,7 +343,7 @@
        "elements": []
       },
       {
-       "id": "40a1f3f",
+       "id": "52aabb7",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -352,7 +352,7 @@
        "elements": []
       },
       {
-       "id": "14a4c2e",
+       "id": "1673de3",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -378,7 +378,7 @@
        },
        "elements": [
         {
-         "id": "a8c784e",
+         "id": "6b2fb03",
          "elType": "widget",
          "widgetType": "counter",
          "settings": {
@@ -392,7 +392,7 @@
          "elements": []
         },
         {
-         "id": "9dcbece",
+         "id": "de90220",
          "elType": "widget",
          "widgetType": "counter",
          "settings": {
@@ -406,7 +406,7 @@
          "elements": []
         },
         {
-         "id": "aca700c",
+         "id": "cafa6c7",
          "elType": "widget",
          "widgetType": "counter",
          "settings": {
@@ -420,7 +420,7 @@
          "elements": []
         },
         {
-         "id": "7338f73",
+         "id": "ce6adb0",
          "elType": "widget",
          "widgetType": "counter",
          "settings": {
@@ -437,13 +437,13 @@
        "isInner": true
       },
       {
-       "id": "419f82b",
+       "id": "1013d01",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
         "text": "Discover our story",
         "link": {
-         "url": "/en/history/",
+         "url": "/en/about/",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -460,7 +460,7 @@
    "isInner": false
   },
   {
-   "id": "06b325e",
+   "id": "7453abd",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -483,7 +483,7 @@
    },
    "elements": [
     {
-     "id": "c5d9862",
+     "id": "7338f73",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -508,7 +508,7 @@
      },
      "elements": [
       {
-       "id": "e324971",
+       "id": "a8c784e",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -520,7 +520,7 @@
        "elements": []
       },
       {
-       "id": "8c82e0f",
+       "id": "9dcbece",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -532,7 +532,7 @@
        "elements": []
       },
       {
-       "id": "420016a",
+       "id": "aca700c",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -545,7 +545,7 @@
      "isInner": true
     },
     {
-     "id": "7151649",
+     "id": "14a4c2e",
      "elType": "widget",
      "widgetType": "spacer",
      "settings": {
@@ -557,7 +557,7 @@
      "elements": []
     },
     {
-     "id": "11b39e6",
+     "id": "7ce3f88",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -583,7 +583,7 @@
      },
      "elements": [
       {
-       "id": "d3ade8c",
+       "id": "e324971",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -591,7 +591,7 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 31.5
+         "size": 23.5
         },
         "width_tablet": {
          "unit": "%",
@@ -610,7 +610,7 @@
         },
         "background_background": "classic",
         "background_image": {
-         "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+         "url": "https://mct-assets.local/img/figura-miguel-hidalgo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -629,7 +629,179 @@
         },
         "html_tag": "a",
         "link": {
-         "url": "/en/exhibits/#prehispanica",
+         "url": "/en/exhibits/#historia",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "419f82b",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>HALL 01</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "eed4536",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "History Hall",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "f1a695d",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>From pre-Hispanic splendor to Independence: Hidalgo, Cuauhtémoc, Hernán Cortés and the protagonists who forged Mexico.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7151649",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 23.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/figura-venustiano-carranza.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/en/exhibits/#politica",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "8c82e0f",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<span class='mct-card__num'>HALL 02</span>"
+         },
+         "elements": []
+        },
+        {
+         "id": "420016a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Politics Hall",
+          "header_size": "h3",
+          "_css_classes": "mct-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "c5d9862",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Leaders who changed the course of their time: Venustiano Carranza, Mahatma Gandhi, Barack Obama and more.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "d3ade8c",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "mct-card mct-tilt",
+        "width": {
+         "unit": "%",
+         "size": 23.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://mct-assets.local/img/figura-cantinflas.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "flex_justify_content": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "30",
+         "right": "30",
+         "bottom": "30",
+         "left": "30",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/en/exhibits/#celebridades",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -641,7 +813,7 @@
          "elType": "widget",
          "widgetType": "html",
          "settings": {
-          "html": "<span class='mct-card__num'>HALL 01</span>"
+          "html": "<span class='mct-card__num'>HALL 03</span>"
          },
          "elements": []
         },
@@ -650,7 +822,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Pre-Hispanic Era",
+          "title": "Celebrities Hall",
           "header_size": "h3",
           "_css_classes": "mct-card__title"
          },
@@ -661,7 +833,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>The splendor of Tenochtitlan, the great tlatoanis and the civilizations that gave birth to Mexico, face to face with Moctezuma.</p>"
+          "editor": "<p>Cantinflas, María Félix, Lola Beltrán, Ramón Ayala and Hollywood stars for the perfect photo.</p>"
          },
          "elements": []
         }
@@ -677,7 +849,7 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 31.5
+         "size": 23.5
         },
         "width_tablet": {
          "unit": "%",
@@ -696,7 +868,7 @@
         },
         "background_background": "classic",
         "background_image": {
-         "url": "https://mct-assets.local/img/sala-misiones-baja-california.jpg",
+         "url": "https://mct-assets.local/img/sala-terror-hombre-lobo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -715,7 +887,7 @@
         },
         "html_tag": "a",
         "link": {
-         "url": "/en/exhibits/#misiones",
+         "url": "/en/exhibits/#terror",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -727,356 +899,12 @@
          "elType": "widget",
          "widgetType": "html",
          "settings": {
-          "html": "<span class='mct-card__num'>HALL 02</span>"
-         },
-         "elements": []
-        },
-        {
-         "id": "43ae791",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "Missions & Tijuana History",
-          "header_size": "h3",
-          "_css_classes": "mct-card__title"
-         },
-         "elements": []
-        },
-        {
-         "id": "af28fc8",
-         "elType": "widget",
-         "widgetType": "text-editor",
-         "settings": {
-          "editor": "<p>The missionary period of Baja California and the evolution of our border city, from the missions to today's Tijuana.</p>"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "7453abd",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "css_classes": "mct-card mct-tilt",
-        "width": {
-         "unit": "%",
-         "size": 31.5
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 50
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "flex_gap": {
-         "unit": "px",
-         "size": 4,
-         "column": "4",
-         "row": "4",
-         "isLinked": true
-        },
-        "background_background": "classic",
-        "background_image": {
-         "url": "https://mct-assets.local/img/sala-leyendas.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover",
-        "background_repeat": "no-repeat",
-        "flex_justify_content": "flex-end",
-        "padding": {
-         "unit": "px",
-         "top": "30",
-         "right": "30",
-         "bottom": "30",
-         "left": "30",
-         "isLinked": true
-        },
-        "html_tag": "a",
-        "link": {
-         "url": "/en/exhibits/#leyendas",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "7ce3f88",
-         "elType": "widget",
-         "widgetType": "html",
-         "settings": {
-          "html": "<span class='mct-card__num'>HALL 03</span>"
-         },
-         "elements": []
-        },
-        {
-         "id": "dc661e6",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "Legends & Stories",
-          "header_size": "h3",
-          "_css_classes": "mct-card__title"
-         },
-         "elements": []
-        },
-        {
-         "id": "aa0ea45",
-         "elType": "widget",
-         "widgetType": "text-editor",
-         "settings": {
-          "editor": "<p>Tales that live in our collective memory and people who changed the world: J.F. Kennedy, Gandhi and Pope John Paul II.</p>"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "fddef9d",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "css_classes": "mct-card mct-tilt",
-        "width": {
-         "unit": "%",
-         "size": 31.5
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 50
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "flex_gap": {
-         "unit": "px",
-         "size": 4,
-         "column": "4",
-         "row": "4",
-         "isLinked": true
-        },
-        "background_background": "classic",
-        "background_image": {
-         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover",
-        "background_repeat": "no-repeat",
-        "flex_justify_content": "flex-end",
-        "padding": {
-         "unit": "px",
-         "top": "30",
-         "right": "30",
-         "bottom": "30",
-         "left": "30",
-         "isLinked": true
-        },
-        "html_tag": "a",
-        "link": {
-         "url": "/en/exhibits/#heroes",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "a2cad6f",
-         "elType": "widget",
-         "widgetType": "html",
-         "settings": {
           "html": "<span class='mct-card__num'>HALL 04</span>"
          },
          "elements": []
         },
         {
-         "id": "27ac538",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "Heroes of Mexico",
-          "header_size": "h3",
-          "_css_classes": "mct-card__title"
-         },
-         "elements": []
-        },
-        {
-         "id": "5760c31",
-         "elType": "widget",
-         "widgetType": "text-editor",
-         "settings": {
-          "editor": "<p>The protagonists of Independence and the Revolution: Miguel Hidalgo, Emiliano Zapata and those who forged the nation.</p>"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "fdea6ec",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "css_classes": "mct-card mct-tilt",
-        "width": {
-         "unit": "%",
-         "size": 31.5
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 50
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "flex_gap": {
-         "unit": "px",
-         "size": 4,
-         "column": "4",
-         "row": "4",
-         "isLinked": true
-        },
-        "background_background": "classic",
-        "background_image": {
-         "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover",
-        "background_repeat": "no-repeat",
-        "flex_justify_content": "flex-end",
-        "padding": {
-         "unit": "px",
-         "top": "30",
-         "right": "30",
-         "bottom": "30",
-         "left": "30",
-         "isLinked": true
-        },
-        "html_tag": "a",
-        "link": {
-         "url": "/en/exhibits/#espectaculo",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "f3b9035",
-         "elType": "widget",
-         "widgetType": "html",
-         "settings": {
-          "html": "<span class='mct-card__num'>HALL 05</span>"
-         },
-         "elements": []
-        },
-        {
-         "id": "5d68900",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "Showbiz Icons",
-          "header_size": "h3",
-          "_css_classes": "mct-card__title"
-         },
-         "elements": []
-        },
-        {
-         "id": "d1f0a64",
-         "elType": "widget",
-         "widgetType": "text-editor",
-         "settings": {
-          "editor": "<p>Cantinflas, Pedro Infante, Marilyn Monroe and Elvis Presley: film and music stars that never fade.</p>"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "b256f2d",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "css_classes": "mct-card mct-tilt",
-        "width": {
-         "unit": "%",
-         "size": 31.5
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 50
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "flex_gap": {
-         "unit": "px",
-         "size": 4,
-         "column": "4",
-         "row": "4",
-         "isLinked": true
-        },
-        "background_background": "classic",
-        "background_image": {
-         "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover",
-        "background_repeat": "no-repeat",
-        "flex_justify_content": "flex-end",
-        "padding": {
-         "unit": "px",
-         "top": "30",
-         "right": "30",
-         "bottom": "30",
-         "left": "30",
-         "isLinked": true
-        },
-        "html_tag": "a",
-        "link": {
-         "url": "/en/exhibits/#mazmorra",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "e8b9e0d",
-         "elType": "widget",
-         "widgetType": "html",
-         "settings": {
-          "html": "<span class='mct-card__num'>HALL 06</span>"
-         },
-         "elements": []
-        },
-        {
-         "id": "54f4b59",
+         "id": "43ae791",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1087,11 +915,11 @@
          "elements": []
         },
         {
-         "id": "f156a13",
+         "id": "af28fc8",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>In near darkness, Dracula, Freddy Krueger and the Wolf Man await. For the brave only.</p>"
+          "editor": "<p>In near darkness, Dracula, the Wolf Man and Freddy Krueger await. For the brave only.</p>"
          },
          "elements": []
         }
@@ -1102,7 +930,7 @@
      "isInner": true
     },
     {
-     "id": "33552b9",
+     "id": "aa0ea45",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1118,7 +946,7 @@
      },
      "elements": [
       {
-       "id": "cb37370",
+       "id": "dc661e6",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
@@ -1142,7 +970,7 @@
    "isInner": false
   },
   {
-   "id": "0de4892",
+   "id": "5d68900",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1150,7 +978,7 @@
     "css_classes": "mct-linterna",
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+     "url": "https://mct-assets.local/img/sala-terror-vampiro.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -1174,7 +1002,7 @@
    },
    "elements": [
     {
-     "id": "b3e54f0",
+     "id": "f3b9035",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1199,7 +1027,7 @@
      },
      "elements": [
       {
-       "id": "baf47fc",
+       "id": "a2cad6f",
        "elType": "widget",
        "widgetType": "html",
        "settings": {
@@ -1208,7 +1036,7 @@
        "elements": []
       },
       {
-       "id": "586cb3f",
+       "id": "27ac538",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1220,7 +1048,7 @@
        "elements": []
       },
       {
-       "id": "a5a60b4",
+       "id": "5760c31",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1230,13 +1058,13 @@
        "elements": []
       },
       {
-       "id": "bb24e14",
+       "id": "fddef9d",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
         "text": "Enter if you dare",
         "link": {
-         "url": "/en/exhibits/#mazmorra",
+         "url": "/en/exhibits/#terror",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -1254,7 +1082,7 @@
    "isInner": false
   },
   {
-   "id": "986b98c",
+   "id": "06b325e",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1277,7 +1105,7 @@
    },
    "elements": [
     {
-     "id": "f2f62b1",
+     "id": "e8b9e0d",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1302,7 +1130,7 @@
      },
      "elements": [
       {
-       "id": "dd4d49a",
+       "id": "d1f0a64",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1314,7 +1142,7 @@
        "elements": []
       },
       {
-       "id": "457b5d3",
+       "id": "fdea6ec",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1329,7 +1157,7 @@
      "isInner": true
     },
     {
-     "id": "6aa78ea",
+     "id": "54f4b59",
      "elType": "widget",
      "widgetType": "spacer",
      "settings": {
@@ -1341,7 +1169,7 @@
      "elements": []
     },
     {
-     "id": "f177eca",
+     "id": "33552b9",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1367,7 +1195,7 @@
      },
      "elements": [
       {
-       "id": "692b982",
+       "id": "f156a13",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -1399,7 +1227,7 @@
        "elements": []
       },
       {
-       "id": "6ab17db",
+       "id": "b256f2d",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -1431,7 +1259,7 @@
        "elements": []
       },
       {
-       "id": "2e7a897",
+       "id": "11b39e6",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -1463,7 +1291,7 @@
        "elements": []
       },
       {
-       "id": "47fa521",
+       "id": "cb37370",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -1501,7 +1329,7 @@
    "isInner": false
   },
   {
-   "id": "c732f20",
+   "id": "47fa521",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1526,7 +1354,7 @@
    },
    "elements": [
     {
-     "id": "dff1839",
+     "id": "692b982",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1562,7 +1390,7 @@
      },
      "elements": [
       {
-       "id": "faa5dfb",
+       "id": "baf47fc",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1573,7 +1401,7 @@
        "elements": []
       },
       {
-       "id": "ab683b4",
+       "id": "586cb3f",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1584,13 +1412,13 @@
        "elements": []
       },
       {
-       "id": "0c76470",
+       "id": "dd4d49a",
        "elType": "widget",
        "widgetType": "icon-list",
        "settings": {
         "icon_list": [
          {
-          "_id": "fd000e0",
+          "_id": "a5a60b4",
           "text": "Calle 1ª (Artículo 123) #8281, esq. Av. Madero, Zona Centro, Tijuana, B.C. 22000",
           "selected_icon": {
            "value": "fas fa-map-marker-alt",
@@ -1604,15 +1432,15 @@
           }
          },
          {
-          "_id": "c63bf59",
-          "text": "Monday to Sunday · 10:00 am to 6:00 pm",
+          "_id": "bb24e14",
+          "text": "Summer: Mon–Fri 10am–6pm, Sat–Sun 10am–7pm · Winter: Mon–Fri 10am–5pm, Sat–Sun 10am–6pm",
           "selected_icon": {
            "value": "fas fa-clock",
            "library": "fa-solid"
           }
          },
          {
-          "_id": "98faad5",
+          "_id": "b3e54f0",
           "text": "(664) 688 2478",
           "selected_icon": {
            "value": "fas fa-phone",
@@ -1626,7 +1454,7 @@
           }
          },
          {
-          "_id": "812618f",
+          "_id": "0de4892",
           "text": "info@museodeceratijuana.com",
           "selected_icon": {
            "value": "fas fa-envelope",
@@ -1649,7 +1477,7 @@
        "elements": []
       },
       {
-       "id": "56b039a",
+       "id": "6aa78ea",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1674,7 +1502,7 @@
        },
        "elements": [
         {
-         "id": "75a476f",
+         "id": "457b5d3",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -1691,7 +1519,7 @@
          "elements": []
         },
         {
-         "id": "5fa8202",
+         "id": "f2f62b1",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -1714,7 +1542,7 @@
      "isInner": true
     },
     {
-     "id": "e55e314",
+     "id": "2e7a897",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1743,7 +1571,7 @@
      },
      "elements": [
       {
-       "id": "35e4b4e",
+       "id": "6ab17db",
        "elType": "widget",
        "widgetType": "google_maps",
        "settings": {
@@ -1767,7 +1595,7 @@
    "isInner": false
   },
   {
-   "id": "4a3b920",
+   "id": "812618f",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1790,7 +1618,7 @@
    },
    "elements": [
     {
-     "id": "c5673ff",
+     "id": "faa5dfb",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1815,7 +1643,7 @@
      },
      "elements": [
       {
-       "id": "98f835e",
+       "id": "f177eca",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1827,7 +1655,7 @@
        "elements": []
       },
       {
-       "id": "a1b7ab8",
+       "id": "986b98c",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1842,7 +1670,7 @@
      "isInner": true
     },
     {
-     "id": "7443cfb",
+     "id": "ab683b4",
      "elType": "widget",
      "widgetType": "spacer",
      "settings": {
@@ -1854,7 +1682,7 @@
      "elements": []
     },
     {
-     "id": "eee33cc",
+     "id": "fd000e0",
      "elType": "widget",
      "widgetType": "posts",
      "settings": {
@@ -1883,7 +1711,7 @@
      "elements": []
     },
     {
-     "id": "8981cf1",
+     "id": "98faad5",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1899,7 +1727,7 @@
      },
      "elements": [
       {
-       "id": "0df1bf8",
+       "id": "c63bf59",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
@@ -1923,7 +1751,7 @@
    "isInner": false
   },
   {
-   "id": "9636ef8",
+   "id": "e903859",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1931,7 +1759,7 @@
     "css_classes": "mct-page-hero",
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/fachada-centro-tijuana.jpg",
+     "url": "https://mct-assets.local/img/banner-calle-museo.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -1961,7 +1789,7 @@
    },
    "elements": [
     {
-     "id": "54572a8",
+     "id": "4a3b920",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1986,7 +1814,7 @@
      },
      "elements": [
       {
-       "id": "ac07f4c",
+       "id": "a1b7ab8",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1998,7 +1826,7 @@
        "elements": []
       },
       {
-       "id": "043a852",
+       "id": "c5673ff",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -2010,7 +1838,7 @@
        "elements": []
       },
       {
-       "id": "9955d50",
+       "id": "7443cfb",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -2020,7 +1848,7 @@
        "elements": []
       },
       {
-       "id": "3549ce3",
+       "id": "8981cf1",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2046,7 +1874,7 @@
        },
        "elements": [
         {
-         "id": "339c8f1",
+         "id": "eee33cc",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -2063,7 +1891,7 @@
          "elements": []
         },
         {
-         "id": "a67b396",
+         "id": "0df1bf8",
          "elType": "widget",
          "widgetType": "button",
          "settings": {

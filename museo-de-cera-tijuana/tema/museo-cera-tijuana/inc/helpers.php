@@ -32,7 +32,7 @@ function mct_t( $es, $en ) {
 
 /**
  * URL de una página por su clave interna (_mct_group) en el idioma actual.
- * Claves: home, historia, salas, galeria, visita, grupos, blog, contacto, privacidad.
+ * Claves: home, historia (Nosotros), salas, galeria, visita, grupos, blog, contacto, privacidad.
  */
 function mct_page_url( $group, $lang = null ) {
 	$lang  = $lang ? $lang : mct_lang();
@@ -67,7 +67,7 @@ function mct_logo_html() {
 		$id  = get_theme_mod( 'custom_logo' );
 		$img = wp_get_attachment_image( $id, 'full', false, array( 'alt' => mct_info( 'name' ), 'loading' => 'eager' ) );
 	} else {
-		$img = '<img src="' . esc_url( MCT_URI . 'assets/img/logo-museo-de-cera-tijuana.png' ) . '" alt="' . esc_attr( mct_info( 'name' ) ) . '" width="235" height="64" loading="eager">';
+		$img = '<img src="' . esc_url( MCT_URI . 'assets/img/logo-oficial-museo-de-cera-claro.png' ) . '" alt="' . esc_attr( mct_info( 'name' ) ) . '" width="138" height="64" loading="eager">';
 	}
 	return '<a class="mct-logo" href="' . esc_url( mct_page_url( 'home' ) ) . '" rel="home">' . $img . '</a>';
 }

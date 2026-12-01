@@ -15,7 +15,7 @@ function mct_museum_schema() {
 	$i    = mct_info();
 	$lang = mct_lang();
 	$same = array_values( array_filter( array( $i['facebook'], $i['instagram'], $i['tiktok'], $i['tripadvisor'] ) ) );
-	$logo = has_custom_logo() ? wp_get_attachment_image_url( get_theme_mod( 'custom_logo' ), 'full' ) : MCT_URI . 'assets/img/logo-museo-de-cera-tijuana.png';
+	$logo = has_custom_logo() ? wp_get_attachment_image_url( get_theme_mod( 'custom_logo' ), 'full' ) : MCT_URI . 'assets/img/logo-oficial-museo-de-cera.png';
 
 	$schema = array(
 		'@type'                     => array( 'Museum', 'TouristAttraction' ),
@@ -27,7 +27,7 @@ function mct_museum_schema() {
 			: 'Inaugurado en 1993, el Museo de Cera de Tijuana es considerado el segundo de su tipo en Latinoamérica, con más de 80 figuras de cera de personajes históricos, artistas y leyendas del cine en diez salas.',
 		'url'                       => home_url( '/' ),
 		'logo'                      => $logo,
-		'image'                     => MCT_URI . 'assets/img/hero-gran-salon.jpg',
+		'image'                     => MCT_URI . 'assets/img/fachada-museo-de-cera-tijuana.jpg',
 		'telephone'                 => $i['phone_e164'],
 		'email'                     => $i['email'],
 		'foundingDate'              => $i['founded'],
@@ -50,10 +50,17 @@ function mct_museum_schema() {
 			'longitude' => $i['lng'],
 		),
 		'hasMap'                    => $i['maps_url'],
+		// Horario de invierno; en verano cierra una hora más tarde (L–V 18:00, S–D 19:00).
 		'openingHoursSpecification' => array(
 			array(
 				'@type'     => 'OpeningHoursSpecification',
-				'dayOfWeek' => array( 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday' ),
+				'dayOfWeek' => array( 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday' ),
+				'opens'     => '10:00',
+				'closes'    => '17:00',
+			),
+			array(
+				'@type'     => 'OpeningHoursSpecification',
+				'dayOfWeek' => array( 'Saturday', 'Sunday' ),
 				'opens'     => '10:00',
 				'closes'    => '18:00',
 			),
@@ -139,7 +146,7 @@ add_action(
 	'wp_head',
 	function () {
 		if ( is_front_page() ) {
-			$hero = get_option( 'mct_hero_preload', MCT_URI . 'assets/img/hero-gran-salon.jpg' );
+			$hero = get_option( 'mct_hero_preload', MCT_URI . 'assets/img/fachada-museo-de-cera-tijuana.jpg' );
 			echo '<link rel="preload" as="image" href="' . esc_url( $hero ) . '" fetchpriority="high">' . "\n";
 		}
 	},

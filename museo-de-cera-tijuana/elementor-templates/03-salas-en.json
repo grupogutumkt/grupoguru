@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "5da8771",
+   "id": "c38593a",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -19,7 +19,7 @@
     },
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+     "url": "https://mct-assets.local/img/sala-celebridades.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -49,7 +49,7 @@
    },
    "elements": [
     {
-     "id": "aa03a0f",
+     "id": "09732f8",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -60,7 +60,7 @@
      "elements": []
     },
     {
-     "id": "9ad15af",
+     "id": "f0e34cf",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -71,7 +71,7 @@
      "elements": []
     },
     {
-     "id": "c5cd4b0",
+     "id": "a1ecb45",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -84,7 +84,7 @@
    "isInner": false
   },
   {
-   "id": "f4bf098",
+   "id": "8921613",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -100,7 +100,7 @@
    },
    "elements": [
     {
-     "id": "7f268a2",
+     "id": "cfe04b3",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -126,7 +126,7 @@
      },
      "elements": [
       {
-       "id": "b00e138",
+       "id": "c026737",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -134,7 +134,7 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 31.5
+         "size": 23.5
         },
         "width_tablet": {
          "unit": "%",
@@ -153,7 +153,7 @@
         },
         "background_background": "classic",
         "background_image": {
-         "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+         "url": "https://mct-assets.local/img/figura-miguel-hidalgo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -172,7 +172,7 @@
         },
         "html_tag": "a",
         "link": {
-         "url": "/en/exhibits/#prehispanica",
+         "url": "/en/exhibits/#historia",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -180,7 +180,7 @@
        },
        "elements": [
         {
-         "id": "d7936eb",
+         "id": "725180f",
          "elType": "widget",
          "widgetType": "html",
          "settings": {
@@ -189,22 +189,22 @@
          "elements": []
         },
         {
-         "id": "bdcaf2d",
+         "id": "6930caa",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Pre-Hispanic Era",
+          "title": "History Hall",
           "header_size": "h3",
           "_css_classes": "mct-card__title"
          },
          "elements": []
         },
         {
-         "id": "1949c3a",
+         "id": "47bd426",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>The splendor of Tenochtitlan, the great tlatoanis and the civilizations that gave birth to Mexico, face to face with Moctezuma.</p>"
+          "editor": "<p>From pre-Hispanic splendor to Independence: Hidalgo, Cuauhtémoc, Hernán Cortés and the protagonists who forged Mexico.</p>"
          },
          "elements": []
         }
@@ -212,7 +212,7 @@
        "isInner": true
       },
       {
-       "id": "caf5628",
+       "id": "85f38e6",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -220,7 +220,7 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 31.5
+         "size": 23.5
         },
         "width_tablet": {
          "unit": "%",
@@ -239,7 +239,7 @@
         },
         "background_background": "classic",
         "background_image": {
-         "url": "https://mct-assets.local/img/sala-misiones-baja-california.jpg",
+         "url": "https://mct-assets.local/img/figura-venustiano-carranza.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -258,7 +258,7 @@
         },
         "html_tag": "a",
         "link": {
-         "url": "/en/exhibits/#misiones",
+         "url": "/en/exhibits/#politica",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -266,7 +266,7 @@
        },
        "elements": [
         {
-         "id": "a41d4e6",
+         "id": "0bd88ff",
          "elType": "widget",
          "widgetType": "html",
          "settings": {
@@ -275,22 +275,22 @@
          "elements": []
         },
         {
-         "id": "ff7a532",
+         "id": "7b169e3",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Missions & Tijuana History",
+          "title": "Politics Hall",
           "header_size": "h3",
           "_css_classes": "mct-card__title"
          },
          "elements": []
         },
         {
-         "id": "6ffd0d1",
+         "id": "d27c67e",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>The missionary period of Baja California and the evolution of our border city, from the missions to today's Tijuana.</p>"
+          "editor": "<p>Leaders who changed the course of their time: Venustiano Carranza, Mahatma Gandhi, Barack Obama and more.</p>"
          },
          "elements": []
         }
@@ -298,7 +298,7 @@
        "isInner": true
       },
       {
-       "id": "376392d",
+       "id": "7eda6c7",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -306,7 +306,7 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 31.5
+         "size": 23.5
         },
         "width_tablet": {
          "unit": "%",
@@ -325,7 +325,7 @@
         },
         "background_background": "classic",
         "background_image": {
-         "url": "https://mct-assets.local/img/sala-leyendas.jpg",
+         "url": "https://mct-assets.local/img/figura-cantinflas.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -344,7 +344,7 @@
         },
         "html_tag": "a",
         "link": {
-         "url": "/en/exhibits/#leyendas",
+         "url": "/en/exhibits/#celebridades",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -352,7 +352,7 @@
        },
        "elements": [
         {
-         "id": "b31a526",
+         "id": "7209088",
          "elType": "widget",
          "widgetType": "html",
          "settings": {
@@ -361,22 +361,22 @@
          "elements": []
         },
         {
-         "id": "f7f0670",
+         "id": "3516f1b",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Legends & Stories",
+          "title": "Celebrities Hall",
           "header_size": "h3",
           "_css_classes": "mct-card__title"
          },
          "elements": []
         },
         {
-         "id": "b4101be",
+         "id": "abac1b5",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Tales that live in our collective memory and people who changed the world: J.F. Kennedy, Gandhi and Pope John Paul II.</p>"
+          "editor": "<p>Cantinflas, María Félix, Lola Beltrán, Ramón Ayala and Hollywood stars for the perfect photo.</p>"
          },
          "elements": []
         }
@@ -384,7 +384,7 @@
        "isInner": true
       },
       {
-       "id": "23fa03b",
+       "id": "97f34e3",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -392,7 +392,7 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 31.5
+         "size": 23.5
         },
         "width_tablet": {
          "unit": "%",
@@ -411,7 +411,7 @@
         },
         "background_background": "classic",
         "background_image": {
-         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+         "url": "https://mct-assets.local/img/sala-terror-hombre-lobo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -430,7 +430,7 @@
         },
         "html_tag": "a",
         "link": {
-         "url": "/en/exhibits/#heroes",
+         "url": "/en/exhibits/#terror",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -438,7 +438,7 @@
        },
        "elements": [
         {
-         "id": "d3ceb32",
+         "id": "cd2672b",
          "elType": "widget",
          "widgetType": "html",
          "settings": {
@@ -447,179 +447,7 @@
          "elements": []
         },
         {
-         "id": "541ee05",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "Heroes of Mexico",
-          "header_size": "h3",
-          "_css_classes": "mct-card__title"
-         },
-         "elements": []
-        },
-        {
-         "id": "238ece2",
-         "elType": "widget",
-         "widgetType": "text-editor",
-         "settings": {
-          "editor": "<p>The protagonists of Independence and the Revolution: Miguel Hidalgo, Emiliano Zapata and those who forged the nation.</p>"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "1d4583c",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "css_classes": "mct-card mct-tilt",
-        "width": {
-         "unit": "%",
-         "size": 31.5
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 50
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "flex_gap": {
-         "unit": "px",
-         "size": 4,
-         "column": "4",
-         "row": "4",
-         "isLinked": true
-        },
-        "background_background": "classic",
-        "background_image": {
-         "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover",
-        "background_repeat": "no-repeat",
-        "flex_justify_content": "flex-end",
-        "padding": {
-         "unit": "px",
-         "top": "30",
-         "right": "30",
-         "bottom": "30",
-         "left": "30",
-         "isLinked": true
-        },
-        "html_tag": "a",
-        "link": {
-         "url": "/en/exhibits/#espectaculo",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "e06512f",
-         "elType": "widget",
-         "widgetType": "html",
-         "settings": {
-          "html": "<span class='mct-card__num'>HALL 05</span>"
-         },
-         "elements": []
-        },
-        {
-         "id": "0246001",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "Showbiz Icons",
-          "header_size": "h3",
-          "_css_classes": "mct-card__title"
-         },
-         "elements": []
-        },
-        {
-         "id": "105b671",
-         "elType": "widget",
-         "widgetType": "text-editor",
-         "settings": {
-          "editor": "<p>Cantinflas, Pedro Infante, Marilyn Monroe and Elvis Presley: film and music stars that never fade.</p>"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "48004db",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "css_classes": "mct-card mct-tilt",
-        "width": {
-         "unit": "%",
-         "size": 31.5
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 50
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "flex_gap": {
-         "unit": "px",
-         "size": 4,
-         "column": "4",
-         "row": "4",
-         "isLinked": true
-        },
-        "background_background": "classic",
-        "background_image": {
-         "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover",
-        "background_repeat": "no-repeat",
-        "flex_justify_content": "flex-end",
-        "padding": {
-         "unit": "px",
-         "top": "30",
-         "right": "30",
-         "bottom": "30",
-         "left": "30",
-         "isLinked": true
-        },
-        "html_tag": "a",
-        "link": {
-         "url": "/en/exhibits/#mazmorra",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "33e5562",
-         "elType": "widget",
-         "widgetType": "html",
-         "settings": {
-          "html": "<span class='mct-card__num'>HALL 06</span>"
-         },
-         "elements": []
-        },
-        {
-         "id": "40fe84c",
+         "id": "70211a8",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -630,11 +458,11 @@
          "elements": []
         },
         {
-         "id": "2ba6f73",
+         "id": "6521dad",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>In near darkness, Dracula, Freddy Krueger and the Wolf Man await. For the brave only.</p>"
+          "editor": "<p>In near darkness, Dracula, the Wolf Man and Freddy Krueger await. For the brave only.</p>"
          },
          "elements": []
         }
@@ -648,7 +476,7 @@
    "isInner": false
   },
   {
-   "id": "735959b",
+   "id": "d7936eb",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -661,7 +489,7 @@
      "row": "60",
      "isLinked": true
     },
-    "_element_id": "prehispanica",
+    "_element_id": "historia",
     "flex_align_items": "center",
     "padding": {
      "unit": "px",
@@ -674,7 +502,7 @@
    },
    "elements": [
     {
-     "id": "443bd4a",
+     "id": "c1c4e6c",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -686,6 +514,726 @@
       "width_tablet": {
        "unit": "%",
        "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "ebaf50b",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/sala-historia-prehispanica.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "large",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "mct-zoom mct-mask-reveal"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "5da8771",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 42
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "aa03a0f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Hall 01",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "9ad15af",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "History Hall",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "c5cd4b0",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>From the splendor of Tenochtitlan to the cry of Independence. Here you will find <strong>pre-Hispanic Mexico</strong>, the <strong>missionary period of Baja California</strong>, <strong>Tijuana history</strong> and the <strong>heroes of Mexico</strong>: Miguel Hidalgo, Cuauhtémoc, Hernán Cortés, Moctezuma and Emiliano Zapata.</p>"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "ff7a532",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_wrap": "wrap",
+    "css_classes": "mct-stagger",
+    "flex_gap": {
+     "unit": "px",
+     "size": 20,
+     "column": "20",
+     "row": "20",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "24",
+     "bottom": "40",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "1949c3a",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "bdcaf2d",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/figura-miguel-hidalgo.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "medium_large",
+        "_css_classes": "mct-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "a41d4e6",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "b00e138",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/figura-venustiano-carranza.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "medium_large",
+        "_css_classes": "mct-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "d3ceb32",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "_element_id": "politica",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "100",
+     "right": "24",
+     "bottom": "100",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "376392d",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 42
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "b31a526",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Hall 02",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "f7f0670",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Politics Hall",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "b4101be",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Leaders who left their mark, from the Mexican Revolution to world politics: <strong>Venustiano Carranza</strong>, <strong>Mahatma Gandhi</strong>, <strong>Barack Obama</strong>, <strong>J.F. Kennedy</strong> and <strong>Pope John Paul II</strong>. Figures that spark conversations about peace, leadership and faith.</p>"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "caf5628",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 52
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "6ffd0d1",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/figura-mahatma-gandhi.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "large",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "mct-zoom mct-mask-reveal"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "1d4583c",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "_element_id": "celebridades",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "100",
+     "right": "24",
+     "bottom": "100",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "238ece2",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 52
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "541ee05",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/sala-celebridades.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "large",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "mct-zoom mct-mask-reveal"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "105b671",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 42
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "23fa03b",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Hall 03",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "e06512f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Celebrities Hall",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "0246001",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Lights, camera… wax! <strong>Cantinflas</strong>, <strong>María Félix</strong>, <strong>Lola Beltrán</strong>, <strong>Ramón Ayala</strong>, <strong>Pedro Infante</strong>, <strong>Harrison Ford</strong>, <strong>Leonardo da Vinci</strong>, <strong>Marilyn Monroe</strong> and <strong>Elvis Presley</strong>: icons of film, music and culture, ready for your best photo.</p>"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "9340a41",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_wrap": "wrap",
+    "css_classes": "mct-stagger",
+    "flex_gap": {
+     "unit": "px",
+     "size": 20,
+     "column": "20",
+     "row": "20",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "24",
+     "bottom": "40",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "40fe84c",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 23.5
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 50
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "33e5562",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/figura-maria-felix.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "medium_large",
+        "_css_classes": "mct-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "48004db",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 23.5
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 50
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "2ba6f73",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/figura-lola-beltran.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "medium_large",
+        "_css_classes": "mct-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "f4bf098",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 23.5
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 50
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "7f268a2",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/figura-ramon-ayala.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "medium_large",
+        "_css_classes": "mct-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "443bd4a",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 23.5
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 50
       },
       "width_mobile": {
        "unit": "%",
@@ -707,89 +1255,13 @@
        "widgetType": "image",
        "settings": {
         "image": {
-         "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+         "url": "https://mct-assets.local/img/figura-harrison-ford.jpg",
          "id": "",
          "alt": "",
          "source": "library"
         },
-        "image_size": "large",
-        "motion_fx_motion_fx_mouse": "yes",
-        "motion_fx_tilt_effect": "yes",
-        "motion_fx_tilt_speed": {
-         "unit": "px",
-         "size": 4
-        },
-        "_css_classes": "mct-zoom mct-mask-reveal"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    },
-    {
-     "id": "038e7a7",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "css_classes": "mct-reveal-right",
-      "width": {
-       "unit": "%",
-       "size": 42
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100
-      },
-      "flex_gap": {
-       "unit": "px",
-       "size": 10,
-       "column": "10",
-       "row": "10",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "0",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": true
-      }
-     },
-     "elements": [
-      {
-       "id": "9340a41",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Hall 01",
-        "header_size": "p",
-        "_css_classes": "mct-kicker"
-       },
-       "elements": []
-      },
-      {
-       "id": "72d95e2",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Pre-Hispanic Era",
-        "header_size": "h2",
-        "_css_classes": "mct-title"
-       },
-       "elements": []
-      },
-      {
-       "id": "c87a123",
-       "elType": "widget",
-       "widgetType": "text-editor",
-       "settings": {
-        "editor": "<p>Before the arrival of the Spanish, Mesoamerica was home to civilizations of enormous cultural richness. In this hall, the greatness of Tenochtitlan comes to life through figures representing its rulers, warriors and priests, led by <strong>Moctezuma</strong>.</p><p>Notice the feathered headdresses, jade jewelry and garments that speak of an empire that amazed the world.</p>"
+        "image_size": "medium_large",
+        "_css_classes": "mct-zoom"
        },
        "elements": []
       }
@@ -800,624 +1272,16 @@
    "isInner": false
   },
   {
-   "id": "8586fc7",
-   "elType": "container",
-   "settings": {
-    "content_width": "boxed",
-    "flex_direction": "row",
-    "flex_direction_mobile": "column",
-    "flex_gap": {
-     "unit": "px",
-     "size": 60,
-     "column": "60",
-     "row": "60",
-     "isLinked": true
-    },
-    "_element_id": "misiones",
-    "flex_align_items": "center",
-    "padding": {
-     "unit": "px",
-     "top": "100",
-     "right": "24",
-     "bottom": "100",
-     "left": "24",
-     "isLinked": false
-    }
-   },
-   "elements": [
-    {
-     "id": "61c6af4",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "css_classes": "mct-reveal-left",
-      "width": {
-       "unit": "%",
-       "size": 42
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100
-      },
-      "flex_gap": {
-       "unit": "px",
-       "size": 10,
-       "column": "10",
-       "row": "10",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "0",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": true
-      }
-     },
-     "elements": [
-      {
-       "id": "0365cce",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Hall 02",
-        "header_size": "p",
-        "_css_classes": "mct-kicker"
-       },
-       "elements": []
-      },
-      {
-       "id": "ced68e2",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Missions & Tijuana History",
-        "header_size": "h2",
-        "_css_classes": "mct-title"
-       },
-       "elements": []
-      },
-      {
-       "id": "2789d5a",
-       "elType": "widget",
-       "widgetType": "text-editor",
-       "settings": {
-        "editor": "<p>The missions founded on the peninsula were the origin of many of <strong>Baja California</strong>'s communities. This area explores the missionary period and the encounter with the region's native peoples, and then continues with the history of <strong>Tijuana</strong>, the border city that welcomes the world today.</p>"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    },
-    {
-     "id": "3bd13e3",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "width": {
-       "unit": "%",
-       "size": 52
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100
-      },
-      "padding": {
-       "unit": "px",
-       "top": "0",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": true
-      }
-     },
-     "elements": [
-      {
-       "id": "3af187d",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://mct-assets.local/img/sala-misiones-baja-california.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "large",
-        "motion_fx_motion_fx_mouse": "yes",
-        "motion_fx_tilt_effect": "yes",
-        "motion_fx_tilt_speed": {
-         "unit": "px",
-         "size": 4
-        },
-        "_css_classes": "mct-zoom mct-mask-reveal"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    }
-   ],
-   "isInner": false
-  },
-  {
-   "id": "08a6f30",
-   "elType": "container",
-   "settings": {
-    "content_width": "boxed",
-    "flex_direction": "row",
-    "flex_direction_mobile": "column",
-    "flex_gap": {
-     "unit": "px",
-     "size": 60,
-     "column": "60",
-     "row": "60",
-     "isLinked": true
-    },
-    "_element_id": "leyendas",
-    "flex_align_items": "center",
-    "padding": {
-     "unit": "px",
-     "top": "100",
-     "right": "24",
-     "bottom": "100",
-     "left": "24",
-     "isLinked": false
-    }
-   },
-   "elements": [
-    {
-     "id": "3696889",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "width": {
-       "unit": "%",
-       "size": 52
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100
-      },
-      "padding": {
-       "unit": "px",
-       "top": "0",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": true
-      }
-     },
-     "elements": [
-      {
-       "id": "1e20f34",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://mct-assets.local/img/sala-leyendas.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "large",
-        "motion_fx_motion_fx_mouse": "yes",
-        "motion_fx_tilt_effect": "yes",
-        "motion_fx_tilt_speed": {
-         "unit": "px",
-         "size": 4
-        },
-        "_css_classes": "mct-zoom mct-mask-reveal"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    },
-    {
-     "id": "da17d5c",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "css_classes": "mct-reveal-right",
-      "width": {
-       "unit": "%",
-       "size": 42
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100
-      },
-      "flex_gap": {
-       "unit": "px",
-       "size": 10,
-       "column": "10",
-       "row": "10",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "0",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": true
-      }
-     },
-     "elements": [
-      {
-       "id": "2b95465",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Hall 03",
-        "header_size": "p",
-        "_css_classes": "mct-kicker"
-       },
-       "elements": []
-      },
-      {
-       "id": "457d0fc",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Legends & Stories",
-        "header_size": "h2",
-        "_css_classes": "mct-title"
-       },
-       "elements": []
-      },
-      {
-       "id": "008fd83",
-       "elType": "widget",
-       "widgetType": "text-editor",
-       "settings": {
-        "editor": "<p>Stories passed down from generation to generation and people who changed the course of humanity. Here you will find world leaders such as <strong>John F. Kennedy</strong>, <strong>Mahatma Gandhi</strong> and <strong>Pope John Paul II</strong>, figures that spark conversations about peace, leadership and faith.</p>"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    }
-   ],
-   "isInner": false
-  },
-  {
-   "id": "70a7246",
-   "elType": "container",
-   "settings": {
-    "content_width": "boxed",
-    "flex_direction": "row",
-    "flex_direction_mobile": "column",
-    "flex_gap": {
-     "unit": "px",
-     "size": 60,
-     "column": "60",
-     "row": "60",
-     "isLinked": true
-    },
-    "_element_id": "heroes",
-    "flex_align_items": "center",
-    "padding": {
-     "unit": "px",
-     "top": "100",
-     "right": "24",
-     "bottom": "100",
-     "left": "24",
-     "isLinked": false
-    }
-   },
-   "elements": [
-    {
-     "id": "e47ce09",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "css_classes": "mct-reveal-left",
-      "width": {
-       "unit": "%",
-       "size": 42
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100
-      },
-      "flex_gap": {
-       "unit": "px",
-       "size": 10,
-       "column": "10",
-       "row": "10",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "0",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": true
-      }
-     },
-     "elements": [
-      {
-       "id": "2f30832",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Hall 04",
-        "header_size": "p",
-        "_css_classes": "mct-kicker"
-       },
-       "elements": []
-      },
-      {
-       "id": "fe5e7cd",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Heroes of Mexico",
-        "header_size": "h2",
-        "_css_classes": "mct-title"
-       },
-       "elements": []
-      },
-      {
-       "id": "e71d355",
-       "elType": "widget",
-       "widgetType": "text-editor",
-       "settings": {
-        "editor": "<p>From Independence to the Revolution, the <strong>Heroes of Mexico</strong> await you with the steady gaze of those who changed history. <strong>Miguel Hidalgo</strong>, <strong>Emiliano Zapata</strong> and other protagonists are recreated with period costumes and settings.</p><p>A perfect hall for students and anyone who wants to understand today's Mexico.</p>"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    },
-    {
-     "id": "1bdd4f7",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "width": {
-       "unit": "%",
-       "size": 52
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100
-      },
-      "padding": {
-       "unit": "px",
-       "top": "0",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": true
-      }
-     },
-     "elements": [
-      {
-       "id": "7dceb09",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "large",
-        "motion_fx_motion_fx_mouse": "yes",
-        "motion_fx_tilt_effect": "yes",
-        "motion_fx_tilt_speed": {
-         "unit": "px",
-         "size": 4
-        },
-        "_css_classes": "mct-zoom mct-mask-reveal"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    }
-   ],
-   "isInner": false
-  },
-  {
-   "id": "fbdd1be",
-   "elType": "container",
-   "settings": {
-    "content_width": "boxed",
-    "flex_direction": "row",
-    "flex_direction_mobile": "column",
-    "flex_gap": {
-     "unit": "px",
-     "size": 60,
-     "column": "60",
-     "row": "60",
-     "isLinked": true
-    },
-    "_element_id": "espectaculo",
-    "flex_align_items": "center",
-    "padding": {
-     "unit": "px",
-     "top": "100",
-     "right": "24",
-     "bottom": "100",
-     "left": "24",
-     "isLinked": false
-    }
-   },
-   "elements": [
-    {
-     "id": "492e855",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "width": {
-       "unit": "%",
-       "size": 52
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100
-      },
-      "padding": {
-       "unit": "px",
-       "top": "0",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": true
-      }
-     },
-     "elements": [
-      {
-       "id": "ed5fd95",
-       "elType": "widget",
-       "widgetType": "image",
-       "settings": {
-        "image": {
-         "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "image_size": "large",
-        "motion_fx_motion_fx_mouse": "yes",
-        "motion_fx_tilt_effect": "yes",
-        "motion_fx_tilt_speed": {
-         "unit": "px",
-         "size": 4
-        },
-        "_css_classes": "mct-zoom mct-mask-reveal"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    },
-    {
-     "id": "71b783f",
-     "elType": "container",
-     "settings": {
-      "content_width": "full",
-      "flex_direction": "column",
-      "css_classes": "mct-reveal-right",
-      "width": {
-       "unit": "%",
-       "size": 42
-      },
-      "width_tablet": {
-       "unit": "%",
-       "size": 100
-      },
-      "width_mobile": {
-       "unit": "%",
-       "size": 100
-      },
-      "flex_gap": {
-       "unit": "px",
-       "size": 10,
-       "column": "10",
-       "row": "10",
-       "isLinked": true
-      },
-      "padding": {
-       "unit": "px",
-       "top": "0",
-       "right": "0",
-       "bottom": "0",
-       "left": "0",
-       "isLinked": true
-      }
-     },
-     "elements": [
-      {
-       "id": "3ecb5e7",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Hall 05",
-        "header_size": "p",
-        "_css_classes": "mct-kicker"
-       },
-       "elements": []
-      },
-      {
-       "id": "8d9a71e",
-       "elType": "widget",
-       "widgetType": "heading",
-       "settings": {
-        "title": "Showbiz Icons",
-        "header_size": "h2",
-        "_css_classes": "mct-title"
-       },
-       "elements": []
-      },
-      {
-       "id": "3b74958",
-       "elType": "widget",
-       "widgetType": "text-editor",
-       "settings": {
-        "editor": "<p>Lights, camera… wax! The great <strong>showbiz icons</strong> gather in a hall full of glamour: <strong>Cantinflas</strong>, <strong>Pedro Infante</strong>, <strong>Marilyn Monroe</strong> and <strong>Elvis Presley</strong>, among others. Everyone's favorite photo spot.</p>"
-       },
-       "elements": []
-      }
-     ],
-     "isInner": true
-    }
-   ],
-   "isInner": false
-  },
-  {
-   "id": "1c636c4",
+   "id": "3bd13e3",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
     "flex_direction": "column",
     "css_classes": "mct-linterna",
-    "_element_id": "mazmorra",
+    "_element_id": "terror",
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+     "url": "https://mct-assets.local/img/sala-terror-hombre-lobo.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -1441,7 +1305,7 @@
    },
    "elements": [
     {
-     "id": "43f0092",
+     "id": "3af187d",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1466,16 +1330,16 @@
      },
      "elements": [
       {
-       "id": "9fab27c",
+       "id": "72d95e2",
        "elType": "widget",
        "widgetType": "html",
        "settings": {
-        "html": "<p class='mct-kicker mct-flicker'>Hall 06</p>"
+        "html": "<p class='mct-kicker mct-flicker'>Hall 04</p>"
        },
        "elements": []
       },
       {
-       "id": "8492418",
+       "id": "c87a123",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1487,17 +1351,17 @@
        "elements": []
       },
       {
-       "id": "8aae52c",
+       "id": "038e7a7",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
-        "editor": "<p>There is always a corner for a good scare. In an almost pitch-dark dungeon you will find the classic horror characters: <strong>Dracula</strong>, <strong>Freddy Krueger</strong> and the <strong>Wolf Man</strong>. Do you dare to walk through it?</p>",
+        "editor": "<p>There is always a corner for a good scare. In an almost pitch-dark dungeon you will find the classic horror characters: <strong>Dracula</strong>, the <strong>Wolf Man</strong> and <strong>Freddy Krueger</strong>. Do you dare to walk through it?</p>",
         "_css_classes": "mct-lead mct-center"
        },
        "elements": []
       },
       {
-       "id": "fc72041",
+       "id": "735959b",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
@@ -1521,7 +1385,7 @@
    "isInner": false
   },
   {
-   "id": "aebf2fd",
+   "id": "2b95465",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1529,7 +1393,7 @@
     "css_classes": "mct-page-hero",
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/hero-gran-salon.jpg",
+     "url": "https://mct-assets.local/img/fachada-museo-de-cera-tijuana.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -1559,7 +1423,7 @@
    },
    "elements": [
     {
-     "id": "7a5d210",
+     "id": "3696889",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1584,7 +1448,7 @@
      },
      "elements": [
       {
-       "id": "86996b6",
+       "id": "0365cce",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1596,7 +1460,7 @@
        "elements": []
       },
       {
-       "id": "410b3ec",
+       "id": "ced68e2",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1608,7 +1472,7 @@
        "elements": []
       },
       {
-       "id": "2c66e22",
+       "id": "2789d5a",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1618,7 +1482,7 @@
        "elements": []
       },
       {
-       "id": "d2ff4e0",
+       "id": "1e20f34",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1644,7 +1508,7 @@
        },
        "elements": [
         {
-         "id": "07bc068",
+         "id": "61c6af4",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -1661,7 +1525,7 @@
          "elements": []
         },
         {
-         "id": "f57ce71",
+         "id": "8586fc7",
          "elType": "widget",
          "widgetType": "button",
          "settings": {

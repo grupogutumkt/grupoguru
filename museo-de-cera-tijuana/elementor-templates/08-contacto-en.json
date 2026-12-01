@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "1d54bbc",
+   "id": "f041cdd",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -19,7 +19,7 @@
     },
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/fachada-centro-tijuana.jpg",
+     "url": "https://mct-assets.local/img/banner-calle-museo.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -49,7 +49,7 @@
    },
    "elements": [
     {
-     "id": "a395698",
+     "id": "a2e2f5a",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -60,7 +60,7 @@
      "elements": []
     },
     {
-     "id": "c48e763",
+     "id": "dacd2ef",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -71,7 +71,7 @@
      "elements": []
     },
     {
-     "id": "afc261d",
+     "id": "dd9c209",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -84,7 +84,7 @@
    "isInner": false
   },
   {
-   "id": "7939df0",
+   "id": "7050bec",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -108,7 +108,7 @@
    },
    "elements": [
     {
-     "id": "9885004",
+     "id": "bbf785a",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -144,7 +144,7 @@
      },
      "elements": [
       {
-       "id": "6521251",
+       "id": "9f408d6",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -155,7 +155,7 @@
        "elements": []
       },
       {
-       "id": "2ba68ef",
+       "id": "fe39789",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -166,13 +166,13 @@
        "elements": []
       },
       {
-       "id": "a2c8569",
+       "id": "76d25e1",
        "elType": "widget",
        "widgetType": "icon-list",
        "settings": {
         "icon_list": [
          {
-          "_id": "a6bc612",
+          "_id": "3fc4543",
           "text": "Calle 1ª (Artículo 123) #8281, esq. Av. Madero, Zona Centro, Tijuana, B.C. 22000",
           "selected_icon": {
            "value": "fas fa-map-marker-alt",
@@ -186,7 +186,7 @@
           }
          },
          {
-          "_id": "cd73941",
+          "_id": "c6520e8",
           "text": "(664) 688 2478",
           "selected_icon": {
            "value": "fas fa-phone",
@@ -200,7 +200,7 @@
           }
          },
          {
-          "_id": "536c7bc",
+          "_id": "754f77b",
           "text": "info@museodeceratijuana.com",
           "selected_icon": {
            "value": "fas fa-envelope",
@@ -214,8 +214,8 @@
           }
          },
          {
-          "_id": "89f3356",
-          "text": "Monday to Sunday · 10:00 am to 6:00 pm",
+          "_id": "7fef8c2",
+          "text": "Summer: Mon–Fri 10am–6pm, Sat–Sun 10am–7pm · Winter: Mon–Fri 10am–5pm, Sat–Sun 10am–6pm",
           "selected_icon": {
            "value": "fas fa-clock",
            "library": "fa-solid"
@@ -234,7 +234,7 @@
      "isInner": true
     },
     {
-     "id": "1739df3",
+     "id": "bedbd76",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -263,14 +263,14 @@
      },
      "elements": [
       {
-       "id": "cf3cb9a",
+       "id": "a343475",
        "elType": "widget",
        "widgetType": "form",
        "settings": {
         "form_name": "Contact",
         "form_fields": [
          {
-          "_id": "1d24d14",
+          "_id": "8f66b18",
           "custom_id": "name",
           "field_type": "text",
           "field_label": "Name",
@@ -280,7 +280,7 @@
           "width_mobile": "100"
          },
          {
-          "_id": "df07621",
+          "_id": "b994830",
           "custom_id": "email",
           "field_type": "email",
           "field_label": "Email",
@@ -290,7 +290,7 @@
           "width_mobile": "100"
          },
          {
-          "_id": "3b9c346",
+          "_id": "0125e47",
           "custom_id": "phone",
           "field_type": "tel",
           "field_label": "Phone",
@@ -300,7 +300,7 @@
           "width_mobile": "100"
          },
          {
-          "_id": "578ff2e",
+          "_id": "4a1942a",
           "custom_id": "subject",
           "field_type": "text",
           "field_label": "Subject",
@@ -310,7 +310,7 @@
           "width_mobile": "100"
          },
          {
-          "_id": "16668f5",
+          "_id": "451ed85",
           "custom_id": "message",
           "field_type": "textarea",
           "field_label": "Message",
@@ -343,7 +343,7 @@
    "isInner": false
   },
   {
-   "id": "9884606",
+   "id": "876149a",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -360,7 +360,7 @@
    },
    "elements": [
     {
-     "id": "79c3db9",
+     "id": "2c029c0",
      "elType": "widget",
      "widgetType": "google_maps",
      "settings": {

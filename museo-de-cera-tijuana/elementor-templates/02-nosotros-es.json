@@ -1,0 +1,764 @@
+{
+ "version": "0.4",
+ "title": "Nosotros (ES)",
+ "type": "page",
+ "content": [
+  {
+   "id": "27a7f27",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero mct-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/fachada-torre-reloj.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 78
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "190",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "01352b9",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Nuestra historia",
+      "header_size": "p",
+      "_css_classes": "mct-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "fcde573",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Más de tres décadas dando <em>vida a la historia</em>",
+      "header_size": "h1",
+      "_css_classes": "mct-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "78b3d3e",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Desde 1993, el Museo de Cera de Tijuana es el lugar donde héroes, leyendas y estrellas se encuentran contigo.</p>",
+      "_css_classes": "mct-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "9955d50",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "130",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "965d285",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 52
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 12,
+       "column": "12",
+       "row": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "6b13088",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Historia",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "ef3d6b7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Un museo único en <em>la frontera</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "07d3f23",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Inaugurado en <strong>1993</strong>, el Museo de Cera de Tijuana está considerado como el <strong>segundo de su tipo en toda Latinoamérica</strong>, con más de <strong>80 réplicas</strong> de personajes históricos, artistas y leyendas del cine y la televisión.</p><p>Cuenta con <strong>diez salas distribuidas en cuatro áreas temáticas</strong>: Época prehispánica de México; Periodo misionero de Baja California e historia de Tijuana; Leyendas e historias; y Héroes de México. En ellas pueden verse réplicas de personajes como Hidalgo, Moctezuma, Zapata, J.F. Kennedy, Gandhi o Juan Pablo II, y también de ídolos del espectáculo: Cantinflas, Marilyn Monroe, Pedro Infante, Elvis Presley…</p><p>Y no falta un rincón para pasar miedo: en una mazmorra, casi a oscuras, se encuentran los personajes clásicos del terror, como Drácula, Freddy Krueger y el Hombre Lobo.</p>"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "043a852",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 42
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "ac07f4c",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class='mct-timeline'><div class='mct-timeline__item mct-reveal'><div class='mct-timeline__year'>1993</div><h3>Abre sus puertas</h3><p>El Museo de Cera de Tijuana se inaugura en la Zona Centro, en la Calle 1ª esquina con Av. Madero.</p></div><div class='mct-timeline__item mct-reveal'><div class='mct-timeline__year'>+80</div><h3>Una colección que crece</h3><p>Más de 80 réplicas de personajes históricos, artistas y leyendas del cine y la televisión.</p></div><div class='mct-timeline__item mct-reveal'><div class='mct-timeline__year'>10 salas</div><h3>Cuatro áreas temáticas</h3><p>Época prehispánica, periodo misionero de Baja California e historia de Tijuana, leyendas e historias y héroes de México.</p></div><div class='mct-timeline__item mct-reveal'><div class='mct-timeline__year'>Hoy</div><h3>Un clásico de Tijuana</h3><p>Considerado el segundo museo de cera de su tipo en Latinoamérica, recibe a familias, escuelas y viajeros de todo el mundo.</p></div></div>"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "8ec7c2f",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 10,
+     "column": "10",
+     "row": "10",
+     "isLinked": true
+    },
+    "_element_id": "por-que",
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "54572a8",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "339c8f1",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "¿Por qué te gustará?",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "a67b396",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Diversión y aprendizaje <em>para todas las edades</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "3549ce3",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Es un museo en el que tanto niños como mayores se divertirán buscando el parecido de las figuras con sus modelos, o viendo representaciones en tres dimensiones de los habitantes del pasado.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "9636ef8",
+     "elType": "widget",
+     "widgetType": "spacer",
+     "settings": {
+      "space": {
+       "unit": "px",
+       "size": 20
+      }
+     },
+     "elements": []
+    },
+    {
+     "id": "c193eba",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "mct-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 24,
+       "column": "24",
+       "row": "24",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "ef33d5d",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-child",
+         "library": "fa-solid"
+        },
+        "title_text": "Para niños",
+        "description_text": "Aprenden historia jugando y descubriendo personajes.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      },
+      {
+       "id": "3c39339",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-graduation-cap",
+         "library": "fa-solid"
+        },
+        "title_text": "Para estudiantes",
+        "description_text": "Un complemento visual para las clases de historia de México.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      },
+      {
+       "id": "b45640b",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-globe-americas",
+         "library": "fa-solid"
+        },
+        "title_text": "Para viajeros",
+        "description_text": "Una puerta de entrada a la historia de México y Baja California.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      },
+      {
+       "id": "5418f74",
+       "elType": "widget",
+       "widgetType": "icon-box",
+       "settings": {
+        "selected_icon": {
+         "value": "fas fa-ghost",
+         "library": "fa-solid"
+        },
+        "title_text": "Para valientes",
+        "description_text": "La mazmorra del terror pondrá a prueba tus nervios.",
+        "title_size": "h3",
+        "position": "top",
+        "view": "default",
+        "_css_classes": "mct-glass mct-feature"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "dbbde9f",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "_element_id": "arte",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "40",
+     "right": "24",
+     "bottom": "130",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "2eeacb9",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 50
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "6738466",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://mct-assets.local/img/figura-leonardo-da-vinci.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "large",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "mct-zoom mct-mask-reveal"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "5932720",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 46
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 12,
+       "column": "12",
+       "row": "12",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "f1df27d",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "El arte de la cera",
+        "header_size": "p",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "8d55493",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Cada figura es una <em>obra de arte</em>",
+        "header_size": "h2",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "7c067a3",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Detrás de cada réplica hay un proceso artesanal minucioso: investigación, escultura, moldes, vaciado en cera, cabello colocado hebra por hebra y capas de pintura que imitan la piel humana. El resultado son retratos tridimensionales que parecen a punto de hablar.</p>"
+       },
+       "elements": []
+      },
+      {
+       "id": "2825b25",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Descubre cómo se hace",
+        "link": {
+         "url": "/como-se-hace-una-figura-de-cera/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "mct-btn mct-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "6c207dd",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "mct-page-hero",
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://mct-assets.local/img/banner-calle-museo.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 70
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "1cca2fb",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "mct-reveal-3d mct-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "3e672ee",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Te esperamos en el Centro",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "mct-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "4457327",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Tu próxima gran historia empieza <em>en el Centro de Tijuana</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "mct-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "926ff1a",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Más de 80 figuras, diez salas y una mazmorra que te pondrá a prueba. Ven en familia, con amigos o con tu escuela.</p>",
+        "_css_classes": "mct-lead mct-center"
+       },
+       "elements": []
+      },
+      {
+       "id": "9322c03",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "flex_justify_content": "center",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "flex_wrap": "wrap"
+       },
+       "elements": [
+        {
+         "id": "f336fea",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Planea tu visita",
+          "link": {
+           "url": "/visita/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn"
+         },
+         "elements": []
+        },
+        {
+         "id": "70fe55b",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Cómo llegar",
+          "link": {
+           "url": "https://www.google.com/maps/search/?api=1&query=Museo+de+Cera+Tijuana+Calle+1a+8281",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "mct-btn mct-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

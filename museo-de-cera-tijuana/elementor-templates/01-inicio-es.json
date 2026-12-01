@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "bff2107",
+   "id": "972cf5b",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -20,15 +20,15 @@
    },
    "elements": [
     {
-     "id": "fd4fd3d",
+     "id": "77febe4",
      "elType": "widget",
      "widgetType": "mct-slider-3d",
      "settings": {
       "slides": [
        {
-        "_id": "1cbd315",
+        "_id": "b0b6d5f",
         "image": {
-         "url": "https://mct-assets.local/img/hero-gran-salon.jpg",
+         "url": "https://mct-assets.local/img/fachada-museo-de-cera-tijuana.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -36,7 +36,7 @@
         "thumb_label": "El museo",
         "kicker": "Desde 1993 · Centro de Tijuana",
         "title": "Museo de Cera de <em>Tijuana</em>",
-        "text": "Más de 80 figuras de cera de héroes, leyendas y estrellas del cine te esperan en el segundo museo de cera más importante de Latinoamérica.",
+        "text": "El segundo museo de cera más importante de Latinoamérica: más de 80 figuras de héroes, líderes, estrellas y monstruos te esperan.",
         "btn_text": "Planea tu visita",
         "btn_link": {
          "url": "/visita/",
@@ -51,23 +51,23 @@
          "nofollow": "",
          "custom_attributes": ""
         },
-        "focus": "center center"
+        "focus": "center top"
        },
        {
-        "_id": "c9ae7ef",
+        "_id": "88ebcfa",
         "image": {
-         "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+         "url": "https://mct-assets.local/img/figura-miguel-hidalgo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
         },
-        "thumb_label": "Prehispánico",
-        "kicker": "Sala 01 · Época Prehispánica",
-        "title": "El esplendor de <em>Tenochtitlan</em>",
-        "text": "Viaja al corazón del México antiguo y mira a los ojos a Moctezuma, entre penachos, jade y templos legendarios.",
+        "thumb_label": "Historia",
+        "kicker": "Sala 01 · Historia de México",
+        "title": "Héroes que forjaron <em>una nación</em>",
+        "text": "Miguel Hidalgo toca la campana de Dolores. Cuauhtémoc, Hernán Cortés y el México prehispánico completan el recorrido.",
         "btn_text": "Descubre la sala",
         "btn_link": {
-         "url": "/salas/#prehispanica",
+         "url": "/salas/#historia",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -79,51 +79,23 @@
          "nofollow": "",
          "custom_attributes": ""
         },
-        "focus": "left center"
+        "focus": "center top"
        },
        {
-        "_id": "afb4d15",
+        "_id": "d2237f4",
         "image": {
-         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+         "url": "https://mct-assets.local/img/figura-cantinflas.jpg",
          "id": "",
          "alt": "",
          "source": "library"
         },
-        "thumb_label": "Héroes",
-        "kicker": "Sala 04 · Héroes de México",
-        "title": "Héroes que forjaron <em>una nación</em>",
-        "text": "Hidalgo, Zapata y los protagonistas de la Independencia y la Revolución, recreados con un realismo que impresiona.",
-        "btn_text": "Conoce a los héroes",
-        "btn_link": {
-         "url": "/salas/#heroes",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        },
-        "btn2_text": "",
-        "btn2_link": {
-         "url": "",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        },
-        "focus": "center center"
-       },
-       {
-        "_id": "2e026d2",
-        "image": {
-         "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "thumb_label": "Espectáculo",
-        "kicker": "Sala 05 · Ídolos del Espectáculo",
+        "thumb_label": "Celebridades",
+        "kicker": "Sala 03 · Celebridades",
         "title": "Estrellas que <em>nunca se apagan</em>",
-        "text": "Cantinflas, Pedro Infante, Marilyn Monroe y Elvis Presley: posa junto a las leyendas del cine y la música.",
-        "btn_text": "Ver la sala",
+        "text": "Cantinflas, María Félix, Lola Beltrán y Ramón Ayala: posa junto a las leyendas del cine y la música.",
+        "btn_text": "Ver celebridades",
         "btn_link": {
-         "url": "/salas/#espectaculo",
+         "url": "/salas/#celebridades",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -135,23 +107,51 @@
          "nofollow": "",
          "custom_attributes": ""
         },
-        "focus": "center center"
+        "focus": "center top"
        },
        {
-        "_id": "9de7402",
+        "_id": "284b9d0",
         "image": {
-         "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+         "url": "https://mct-assets.local/img/figura-maria-felix.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "La Doña",
+        "kicker": "Época de oro del cine mexicano",
+        "title": "La mirada de <em>María Félix</em>",
+        "text": "Cada figura es un retrato tridimensional: la mirada, los gestos y el vestuario de una época irrepetible.",
+        "btn_text": "Ver la galería",
+        "btn_link": {
+         "url": "/galeria/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "",
+        "btn2_link": {
+         "url": "",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center top"
+       },
+       {
+        "_id": "2bde3f4",
+        "image": {
+         "url": "https://mct-assets.local/img/sala-terror-hombre-lobo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
         },
         "thumb_label": "Terror",
-        "kicker": "Sala 06 · Solo para valientes",
+        "kicker": "Sala 04 · Solo para valientes",
         "title": "¿Te atreves a entrar a <em>la mazmorra</em>?",
-        "text": "Casi a oscuras te esperan Drácula, Freddy Krueger y el Hombre Lobo. Tu valor está a punto de ponerse a prueba.",
+        "text": "Casi a oscuras te esperan Drácula, el Hombre Lobo y Freddy Krueger. Tu valor está a punto de ponerse a prueba.",
         "btn_text": "Entra si te atreves",
         "btn_link": {
-         "url": "/salas/#mazmorra",
+         "url": "/salas/#terror",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -178,7 +178,7 @@
    "isInner": false
   },
   {
-   "id": "eafe7b3",
+   "id": "1cbd315",
    "elType": "container",
    "settings": {
     "content_width": "full",
@@ -194,7 +194,7 @@
    },
    "elements": [
     {
-     "id": "de295ed",
+     "id": "1280200",
      "elType": "widget",
      "widgetType": "shortcode",
      "settings": {
@@ -265,7 +265,7 @@
        "widgetType": "image",
        "settings": {
         "image": {
-         "url": "https://mct-assets.local/img/visita-familiar.jpg",
+         "url": "https://mct-assets.local/img/fachada-entrada-museo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -443,7 +443,7 @@
        "settings": {
         "text": "Conoce nuestra historia",
         "link": {
-         "url": "/historia/",
+         "url": "/nosotros/",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -460,7 +460,7 @@
    "isInner": false
   },
   {
-   "id": "83ce007",
+   "id": "1e627de",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -557,7 +557,7 @@
      "elements": []
     },
     {
-     "id": "0c3d4ab",
+     "id": "b84df65",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -591,7 +591,7 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 31.5
+         "size": 23.5
         },
         "width_tablet": {
          "unit": "%",
@@ -610,7 +610,7 @@
         },
         "background_background": "classic",
         "background_image": {
-         "url": "https://mct-assets.local/img/hero-prehispanico.jpg",
+         "url": "https://mct-assets.local/img/figura-miguel-hidalgo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -629,7 +629,7 @@
         },
         "html_tag": "a",
         "link": {
-         "url": "/salas/#prehispanica",
+         "url": "/salas/#historia",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -650,7 +650,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Época Prehispánica",
+          "title": "Sala de Historia",
           "header_size": "h3",
           "_css_classes": "mct-card__title"
          },
@@ -661,7 +661,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>El esplendor de Tenochtitlan, los grandes tlatoanis y las civilizaciones que dieron origen a México, frente a frente con Moctezuma.</p>"
+          "editor": "<p>Del esplendor prehispánico a la Independencia: Hidalgo, Cuauhtémoc, Hernán Cortés y los protagonistas que forjaron México.</p>"
          },
          "elements": []
         }
@@ -677,7 +677,7 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 31.5
+         "size": 23.5
         },
         "width_tablet": {
          "unit": "%",
@@ -696,7 +696,7 @@
         },
         "background_background": "classic",
         "background_image": {
-         "url": "https://mct-assets.local/img/sala-misiones-baja-california.jpg",
+         "url": "https://mct-assets.local/img/figura-venustiano-carranza.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -715,7 +715,7 @@
         },
         "html_tag": "a",
         "link": {
-         "url": "/salas/#misiones",
+         "url": "/salas/#politica",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -736,7 +736,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Misiones e Historia de Tijuana",
+          "title": "Sala de Política",
           "header_size": "h3",
           "_css_classes": "mct-card__title"
          },
@@ -747,7 +747,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>El periodo misionero de Baja California y la evolución de nuestra ciudad fronteriza, de las misiones a la Tijuana de hoy.</p>"
+          "editor": "<p>Líderes que cambiaron el rumbo de su tiempo: Venustiano Carranza, Mahatma Gandhi, Barack Obama y más.</p>"
          },
          "elements": []
         }
@@ -763,7 +763,7 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 31.5
+         "size": 23.5
         },
         "width_tablet": {
          "unit": "%",
@@ -782,7 +782,7 @@
         },
         "background_background": "classic",
         "background_image": {
-         "url": "https://mct-assets.local/img/sala-leyendas.jpg",
+         "url": "https://mct-assets.local/img/figura-cantinflas.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -801,7 +801,7 @@
         },
         "html_tag": "a",
         "link": {
-         "url": "/salas/#leyendas",
+         "url": "/salas/#celebridades",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -822,7 +822,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Leyendas e Historias",
+          "title": "Sala de Celebridades",
           "header_size": "h3",
           "_css_classes": "mct-card__title"
          },
@@ -833,7 +833,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Relatos que viven en la memoria colectiva y personajes que cambiaron el mundo: J.F. Kennedy, Gandhi y Juan Pablo II.</p>"
+          "editor": "<p>Cantinflas, María Félix, Lola Beltrán, Ramón Ayala y estrellas de Hollywood para la foto perfecta.</p>"
          },
          "elements": []
         }
@@ -849,7 +849,7 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 31.5
+         "size": 23.5
         },
         "width_tablet": {
          "unit": "%",
@@ -868,7 +868,7 @@
         },
         "background_background": "classic",
         "background_image": {
-         "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg",
+         "url": "https://mct-assets.local/img/sala-terror-hombre-lobo.jpg",
          "id": "",
          "alt": "",
          "source": "library"
@@ -887,7 +887,7 @@
         },
         "html_tag": "a",
         "link": {
-         "url": "/salas/#heroes",
+         "url": "/salas/#terror",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -908,7 +908,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Héroes de México",
+          "title": "Mazmorra del Terror",
           "header_size": "h3",
           "_css_classes": "mct-card__title"
          },
@@ -919,179 +919,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Los protagonistas de la Independencia y la Revolución: Miguel Hidalgo, Emiliano Zapata y quienes forjaron la nación.</p>"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "1e627de",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "css_classes": "mct-card mct-tilt",
-        "width": {
-         "unit": "%",
-         "size": 31.5
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 50
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "flex_gap": {
-         "unit": "px",
-         "size": 4,
-         "column": "4",
-         "row": "4",
-         "isLinked": true
-        },
-        "background_background": "classic",
-        "background_image": {
-         "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover",
-        "background_repeat": "no-repeat",
-        "flex_justify_content": "flex-end",
-        "padding": {
-         "unit": "px",
-         "top": "30",
-         "right": "30",
-         "bottom": "30",
-         "left": "30",
-         "isLinked": true
-        },
-        "html_tag": "a",
-        "link": {
-         "url": "/salas/#espectaculo",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "b84df65",
-         "elType": "widget",
-         "widgetType": "html",
-         "settings": {
-          "html": "<span class='mct-card__num'>SALA 05</span>"
-         },
-         "elements": []
-        },
-        {
-         "id": "be0c0ea",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "Ídolos del Espectáculo",
-          "header_size": "h3",
-          "_css_classes": "mct-card__title"
-         },
-         "elements": []
-        },
-        {
-         "id": "3c120ff",
-         "elType": "widget",
-         "widgetType": "text-editor",
-         "settings": {
-          "editor": "<p>Cantinflas, Pedro Infante, Marilyn Monroe y Elvis Presley: estrellas del cine y la música que nunca se apagan.</p>"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "fd6d9d5",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "css_classes": "mct-card mct-tilt",
-        "width": {
-         "unit": "%",
-         "size": 31.5
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 50
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "flex_gap": {
-         "unit": "px",
-         "size": 4,
-         "column": "4",
-         "row": "4",
-         "isLinked": true
-        },
-        "background_background": "classic",
-        "background_image": {
-         "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
-         "id": "",
-         "alt": "",
-         "source": "library"
-        },
-        "background_position": "center center",
-        "background_size": "cover",
-        "background_repeat": "no-repeat",
-        "flex_justify_content": "flex-end",
-        "padding": {
-         "unit": "px",
-         "top": "30",
-         "right": "30",
-         "bottom": "30",
-         "left": "30",
-         "isLinked": true
-        },
-        "html_tag": "a",
-        "link": {
-         "url": "/salas/#mazmorra",
-         "is_external": "",
-         "nofollow": "",
-         "custom_attributes": ""
-        }
-       },
-       "elements": [
-        {
-         "id": "db98c12",
-         "elType": "widget",
-         "widgetType": "html",
-         "settings": {
-          "html": "<span class='mct-card__num'>SALA 06</span>"
-         },
-         "elements": []
-        },
-        {
-         "id": "b6938fd",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "Mazmorra del Terror",
-          "header_size": "h3",
-          "_css_classes": "mct-card__title"
-         },
-         "elements": []
-        },
-        {
-         "id": "7f478da",
-         "elType": "widget",
-         "widgetType": "text-editor",
-         "settings": {
-          "editor": "<p>Casi a oscuras te esperan Drácula, Freddy Krueger y el Hombre Lobo. Solo para valientes.</p>"
+          "editor": "<p>Casi a oscuras te esperan Drácula, el Hombre Lobo y Freddy Krueger. Solo para valientes.</p>"
          },
          "elements": []
         }
@@ -1102,7 +930,7 @@
      "isInner": true
     },
     {
-     "id": "ad79ce1",
+     "id": "3c120ff",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1118,7 +946,7 @@
      },
      "elements": [
       {
-       "id": "979f5b7",
+       "id": "be0c0ea",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
@@ -1142,7 +970,7 @@
    "isInner": false
   },
   {
-   "id": "e964e32",
+   "id": "979f5b7",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1150,7 +978,7 @@
     "css_classes": "mct-linterna",
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg",
+     "url": "https://mct-assets.local/img/sala-terror-vampiro.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -1174,7 +1002,7 @@
    },
    "elements": [
     {
-     "id": "0872524",
+     "id": "0c3d4ab",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1199,7 +1027,7 @@
      },
      "elements": [
       {
-       "id": "f231f73",
+       "id": "db98c12",
        "elType": "widget",
        "widgetType": "html",
        "settings": {
@@ -1208,7 +1036,7 @@
        "elements": []
       },
       {
-       "id": "63d511f",
+       "id": "b6938fd",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1220,7 +1048,7 @@
        "elements": []
       },
       {
-       "id": "2d11973",
+       "id": "7f478da",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -1230,13 +1058,13 @@
        "elements": []
       },
       {
-       "id": "c60dd07",
+       "id": "fd6d9d5",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
         "text": "Entra si te atreves",
         "link": {
-         "url": "/salas/#mazmorra",
+         "url": "/salas/#terror",
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
@@ -1254,7 +1082,7 @@
    "isInner": false
   },
   {
-   "id": "caaa13d",
+   "id": "0408a07",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1277,7 +1105,7 @@
    },
    "elements": [
     {
-     "id": "b4bcb55",
+     "id": "f231f73",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1302,7 +1130,7 @@
      },
      "elements": [
       {
-       "id": "d95c725",
+       "id": "ad79ce1",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1314,7 +1142,7 @@
        "elements": []
       },
       {
-       "id": "0408a07",
+       "id": "83ce007",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1329,7 +1157,7 @@
      "isInner": true
     },
     {
-     "id": "e2673f3",
+     "id": "63d511f",
      "elType": "widget",
      "widgetType": "spacer",
      "settings": {
@@ -1341,7 +1169,7 @@
      "elements": []
     },
     {
-     "id": "bde1159",
+     "id": "d95c725",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1367,7 +1195,7 @@
      },
      "elements": [
       {
-       "id": "4cd411e",
+       "id": "2d11973",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -1399,7 +1227,7 @@
        "elements": []
       },
       {
-       "id": "54620dc",
+       "id": "c60dd07",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -1431,7 +1259,7 @@
        "elements": []
       },
       {
-       "id": "a944e51",
+       "id": "0872524",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -1463,7 +1291,7 @@
        "elements": []
       },
       {
-       "id": "52b7cc9",
+       "id": "e964e32",
        "elType": "widget",
        "widgetType": "icon-box",
        "settings": {
@@ -1501,7 +1329,7 @@
    "isInner": false
   },
   {
-   "id": "3d5c03a",
+   "id": "72330b4",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1526,7 +1354,7 @@
    },
    "elements": [
     {
-     "id": "abd73e0",
+     "id": "4668678",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1562,7 +1390,7 @@
      },
      "elements": [
       {
-       "id": "fd45de0",
+       "id": "b4bcb55",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1573,7 +1401,7 @@
        "elements": []
       },
       {
-       "id": "aec5ce2",
+       "id": "e2673f3",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1584,13 +1412,13 @@
        "elements": []
       },
       {
-       "id": "956fec7",
+       "id": "bde1159",
        "elType": "widget",
        "widgetType": "icon-list",
        "settings": {
         "icon_list": [
          {
-          "_id": "4668678",
+          "_id": "4cd411e",
           "text": "Calle 1ª (Artículo 123) #8281, esq. Av. Madero, Zona Centro, Tijuana, B.C. 22000",
           "selected_icon": {
            "value": "fas fa-map-marker-alt",
@@ -1604,15 +1432,15 @@
           }
          },
          {
-          "_id": "5e5345c",
-          "text": "Lunes a domingo · 10:00 a 18:00 h",
+          "_id": "54620dc",
+          "text": "Verano: L–V 10–18 h, S–D 10–19 h · Invierno: L–V 10–17 h, S–D 10–18 h",
           "selected_icon": {
            "value": "fas fa-clock",
            "library": "fa-solid"
           }
          },
          {
-          "_id": "c47325f",
+          "_id": "a944e51",
           "text": "(664) 688 2478",
           "selected_icon": {
            "value": "fas fa-phone",
@@ -1626,7 +1454,7 @@
           }
          },
          {
-          "_id": "72330b4",
+          "_id": "52b7cc9",
           "text": "info@museodeceratijuana.com",
           "selected_icon": {
            "value": "fas fa-envelope",
@@ -1649,7 +1477,7 @@
        "elements": []
       },
       {
-       "id": "11a6d1b",
+       "id": "aec5ce2",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1674,7 +1502,7 @@
        },
        "elements": [
         {
-         "id": "b5d6ac1",
+         "id": "caaa13d",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -1691,7 +1519,7 @@
          "elements": []
         },
         {
-         "id": "9db7db1",
+         "id": "fd45de0",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -1714,7 +1542,7 @@
      "isInner": true
     },
     {
-     "id": "f838093",
+     "id": "c47325f",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1743,7 +1571,7 @@
      },
      "elements": [
       {
-       "id": "e38f97a",
+       "id": "5e5345c",
        "elType": "widget",
        "widgetType": "google_maps",
        "settings": {
@@ -1767,7 +1595,7 @@
    "isInner": false
   },
   {
-   "id": "1280200",
+   "id": "3d5c03a",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1790,7 +1618,7 @@
    },
    "elements": [
     {
-     "id": "d2237f4",
+     "id": "9db7db1",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1815,7 +1643,7 @@
      },
      "elements": [
       {
-       "id": "b0b6d5f",
+       "id": "956fec7",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1827,7 +1655,7 @@
        "elements": []
       },
       {
-       "id": "88ebcfa",
+       "id": "b5d6ac1",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1842,7 +1670,7 @@
      "isInner": true
     },
     {
-     "id": "284b9d0",
+     "id": "11a6d1b",
      "elType": "widget",
      "widgetType": "spacer",
      "settings": {
@@ -1854,7 +1682,7 @@
      "elements": []
     },
     {
-     "id": "2bde3f4",
+     "id": "abd73e0",
      "elType": "widget",
      "widgetType": "posts",
      "settings": {
@@ -1883,7 +1711,7 @@
      "elements": []
     },
     {
-     "id": "972cf5b",
+     "id": "f838093",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -1899,7 +1727,7 @@
      },
      "elements": [
       {
-       "id": "77febe4",
+       "id": "e38f97a",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
@@ -1923,7 +1751,7 @@
    "isInner": false
   },
   {
-   "id": "cafa6c7",
+   "id": "eafe7b3",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1931,7 +1759,7 @@
     "css_classes": "mct-page-hero",
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/fachada-centro-tijuana.jpg",
+     "url": "https://mct-assets.local/img/banner-calle-museo.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -1961,7 +1789,7 @@
    },
    "elements": [
     {
-     "id": "de90220",
+     "id": "de295ed",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1986,7 +1814,7 @@
      },
      "elements": [
       {
-       "id": "cf2f088",
+       "id": "c9ae7ef",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1998,7 +1826,7 @@
        "elements": []
       },
       {
-       "id": "e4287a7",
+       "id": "afb4d15",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -2010,7 +1838,7 @@
        "elements": []
       },
       {
-       "id": "e4ecc66",
+       "id": "2e026d2",
        "elType": "widget",
        "widgetType": "text-editor",
        "settings": {
@@ -2020,7 +1848,7 @@
        "elements": []
       },
       {
-       "id": "6b2fb03",
+       "id": "bff2107",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2046,7 +1874,7 @@
        },
        "elements": [
         {
-         "id": "df5822d",
+         "id": "9de7402",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -2063,7 +1891,7 @@
          "elements": []
         },
         {
-         "id": "52aabb7",
+         "id": "fd4fd3d",
          "elType": "widget",
          "widgetType": "button",
          "settings": {

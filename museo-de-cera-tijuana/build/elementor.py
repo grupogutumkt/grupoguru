@@ -16,7 +16,22 @@ def eid():
     return "%07x" % _rng.randrange(16 ** 7)
 
 
+REAL = {
+    "hero-gran-salon.jpg": "fachada-museo-de-cera-tijuana.jpg",
+    "hero-prehispanico.jpg": "sala-historia-prehispanica.jpg",
+    "hero-heroes-de-mexico.jpg": "figura-miguel-hidalgo.jpg",
+    "sala-idolos-espectaculo.jpg": "sala-celebridades.jpg",
+    "hero-mazmorra-terror.jpg": "sala-terror-vampiro.jpg",
+    "sala-misiones-baja-california.jpg": "banner-calle-museo.jpg",
+    "sala-leyendas.jpg": "figura-mahatma-gandhi.jpg",
+    "visita-familiar.jpg": "fachada-entrada-museo.jpg",
+    "fachada-centro-tijuana.jpg": "banner-calle-museo.jpg",
+    "taller-escultor-cera.jpg": "figura-leonardo-da-vinci.jpg",
+}
+
+
 def img(name):
+    name = REAL.get(name, name)
     return {"url": PH + name, "id": "", "alt": "", "source": "library"}
 
 
@@ -193,7 +208,7 @@ def gmap(address, height=460):
 
 def gallery(names, cols=3):
     return w("image-gallery", {
-        "wp_gallery": [{"id": "", "url": PH + n} for n in names],
+        "wp_gallery": [{"id": "", "url": PH + REAL.get(n, n)} for n in names],
         "thumbnail_size": "medium_large", "gallery_columns": str(cols), "gallery_columns_mobile": "1",
         "gallery_link": "file", "open_lightbox": "yes", "image_spacing": "custom",
         "image_spacing_custom": {"unit": "px", "size": 18},

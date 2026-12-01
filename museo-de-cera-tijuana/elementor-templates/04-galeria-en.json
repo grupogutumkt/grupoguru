@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "54c0d7c",
+   "id": "9fab27c",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -19,7 +19,7 @@
     },
     "background_background": "classic",
     "background_image": {
-     "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg",
+     "url": "https://mct-assets.local/img/sala-celebridades.jpg",
      "id": "",
      "alt": "",
      "source": "library"
@@ -49,7 +49,7 @@
    },
    "elements": [
     {
-     "id": "e789c6b",
+     "id": "3b74958",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -60,7 +60,7 @@
      "elements": []
     },
     {
-     "id": "4b03b25",
+     "id": "71b783f",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -71,7 +71,7 @@
      "elements": []
     },
     {
-     "id": "2a5aba7",
+     "id": "fbdd1be",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -84,7 +84,7 @@
    "isInner": false
   },
   {
-   "id": "4a773d3",
+   "id": "410b3ec",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -107,7 +107,7 @@
    },
    "elements": [
     {
-     "id": "4b28b07",
+     "id": "fc72041",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -132,7 +132,7 @@
      },
      "elements": [
       {
-       "id": "47a8145",
+       "id": "8492418",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -144,7 +144,7 @@
        "elements": []
       },
       {
-       "id": "fb40b87",
+       "id": "8aae52c",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -159,7 +159,7 @@
      "isInner": true
     },
     {
-     "id": "bf72a57",
+     "id": "43f0092",
      "elType": "widget",
      "widgetType": "spacer",
      "settings": {
@@ -171,7 +171,7 @@
      "elements": []
     },
     {
-     "id": "97792c5",
+     "id": "86996b6",
      "elType": "container",
      "settings": {
       "content_width": "full",
@@ -188,46 +188,70 @@
      },
      "elements": [
       {
-       "id": "d313098",
+       "id": "1c636c4",
        "elType": "widget",
        "widgetType": "image-gallery",
        "settings": {
         "wp_gallery": [
          {
           "id": "",
-          "url": "https://mct-assets.local/img/hero-gran-salon.jpg"
+          "url": "https://mct-assets.local/img/fachada-museo-de-cera-tijuana.jpg"
          },
          {
           "id": "",
-          "url": "https://mct-assets.local/img/hero-prehispanico.jpg"
+          "url": "https://mct-assets.local/img/figura-cantinflas.jpg"
          },
          {
           "id": "",
-          "url": "https://mct-assets.local/img/hero-heroes-de-mexico.jpg"
+          "url": "https://mct-assets.local/img/figura-mahatma-gandhi.jpg"
          },
          {
           "id": "",
-          "url": "https://mct-assets.local/img/sala-idolos-espectaculo.jpg"
+          "url": "https://mct-assets.local/img/sala-terror-hombre-lobo.jpg"
          },
          {
           "id": "",
-          "url": "https://mct-assets.local/img/hero-mazmorra-terror.jpg"
+          "url": "https://mct-assets.local/img/figura-maria-felix.jpg"
          },
          {
           "id": "",
-          "url": "https://mct-assets.local/img/sala-misiones-baja-california.jpg"
+          "url": "https://mct-assets.local/img/sala-historia-prehispanica.jpg"
          },
          {
           "id": "",
-          "url": "https://mct-assets.local/img/sala-leyendas.jpg"
+          "url": "https://mct-assets.local/img/figura-ramon-ayala.jpg"
          },
          {
           "id": "",
-          "url": "https://mct-assets.local/img/taller-escultor-cera.jpg"
+          "url": "https://mct-assets.local/img/figura-lola-beltran.jpg"
          },
          {
           "id": "",
-          "url": "https://mct-assets.local/img/visita-familiar.jpg"
+          "url": "https://mct-assets.local/img/figura-miguel-hidalgo.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/sala-celebridades.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/figura-venustiano-carranza.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/figura-harrison-ford.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/sala-terror-vampiro.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/figura-leonardo-da-vinci.jpg"
+         },
+         {
+          "id": "",
+          "url": "https://mct-assets.local/img/fachada-entrada-museo.jpg"
          }
         ],
         "thumbnail_size": "medium_large",
@@ -251,7 +275,7 @@
    "isInner": false
   },
   {
-   "id": "f1cde50",
+   "id": "d2ff4e0",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -284,7 +308,7 @@
    },
    "elements": [
     {
-     "id": "bf15b4a",
+     "id": "2c66e22",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -296,7 +320,7 @@
      "elements": []
     },
     {
-     "id": "04c8748",
+     "id": "07bc068",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -308,7 +332,7 @@
      "elements": []
     },
     {
-     "id": "baa45b3",
+     "id": "f57ce71",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {

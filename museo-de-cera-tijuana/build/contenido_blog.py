@@ -13,7 +13,7 @@ POSTS = [
     {
         "group": "post-que-hacer",
         "cat": "guias",
-        "featured": "visita-familiar.jpg",
+        "featured": "fachada-entrada-museo.jpg",
         "date": "2026-11-03 10:00:00",
         "es": {
             "title": "Qué hacer en Tijuana: 10 razones para visitar el Museo de Cera",
@@ -111,7 +111,7 @@ POSTS = [
     {
         "group": "post-historia",
         "cat": "historia",
-        "featured": "hero-gran-salon.jpg",
+        "featured": "banner-calle-museo.jpg",
         "date": "2026-11-10 10:00:00",
         "es": {
             "title": "Historia del Museo de Cera de Tijuana: más de 30 años dando vida a la historia",
@@ -191,7 +191,7 @@ POSTS = [
     {
         "group": "post-como-se-hace",
         "cat": "detras",
-        "featured": "taller-escultor-cera.jpg",
+        "featured": "figura-leonardo-da-vinci.jpg",
         "date": "2026-11-17 10:00:00",
         "es": {
             "title": "¿Cómo se hace una figura de cera? El arte detrás de cada réplica",
@@ -271,7 +271,7 @@ POSTS = [
     {
         "group": "post-mazmorra",
         "cat": "salas",
-        "featured": "hero-mazmorra-terror.jpg",
+        "featured": "sala-terror-hombre-lobo.jpg",
         "date": "2026-11-24 10:00:00",
         "es": {
             "title": "La Mazmorra del Terror: Drácula, Freddy Krueger y el Hombre Lobo te esperan",
@@ -305,7 +305,7 @@ POSTS = [
 <blockquote>No falta un rincón para pasar miedo.</blockquote>
 
 <h2>Mucho más que sustos</h2>
-<p>La mazmorra es el gran final de un recorrido que también incluye la Época Prehispánica, las misiones de Baja California, los Héroes de México y los ídolos del espectáculo. Descubre <a href="/salas/#mazmorra">todas las salas</a> y <a href="/visita/">planea tu visita</a>… si te atreves.</p>
+<p>La mazmorra es el gran final de un recorrido que también incluye la Época Prehispánica, las misiones de Baja California, los Héroes de México y los ídolos del espectáculo. Descubre <a href="/salas/#terror">todas las salas</a> y <a href="/visita/">planea tu visita</a>… si te atreves.</p>
 """,
         },
         "en": {
@@ -340,14 +340,14 @@ POSTS = [
 <blockquote>There is always a corner for a good scare.</blockquote>
 
 <h2>Much more than scares</h2>
-<p>The dungeon is the grand finale of a tour that also includes Pre-Hispanic Mexico, the missions of Baja California, the Heroes of Mexico and showbiz icons. Discover <a href="/en/exhibits/#mazmorra">all the exhibits</a> and <a href="/en/visit/">plan your visit</a>… if you dare.</p>
+<p>The dungeon is the grand finale of a tour that also includes Pre-Hispanic Mexico, the missions of Baja California, the Heroes of Mexico and showbiz icons. Discover <a href="/en/exhibits/#terror">all the exhibits</a> and <a href="/en/visit/">plan your visit</a>… if you dare.</p>
 """,
         },
     },
     {
         "group": "post-familia",
         "cat": "guias",
-        "featured": "fachada-centro-tijuana.jpg",
+        "featured": "fachada-museo-de-cera-tijuana.jpg",
         "date": "2026-12-01 10:00:00",
         "es": {
             "title": "Plan en familia en el Centro de Tijuana: guía para un día perfecto",
