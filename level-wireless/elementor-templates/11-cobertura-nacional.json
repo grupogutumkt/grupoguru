@@ -1,0 +1,1185 @@
+{
+ "version": "0.4",
+ "title": "Cobertura nacional",
+ "type": "page",
+ "content": [
+  {
+   "id": "bef8a2b",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-page-hero lvw-net",
+    "flex_gap": {
+     "unit": "px",
+     "size": 18,
+     "column": "18",
+     "row": "18",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://lvw-assets.local/img/internet-satelital-empresarial-mexico.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "92ebd96",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href='/'>Inicio</a> &nbsp;/&nbsp; Cobertura</p>",
+      "_css_classes": "lvw-crumbs lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "22e2f10",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Cobertura nacional de alta velocidad",
+      "header_size": "p",
+      "_css_classes": "lvw-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "1293d3f",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Internet empresarial con cobertura en <em>toda la República Mexicana</em>",
+      "header_size": "h1",
+      "_css_classes": "lvw-title lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "6ed0948",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Desde Tijuana, Baja California, conectamos empresas en todo México con fibra óptica, enlaces por microondas e internet satelital. Consulta la factibilidad en tu ubicación sin costo.</p>",
+      "_css_classes": "lvw-lead lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "f4b8081",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<ul class='lvw-hero__chips'><li>Tijuana</li><li>Baja California</li><li>Todo México</li></ul>",
+      "_css_classes": "lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "ea3086c",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "flex_wrap": "wrap"
+     },
+     "elements": [
+      {
+       "id": "4747c7b",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "¡Cotiza ahora!",
+        "link": {
+         "url": "/contacto/#cotizar",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw"
+       },
+       "elements": []
+      },
+      {
+       "id": "fc7a9cb",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Llamar: +52 (664) 641 0640",
+        "link": {
+         "url": "tel:+526646410640",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw lvw-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "c952ec2",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--glow",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "e17fe60",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 60,
+       "column": "60",
+       "row": "60",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "9d3aeab",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-left",
+        "width": {
+         "unit": "%",
+         "size": 55
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 20,
+         "column": "20",
+         "row": "20",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "d6d2ae3",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Baja California",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "08a1790",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Internet empresarial en <em>Tijuana</em> y todo el estado",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "5c1e519",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Tijuana es nuestra casa. Conocemos sus parques industriales, corredores comerciales y zonas de crecimiento, y contamos con infraestructura propia de <strong>fibra óptica y microondas</strong> para conectar maquiladoras, corporativos, hospitales, escuelas y comercios en toda Baja California.</p>",
+          "_css_classes": "lvw-lead"
+         },
+         "elements": []
+        },
+        {
+         "id": "8077095",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<div class='lvw-coverage'><span class='is-hq'>Tijuana</span><span>Mexicali</span><span>Ensenada</span><span>Tecate</span><span>Playas de Rosarito</span><span>San Quintín</span></div>",
+          "_css_classes": "lvw-stagger"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "b252835",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-right",
+        "width": {
+         "unit": "%",
+         "size": 45
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "1ff95cf",
+         "elType": "widget",
+         "widgetType": "image",
+         "settings": {
+          "image": {
+           "url": "https://lvw-assets.local/img/conectividad-parques-industriales-tijuana.jpg",
+           "id": "",
+           "alt": "",
+           "source": "library"
+          },
+          "image_size": "large",
+          "_css_classes": "lvw-img lvw-mask-reveal"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f538ae2",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--alt lvw-net",
+    "flex_gap": {
+     "unit": "px",
+     "size": 40,
+     "column": "40",
+     "row": "40",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "df19700",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e4dd3a9",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Cobertura nacional",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "lvw-kicker lvw-kicker--center"
+       },
+       "elements": []
+      },
+      {
+       "id": "006ab15",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Conectamos empresas en <em>todo México</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "lvw-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "64f10dc",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Con tecnologías complementarias llevamos internet dedicado a cualquier estado del país. Estos son algunos de los estados donde atendemos proyectos empresariales:</p>",
+        "_css_classes": "lvw-lead lvw-center"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "d627e48",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class='lvw-coverage'><span>Baja California</span><span>Baja California Sur</span><span>Sonora</span><span>Chihuahua</span><span>Coahuila</span><span>Nuevo León</span><span>Tamaulipas</span><span>Sinaloa</span><span>Durango</span><span>Jalisco</span><span>Aguascalientes</span><span>Guanajuato</span><span>Querétaro</span><span>San Luis Potosí</span><span>Estado de México</span><span>Ciudad de México</span><span>Puebla</span><span>Veracruz</span><span>Yucatán</span><span>Quintana Roo</span><span>y el resto de la República</span></div>",
+      "_css_classes": "lvw-stagger"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "5951612",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "47640a6",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "6b8d2ce",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Tecnologías",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "lvw-kicker lvw-kicker--center"
+       },
+       "elements": []
+      },
+      {
+       "id": "8b2ee03",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "La red correcta para <em>cada ubicación</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "lvw-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "04c1fae",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "css_classes": "lvw-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 22,
+       "column": "22",
+       "row": "22",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "25896da",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "f2074b2",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-network-wired",
+           "library": "fa-solid"
+          },
+          "title_text": "Fibra óptica",
+          "description_text": "Zonas urbanas, corredores comerciales y corporativos con máxima capacidad.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "link": {
+           "url": "/internet-fibra-optica-empresarial/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "1047e65",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "6507537",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-broadcast-tower",
+           "library": "fa-solid"
+          },
+          "title_text": "Microondas",
+          "description_text": "Parques industriales, bodegas y sitios sin fibra, instalados en días.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "link": {
+           "url": "/enlaces-por-microondas/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "2a4c1c3",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "df36db7",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-satellite",
+           "library": "fa-solid"
+          },
+          "title_text": "Satelital",
+          "description_text": "Sitios remotos y respaldo redundante en cualquier punto del país.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "link": {
+           "url": "/internet-satelital-empresarial/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "eb64f00",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--alt",
+    "_element_id": "faq",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "9ed5145",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 50,
+       "column": "50",
+       "row": "50",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "9f951b5",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-left",
+        "width": {
+         "unit": "%",
+         "size": 38
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 16,
+         "column": "16",
+         "row": "16",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "e1f45fd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Resolvemos tus dudas",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "2af02c1",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Preguntas sobre cobertura",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "6df9420",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>¿No encuentras tu respuesta? Escríbenos a <a href='mailto:info@levelwireless.mx'>info@levelwireless.mx</a> o llámanos al <a href='tel:+526646410640'>+52 (664) 641 0640</a>.</p>",
+          "_css_classes": "lvw-lead"
+         },
+         "elements": []
+        },
+        {
+         "id": "c1c7356",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Hablar con un asesor",
+          "link": {
+           "url": "/contacto/#cotizar",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "lvw-btnw"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "496175e",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-right",
+        "width": {
+         "unit": "%",
+         "size": 62
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "844973c",
+         "elType": "widget",
+         "widgetType": "accordion",
+         "settings": {
+          "tabs": [
+           {
+            "_id": "57efb06",
+            "tab_title": "¿Tienen cobertura en mi ciudad?",
+            "tab_content": "<p>Contamos con cobertura en toda la República Mexicana combinando fibra óptica, enlaces por microondas e internet satelital. Escríbenos tu dirección y te confirmamos la factibilidad en menos de 24 horas hábiles.</p>"
+           },
+           {
+            "_id": "80d60cc",
+            "tab_title": "¿Pueden conectar todas mis sucursales?",
+            "tab_content": "<p>Sí. Interconectamos oficinas, plantas y puntos de venta en distintos estados con enlaces dedicados y redes privadas administradas desde un solo punto.</p>"
+           },
+           {
+            "_id": "306d728",
+            "tab_title": "¿Dónde están sus oficinas?",
+            "tab_content": "<p>Nuestras oficinas centrales están en Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª, Fracc. El Paraíso, Tijuana, Baja California.</p>"
+           }
+          ],
+          "title_html_tag": "h3",
+          "selected_icon": {
+           "value": "fas fa-plus",
+           "library": "fa-solid"
+          },
+          "selected_active_icon": {
+           "value": "fas fa-minus",
+           "library": "fa-solid"
+          },
+          "_css_classes": "lvw-accordion"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "a7cef57",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--glow",
+    "_element_id": "cotizar",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "977ef0d",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 50,
+       "column": "50",
+       "row": "50",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "504c5b0",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-left",
+        "width": {
+         "unit": "%",
+         "size": 42
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 18,
+         "column": "18",
+         "row": "18",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "153817f",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Factibilidad sin costo",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "a9bda82",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Consulta la cobertura en tu ubicación",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "66ce3ca",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Cuéntanos cómo opera tu empresa y un ingeniero de Level Wireless diseñará la solución de conectividad ideal: tecnología, ancho de banda y presupuesto. <strong>Te respondemos en menos de 24 horas hábiles.</strong></p>",
+          "_css_classes": "lvw-lead"
+         },
+         "elements": []
+        },
+        {
+         "id": "89a6c5b",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<div class='lvw-contact-item'><svg viewBox='0 0 24 24'><path d='M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1l-2.2 2.2Z'/></svg><div><b>Teléfono</b><a href='tel:+526646410640'>+52 (664) 641 0640</a></div></div><div class='lvw-contact-item' style='margin-top:18px'><svg viewBox='0 0 24 24'><path d='M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z'/></svg><div><b>Correo electrónico</b><a href='mailto:info@levelwireless.mx'>info@levelwireless.mx</a></div></div><div class='lvw-contact-item' style='margin-top:18px'><svg viewBox='0 0 24 24'><path d='M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z'/></svg><div><b>Oficinas</b><span>Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª, Fracc. El Paraíso, 22106 Tijuana, B.C., México</span></div></div><div class='lvw-contact-item' style='margin-top:18px'><svg viewBox='0 0 24 24'><path d='M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3Z'/></svg><div><b>Horario de atención</b><span>Lunes a viernes, 9:00 a 18:00 h · Soporte técnico 24/7</span></div></div>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "9f7ff5c",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-glass lvw-gradient-border lvw-reveal-right",
+        "width": {
+         "unit": "%",
+         "size": 58
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "c63b0ae",
+         "elType": "widget",
+         "widgetType": "form",
+         "settings": {
+          "form_name": "Cotización Level Wireless",
+          "form_fields": [
+           {
+            "_id": "1d6e32c",
+            "custom_id": "name",
+            "field_type": "text",
+            "field_label": "Nombre completo",
+            "placeholder": "Tu nombre",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100"
+           },
+           {
+            "_id": "8e44524",
+            "custom_id": "company",
+            "field_type": "text",
+            "field_label": "Empresa",
+            "placeholder": "Nombre de tu empresa",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100"
+           },
+           {
+            "_id": "e961589",
+            "custom_id": "email",
+            "field_type": "email",
+            "field_label": "Correo electrónico",
+            "placeholder": "nombre@empresa.com",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100"
+           },
+           {
+            "_id": "71b0529",
+            "custom_id": "phone",
+            "field_type": "tel",
+            "field_label": "Teléfono",
+            "placeholder": "664 000 0000",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100"
+           },
+           {
+            "_id": "0442026",
+            "custom_id": "city",
+            "field_type": "text",
+            "field_label": "Ciudad / ubicación",
+            "placeholder": "Ej. Tijuana, B.C.",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100"
+           },
+           {
+            "_id": "5be72e9",
+            "custom_id": "service",
+            "field_type": "select",
+            "field_label": "Servicio de interés",
+            "placeholder": "",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100",
+            "field_options": "Internet dedicado y simétrico|Internet por fibra óptica|Enlace por microondas|Internet satelital|Telefonía IP (SIP)|Internet + Telefonía IP|Redes, Smart Wi-Fi o videovigilancia|Otro / asesoría"
+           },
+           {
+            "_id": "792b9bf",
+            "custom_id": "message",
+            "field_type": "textarea",
+            "field_label": "Mensaje",
+            "placeholder": "Cuéntanos cuántos usuarios, sucursales y qué velocidad necesitas",
+            "required": "",
+            "width": "100",
+            "width_mobile": "100",
+            "rows": 4
+           },
+           {
+            "_id": "3474f4c",
+            "custom_id": "privacy",
+            "field_type": "acceptance",
+            "field_label": "Privacidad",
+            "acceptance_text": "Acepto el aviso de privacidad de Level Wireless.",
+            "required": "true",
+            "width": "100"
+           }
+          ],
+          "button_text": "Solicitar cotización",
+          "button_width": "100",
+          "submit_actions": [
+           "email"
+          ],
+          "email_to": "info@levelwireless.mx",
+          "email_subject": "Nueva solicitud de cotización desde levelwireless.mx",
+          "email_content": "[all-fields]",
+          "success_message": "¡Gracias! Un asesor de Level Wireless te contactará en menos de 24 horas hábiles.",
+          "show_labels": "yes",
+          "mark_required": "yes",
+          "button_size": "md",
+          "_css_classes": "lvw-form"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "version": "0.4",
+ "title": "Blog",
+ "type": "page",
+ "content": [
+  {
+   "id": "38f3735",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-page-hero lvw-net",
+    "flex_gap": {
+     "unit": "px",
+     "size": 18,
+     "column": "18",
+     "row": "18",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://lvw-assets.local/img/internet-por-fibra-optica-empresas.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "544dc11",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href='/'>Inicio</a> &nbsp;/&nbsp; Blog</p>",
+      "_css_classes": "lvw-crumbs lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "5a71374",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Blog Level Wireless",
+      "header_size": "p",
+      "_css_classes": "lvw-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "3406d0f",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Blog de conectividad empresarial",
+      "header_size": "h1",
+      "_css_classes": "lvw-title lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "af7a7a3",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Guías prácticas, comparativas y tendencias sobre internet dedicado, fibra óptica, microondas, internet satelital y telefonía IP para tomar mejores decisiones de tecnología.</p>",
+      "_css_classes": "lvw-lead lvw-reveal"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "7d8ba16",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "283dadf",
+     "elType": "widget",
+     "widgetType": "posts",
+     "settings": {
+      "_skin": "cards",
+      "cards_columns": "3",
+      "cards_columns_tablet": "2",
+      "cards_columns_mobile": "1",
+      "cards_posts_per_page": 9,
+      "cards_show_excerpt": "yes",
+      "cards_excerpt_length": 22,
+      "cards_meta_data": [
+       "date"
+      ],
+      "cards_show_read_more": "yes",
+      "cards_read_more_text": "Leer artículo »",
+      "cards_show_badge": "yes",
+      "cards_badge_taxonomy": "category",
+      "cards_thumbnail_size_size": "medium_large",
+      "posts_post_type": "post",
+      "cards_item_ratio": {
+       "unit": "px",
+       "size": 0.62
+      },
+      "pagination_type": "numbers_and_prev_next",
+      "pagination_prev_label": "« Anterior",
+      "pagination_next_label": "Siguiente »",
+      "_css_classes": "lvw-posts"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "8d633bc",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--tight",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "4135d40",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "css_classes": "lvw-cta-band lvw-reveal-3d",
+      "flex_gap": {
+       "unit": "px",
+       "size": 40,
+       "column": "40",
+       "row": "40",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "197886d",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 62
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "21e8cae",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Level Wireless",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "0617f3d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "¿Tienes dudas sobre la conectividad de tu empresa?",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "a7728a9",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Habla con un ingeniero de Level Wireless y recibe un diagnóstico sin costo.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7208ab7",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 38
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "flex_justify_content": "center",
+        "flex_align_items": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "592ccb5",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Hablar con un asesor",
+          "link": {
+           "url": "/contacto/#cotizar",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "align": "right",
+          "_css_classes": "lvw-btnw"
+         },
+         "elements": []
+        },
+        {
+         "id": "78c438c",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Llamar ahora",
+          "link": {
+           "url": "tel:+526646410640",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "align": "right",
+          "_css_classes": "lvw-btnw lvw-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

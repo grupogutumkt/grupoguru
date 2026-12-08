@@ -1,0 +1,1606 @@
+{
+ "version": "0.4",
+ "title": "Empresa",
+ "type": "page",
+ "content": [
+  {
+   "id": "ca4fa9a",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-page-hero lvw-net",
+    "flex_gap": {
+     "unit": "px",
+     "size": 18,
+     "column": "18",
+     "row": "18",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://lvw-assets.local/img/asesor-comercial-level-wireless.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "70f47b1",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href='/'>Inicio</a> &nbsp;/&nbsp; Empresa</p>",
+      "_css_classes": "lvw-crumbs lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "fa77283",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "+10 años al servicio de las empresas",
+      "header_size": "p",
+      "_css_classes": "lvw-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "f53526a",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Level Wireless: internet dedicado para empresas",
+      "header_size": "h1",
+      "_css_classes": "lvw-title lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "c4e7553",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Somos tu socio estratégico en conectividad empresarial. Desde Tijuana, conectamos a cientos de compañías en México con internet dedicado, fibra óptica, microondas, satelital y telefonía IP.</p>",
+      "_css_classes": "lvw-lead lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "5342bc8",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "flex_wrap": "wrap"
+     },
+     "elements": [
+      {
+       "id": "be8411a",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "¡Cotiza ahora!",
+        "link": {
+         "url": "/contacto/#cotizar",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw"
+       },
+       "elements": []
+      },
+      {
+       "id": "27d9c08",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Llamar: +52 (664) 641 0640",
+        "link": {
+         "url": "tel:+526646410640",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw lvw-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "8bc5405",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--glow",
+    "flex_gap": {
+     "unit": "px",
+     "size": 80,
+     "column": "80",
+     "row": "80",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "7eb7a42",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 60,
+       "column": "60",
+       "row": "60",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "4a13bbf",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-left",
+        "width": {
+         "unit": "%",
+         "size": 55
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 20,
+         "column": "20",
+         "row": "20",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "6db21e9",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Nuestra historia",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "14dd615",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Más de una década potenciando el <em>crecimiento</em> de las empresas",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "aaac2db",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Con más de 10 años de experiencia en la industria de las telecomunicaciones, en <strong>Level Wireless</strong> hemos dedicado nuestra trayectoria a potenciar el crecimiento de las empresas. A través de nuestros servicios de <strong>internet dedicado y simétrico</strong> hemos optimizado las operaciones de cientos de compañías, garantizando una conectividad de alta calidad y un rendimiento excepcional.</p><p>Nacimos en Tijuana, una de las ciudades más dinámicas e industriales del país, y desde aquí llevamos conectividad de misión crítica a manufactura, corporativos, comercio, salud y educación en toda la República Mexicana. Nuestro compromiso es ser tu aliado estratégico en el mundo digital.</p>",
+          "_css_classes": "lvw-lead"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "3081524",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-right",
+        "width": {
+         "unit": "%",
+         "size": 45
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "a367dbb",
+         "elType": "widget",
+         "widgetType": "image",
+         "settings": {
+          "image": {
+           "url": "https://lvw-assets.local/img/instalacion-de-redes-cableado-estructurado.jpg",
+           "id": "",
+           "alt": "",
+           "source": "library"
+          },
+          "image_size": "large",
+          "_css_classes": "lvw-img lvw-mask-reveal"
+         },
+         "elements": []
+        },
+        {
+         "id": "024384f",
+         "elType": "container",
+         "settings": {
+          "content_width": "boxed",
+          "flex_direction": "column",
+          "css_classes": "lvw-badge",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "8c56a61",
+           "elType": "widget",
+           "widgetType": "heading",
+           "settings": {
+            "title": "+350",
+            "header_size": "p",
+            "_css_classes": "lvw-title"
+           },
+           "elements": []
+          },
+          {
+           "id": "7b42649",
+           "elType": "widget",
+           "widgetType": "text-editor",
+           "settings": {
+            "editor": "<p>proyectos completados</p>"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "711bacc",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "flex_wrap": "wrap",
+      "css_classes": "lvw-stats lvw-reveal-3d",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e4c5837",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "d506a70",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 350,
+          "suffix": "+",
+          "prefix": "",
+          "title": "Proyectos completados",
+          "thousand_separator": "",
+          "duration": 2200,
+          "_css_classes": "lvw-stat"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "25409a4",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "a3621a7",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 250,
+          "suffix": "+",
+          "prefix": "",
+          "title": "Clientes satisfechos",
+          "thousand_separator": "",
+          "duration": 2200,
+          "_css_classes": "lvw-stat"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "a9bace2",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "fbc6f64",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 10,
+          "suffix": "+",
+          "prefix": "",
+          "title": "Años de experiencia",
+          "thousand_separator": "",
+          "duration": 2200,
+          "_css_classes": "lvw-stat"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "57475cb",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "b57056a",
+         "elType": "widget",
+         "widgetType": "counter",
+         "settings": {
+          "starting_number": 0,
+          "ending_number": 99.85,
+          "suffix": "%",
+          "prefix": "",
+          "title": "Garantía SLA",
+          "thousand_separator": "",
+          "duration": 2200,
+          "_css_classes": "lvw-stat"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "bb69ab3",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--alt lvw-section--grid",
+    "_element_id": "mision",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "b66b3c2",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "css_classes": "lvw-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 26,
+       "column": "26",
+       "row": "26",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "b3b18fb",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-glass lvw-tilt",
+        "width": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "bf9dd30",
+         "elType": "widget",
+         "widgetType": "icon",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-bullseye",
+           "library": "fa-solid"
+          },
+          "align": "left",
+          "_css_classes": "lvw-badge-icon"
+         },
+         "elements": []
+        },
+        {
+         "id": "d6e69e3",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Nuestra misión",
+          "header_size": "h3",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "9d8b58a",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Desarrollar talento humano de excelencia en el sector de las telecomunicaciones. A través de una cultura de aprendizaje continuo y desarrollo profesional, fomentamos el crecimiento de nuestros colaboradores, quienes a su vez nos permiten ofrecer soluciones innovadoras y personalizadas que superan las expectativas de nuestros clientes.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "8588127",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-glass lvw-tilt",
+        "width": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "01569db",
+         "elType": "widget",
+         "widgetType": "icon",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-rocket",
+           "library": "fa-solid"
+          },
+          "align": "left",
+          "_css_classes": "lvw-badge-icon"
+         },
+         "elements": []
+        },
+        {
+         "id": "47eeb4e",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Nuestro objetivo",
+          "header_size": "h3",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "8219316",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Ser el aliado estratégico de nuestros clientes, brindándoles soluciones de telecomunicaciones personalizadas y de alta calidad que superen sus expectativas. A través de una comunicación fluida y transparente, construimos relaciones duraderas basadas en la confianza y la satisfacción del cliente.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "11874ab",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-light",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "_element_id": "valores",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "d00b52d",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "65ae2a9",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Nuestros valores",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "lvw-kicker lvw-kicker--center"
+       },
+       "elements": []
+      },
+      {
+       "id": "c09f30c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "La cultura que hay detrás de <em>cada conexión</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "lvw-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "4d618c7",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "lvw-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 22,
+       "column": "22",
+       "row": "22",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "5544704",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "63d7d0d",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-lightbulb",
+           "library": "fa-solid"
+          },
+          "title_text": "Innovación",
+          "description_text": "Adoptamos tecnología de vanguardia para anticiparnos a las necesidades de conectividad de nuestros clientes.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "066f967",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "6224728",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-medal",
+           "library": "fa-solid"
+          },
+          "title_text": "Excelencia",
+          "description_text": "Cuidamos cada detalle técnico y de servicio con estándares de calidad de clase mundial.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "c3550d2",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "fd6e33e",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-heart",
+           "library": "fa-solid"
+          },
+          "title_text": "Pasión por el cliente",
+          "description_text": "Escuchamos, entendemos y resolvemos: tu operación es nuestra prioridad.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "a769fbd",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "6059ffd",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-user-graduate",
+           "library": "fa-solid"
+          },
+          "title_text": "Desarrollo humano",
+          "description_text": "Formamos talento de excelencia en telecomunicaciones con aprendizaje continuo.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "af91e22",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "4116867",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-users",
+           "library": "fa-solid"
+          },
+          "title_text": "Trabajo en equipo",
+          "description_text": "Ingeniería, soporte y ventas trabajan como una sola unidad al servicio de tu empresa.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "4113eda",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "44b3206",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-balance-scale",
+           "library": "fa-solid"
+          },
+          "title_text": "Integridad",
+          "description_text": "Actuamos con transparencia: precios claros, sin letras chiquitas ni contratos forzosos.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "bcdf7ae",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-net",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "57de1d0",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 60,
+       "column": "60",
+       "row": "60",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e6468ed",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-left",
+        "width": {
+         "unit": "%",
+         "size": 55
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 20,
+         "column": "20",
+         "row": "20",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "7a1a47c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "¿Por qué elegirnos?",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "08acf54",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Ingeniería local, <em>alcance nacional</em>",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "aaa2317",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Combinamos la cercanía de un equipo local con la infraestructura de un operador nacional. Cada proyecto lo diseña un ingeniero que conoce tu operación y lo respalda un centro de monitoreo que trabaja las 24 horas.</p>",
+          "_css_classes": "lvw-lead"
+         },
+         "elements": []
+        },
+        {
+         "id": "c6ca616",
+         "elType": "widget",
+         "widgetType": "icon-list",
+         "settings": {
+          "icon_list": [
+           {
+            "_id": "96c518d",
+            "text": "Equipo altamente cualificado para garantizar resultados óptimos",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            }
+           },
+           {
+            "_id": "29074d9",
+            "text": "Tecnologías complementarias: fibra, microondas, satélite y SIP",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            }
+           },
+           {
+            "_id": "c327347",
+            "text": "Atención personalizada con un ejecutivo de cuenta asignado",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            }
+           },
+           {
+            "_id": "9ab905a",
+            "text": "Soluciones a la medida, desde una PyME hasta cientos de sucursales",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            }
+           }
+          ],
+          "space_between": {
+           "unit": "px",
+           "size": 12
+          },
+          "_css_classes": "lvw-list"
+         },
+         "elements": []
+        },
+        {
+         "id": "de512c6",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "¡Estamos listos para atenderte!",
+          "link": {
+           "url": "/contacto/#cotizar",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "lvw-btnw"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "abb4517",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-right",
+        "width": {
+         "unit": "%",
+         "size": 45
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "2449343",
+         "elType": "widget",
+         "widgetType": "image",
+         "settings": {
+          "image": {
+           "url": "https://lvw-assets.local/img/soporte-tecnico-24-7-centro-de-monitoreo.jpg",
+           "id": "",
+           "alt": "",
+           "source": "library"
+          },
+          "image_size": "large",
+          "_css_classes": "lvw-img lvw-mask-reveal"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "6e4519e",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--tight",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "95021fa",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "css_classes": "lvw-cta-band lvw-reveal-3d",
+      "flex_gap": {
+       "unit": "px",
+       "size": 40,
+       "column": "40",
+       "row": "40",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "33f21bc",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 62
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "a3705c0",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Level Wireless",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "d2e2a38",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Conecta tu empresa con un internet que no se detiene",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "5a09ba5",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Prueba nuestro servicio sin costo, instálalo en 24 a 72 horas y respáldalo con un SLA de 99.85% y soporte técnico 24/7.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "37d350b",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 38
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "flex_justify_content": "center",
+        "flex_align_items": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "802188b",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "¡Solicita tu prueba gratis!",
+          "link": {
+           "url": "/contacto/#cotizar",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "align": "right",
+          "_css_classes": "lvw-btnw"
+         },
+         "elements": []
+        },
+        {
+         "id": "55673c7",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Llamar ahora",
+          "link": {
+           "url": "tel:+526646410640",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "align": "right",
+          "_css_classes": "lvw-btnw lvw-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

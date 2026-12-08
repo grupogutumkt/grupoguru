@@ -1,0 +1,1609 @@
+{
+ "version": "0.4",
+ "title": "Beneficios",
+ "type": "page",
+ "content": [
+  {
+   "id": "669c776",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-page-hero lvw-net",
+    "flex_gap": {
+     "unit": "px",
+     "size": 18,
+     "column": "18",
+     "row": "18",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://lvw-assets.local/img/soporte-tecnico-24-7-centro-de-monitoreo.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "b916377",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href='/'>Inicio</a> &nbsp;/&nbsp; Beneficios</p>",
+      "_css_classes": "lvw-crumbs lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "42b4701",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Ventajas exclusivas",
+      "header_size": "p",
+      "_css_classes": "lvw-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "224e0aa",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Descubre las ventajas de estar conectado con Level Wireless",
+      "header_size": "h1",
+      "_css_classes": "lvw-title lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "4f9b5f5",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Queremos ofrecerte mucho más que un servicio de telecomunicaciones: una experiencia de conexión completa y satisfactoria, con beneficios exclusivos para que aproveches al máximo tu enlace.</p>",
+      "_css_classes": "lvw-lead lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "13335b8",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<ul class='lvw-hero__chips'><li>Prueba gratis</li><li>Instalación 24-72 h</li><li>SLA 99.85%</li><li>Sin contratos forzosos</li></ul>",
+      "_css_classes": "lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "024084a",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "flex_wrap": "wrap"
+     },
+     "elements": [
+      {
+       "id": "d6100cb",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "¡Cotiza ahora!",
+        "link": {
+         "url": "/contacto/#cotizar",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw"
+       },
+       "elements": []
+      },
+      {
+       "id": "d53e4ea",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Llamar: +52 (664) 641 0640",
+        "link": {
+         "url": "tel:+526646410640",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw lvw-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "24e2308",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--glow",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "db98b34",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "c29bf7c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Beneficios exclusivos",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "lvw-kicker lvw-kicker--center"
+       },
+       "elements": []
+      },
+      {
+       "id": "1d9f04a",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Diseñados para que tu empresa <em>gane</em> desde el primer día",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "lvw-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "82762ef",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "lvw-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 22,
+       "column": "22",
+       "row": "22",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "989e803",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "c02354a",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-flask",
+           "library": "fa-solid"
+          },
+          "title_text": "Pruebas totalmente gratuitas",
+          "description_text": "Comprueba la velocidad y estabilidad del servicio en tu empresa antes de contratar.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "280dba8",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "c1668c7",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-bolt",
+           "library": "fa-solid"
+          },
+          "title_text": "Instalación en 24 a 72 horas",
+          "description_text": "Instalación gratuita e inmediata con técnicos certificados, sin frenar tu operación.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "ae7259d",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "48ec653",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-headset",
+           "library": "fa-solid"
+          },
+          "title_text": "Soporte técnico 24/7",
+          "description_text": "Ingenieros reales atienden tus incidencias a cualquier hora, los 365 días del año.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "69c68ef",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "681420a",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-file-signature",
+           "library": "fa-solid"
+          },
+          "title_text": "Sin contratos forzosos",
+          "description_text": "Te quedas por la calidad del servicio, no por una cláusula de permanencia.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "ee8f63a",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "41af148",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-tags",
+           "library": "fa-solid"
+          },
+          "title_text": "Precio competitivo",
+          "description_text": "Planes empresariales con el mejor costo-beneficio del mercado y sin cargos ocultos.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "b8f16f9",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "25b9345",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-shield-alt",
+           "library": "fa-solid"
+          },
+          "title_text": "Garantía SLA 99.85%",
+          "description_text": "Acuerdo de nivel de servicio por escrito que respalda la disponibilidad de tu enlace.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7b34add",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "f4e4eaf",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-route",
+           "library": "fa-solid"
+          },
+          "title_text": "Fibra óptica y microondas",
+          "description_text": "Entregamos el servicio por la tecnología que mejor se adapta a tu ubicación.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "ff94c6e",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "6c507c7",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-map-marked-alt",
+           "library": "fa-solid"
+          },
+          "title_text": "Cobertura en todo México",
+          "description_text": "Conectamos oficinas, plantas y sucursales en toda la República Mexicana.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "af3cdd7",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "8ad384a",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-phone-volume",
+           "library": "fa-solid"
+          },
+          "title_text": "SIP · Telefonía IP",
+          "description_text": "Integra voz e internet con el mismo proveedor y reduce tus costos de comunicación.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "60a463f",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "fbd4e65",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-user-tie",
+           "library": "fa-solid"
+          },
+          "title_text": "Ejecutivo asignado",
+          "description_text": "Un asesor que conoce tu cuenta y te acompaña en cada requerimiento.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "b7910bc",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "cf464cd",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-chart-line",
+           "library": "fa-solid"
+          },
+          "title_text": "Escalabilidad inmediata",
+          "description_text": "Aumenta tu ancho de banda cuando tu empresa lo necesite.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7256ccb",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 25
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "c35ae3a",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-file-invoice-dollar",
+           "library": "fa-solid"
+          },
+          "title_text": "Facturación clara",
+          "description_text": "Una sola factura, precios transparentes y sin cargos ocultos.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "66eef0b",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--alt lvw-net",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "d8f7f59",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 60,
+       "column": "60",
+       "row": "60",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "10289aa",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-left",
+        "width": {
+         "unit": "%",
+         "size": 55
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 20,
+         "column": "20",
+         "row": "20",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "0ff2fcf",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Garantía de servicio",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "f2cbf19",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Un SLA de <em>99.85%</em> por escrito",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "c52b713",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Tu operación no puede depender de la suerte. Por eso respaldamos nuestros servicios de internet dedicado con un <strong>acuerdo de nivel de servicio (SLA) de 99.85%</strong>, monitoreo proactivo de cada enlace y un equipo de soporte técnico disponible las 24 horas, los 365 días del año.</p>",
+          "_css_classes": "lvw-lead"
+         },
+         "elements": []
+        },
+        {
+         "id": "b52b700",
+         "elType": "widget",
+         "widgetType": "icon-list",
+         "settings": {
+          "icon_list": [
+           {
+            "_id": "e98882a",
+            "text": "Monitoreo de tu enlace en tiempo real",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            }
+           },
+           {
+            "_id": "29e6790",
+            "text": "Tiempos de respuesta definidos por contrato",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            }
+           },
+           {
+            "_id": "dd536d5",
+            "text": "Escalamiento directo con ingeniería",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            }
+           },
+           {
+            "_id": "2bb8e85",
+            "text": "Reportes de disponibilidad para tu área de TI",
+            "selected_icon": {
+             "value": "fas fa-check",
+             "library": "fa-solid"
+            }
+           }
+          ],
+          "space_between": {
+           "unit": "px",
+           "size": 12
+          },
+          "_css_classes": "lvw-list"
+         },
+         "elements": []
+        },
+        {
+         "id": "c61d97c",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Quiero mi prueba gratis",
+          "link": {
+           "url": "/contacto/#cotizar",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "lvw-btnw"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7e2822d",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-glass lvw-gradient-border",
+        "width": {
+         "unit": "%",
+         "size": 45
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "flex_align_items": "center",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "2c019d6",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<div class='lvw-signal'><span></span><span></span><span></span><i></i></div>"
+         },
+         "elements": []
+        },
+        {
+         "id": "d4b1a2d",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "99.85%",
+          "header_size": "p",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "814c0d5",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Disponibilidad garantizada</p>",
+          "_css_classes": "lvw-center"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "898c033",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section",
+    "flex_gap": {
+     "unit": "px",
+     "size": 40,
+     "column": "40",
+     "row": "40",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "2273fb0",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "6353846",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Comparativa",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "lvw-kicker lvw-kicker--center"
+       },
+       "elements": []
+      },
+      {
+       "id": "4a3e054",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Level Wireless vs. un <em>internet convencional</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "lvw-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "4757fe3",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class='lvw-table-wrap'><table class='lvw-table'><thead><tr><th>Característica</th><th>Level Wireless</th><th>Internet convencional</th></tr></thead><tbody><tr><td>Ancho de banda</td><td class='yes'>Dedicado y garantizado</td><td>Compartido, baja en horas pico</td></tr><tr><td>Velocidad de subida</td><td class='yes'>Simétrica (igual a la bajada)</td><td>Hasta 10 veces menor</td></tr><tr><td>SLA de disponibilidad</td><td class='yes'>99.85% por escrito</td><td>Sin garantía</td></tr><tr><td>Soporte técnico</td><td class='yes'>24/7 con ingenieros</td><td>Horario limitado, call center</td></tr><tr><td>Instalación</td><td class='yes'>Gratuita en 24 a 72 h</td><td>Semanas de espera</td></tr><tr><td>Contrato</td><td class='yes'>Sin plazos forzosos</td><td>Permanencia obligatoria</td></tr></tbody></table></div>",
+      "_css_classes": "lvw-reveal-3d"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f29e6af",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-light",
+    "_element_id": "faq",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "2fed29b",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 50,
+       "column": "50",
+       "row": "50",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "fe86719",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-left",
+        "width": {
+         "unit": "%",
+         "size": 38
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 16,
+         "column": "16",
+         "row": "16",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "2537738",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Resolvemos tus dudas",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "05c6d54",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Preguntas frecuentes",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "20526b0",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>¿No encuentras tu respuesta? Escríbenos a <a href='mailto:info@levelwireless.mx'>info@levelwireless.mx</a> o llámanos al <a href='tel:+526646410640'>+52 (664) 641 0640</a>.</p>",
+          "_css_classes": "lvw-lead"
+         },
+         "elements": []
+        },
+        {
+         "id": "ac3bfc6",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Hablar con un asesor",
+          "link": {
+           "url": "/contacto/#cotizar",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "lvw-btnw"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "495fc0a",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-right",
+        "width": {
+         "unit": "%",
+         "size": 62
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "3be2b4c",
+         "elType": "widget",
+         "widgetType": "accordion",
+         "settings": {
+          "tabs": [
+           {
+            "_id": "56418a2",
+            "tab_title": "¿Qué es un SLA y qué cubre el de Level Wireless?",
+            "tab_content": "<p>El SLA (acuerdo de nivel de servicio) es el compromiso por escrito de disponibilidad de tu enlace. En Level Wireless garantizamos un 99.85% de disponibilidad para nuestros servicios de internet dedicado.</p>"
+           },
+           {
+            "_id": "df10092",
+            "tab_title": "¿La instalación tiene costo?",
+            "tab_content": "<p>La instalación es gratuita en la mayoría de nuestros planes y se realiza en un plazo de 24 a 72 horas tras confirmar la factibilidad.</p>"
+           },
+           {
+            "_id": "2a12cef",
+            "tab_title": "¿Cómo funciona la prueba gratuita?",
+            "tab_content": "<p>Instalamos un enlace de prueba en tus instalaciones durante un periodo acordado para que evalúes velocidad, latencia y estabilidad sin ningún compromiso.</p>"
+           },
+           {
+            "_id": "312a353",
+            "tab_title": "¿Por qué no manejan contratos forzosos?",
+            "tab_content": "<p>Porque confiamos en la calidad de nuestro servicio. Queremos que te quedes por los resultados, no por una penalización.</p>"
+           }
+          ],
+          "title_html_tag": "h3",
+          "selected_icon": {
+           "value": "fas fa-plus",
+           "library": "fa-solid"
+          },
+          "selected_active_icon": {
+           "value": "fas fa-minus",
+           "library": "fa-solid"
+          },
+          "_css_classes": "lvw-accordion"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "8424a38",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--tight",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "89eadc6",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "css_classes": "lvw-cta-band lvw-reveal-3d",
+      "flex_gap": {
+       "unit": "px",
+       "size": 40,
+       "column": "40",
+       "row": "40",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "0614c99",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 62
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "700e8f3",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Level Wireless",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "84e600f",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Conecta tu empresa con un internet que no se detiene",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "9640818",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Prueba nuestro servicio sin costo, instálalo en 24 a 72 horas y respáldalo con un SLA de 99.85% y soporte técnico 24/7.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "63db8f0",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 38
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "flex_justify_content": "center",
+        "flex_align_items": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "b3e59a4",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "¡Solicita tu prueba gratis!",
+          "link": {
+           "url": "/contacto/#cotizar",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "align": "right",
+          "_css_classes": "lvw-btnw"
+         },
+         "elements": []
+        },
+        {
+         "id": "0a40cd6",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Llamar ahora",
+          "link": {
+           "url": "tel:+526646410640",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "align": "right",
+          "_css_classes": "lvw-btnw lvw-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

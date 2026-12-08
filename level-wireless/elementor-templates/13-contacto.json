@@ -1,0 +1,611 @@
+{
+ "version": "0.4",
+ "title": "Contacto",
+ "type": "page",
+ "content": [
+  {
+   "id": "c0cc13a",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-page-hero lvw-net",
+    "flex_gap": {
+     "unit": "px",
+     "size": 18,
+     "column": "18",
+     "row": "18",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://lvw-assets.local/img/atencion-a-clientes-soporte-tecnico.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "175e81f",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href='/'>Inicio</a> &nbsp;/&nbsp; Contacto</p>",
+      "_css_classes": "lvw-crumbs lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "3ea53cc",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Estamos para ayudarte",
+      "header_size": "p",
+      "_css_classes": "lvw-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "513fe0f",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "¿Tienes alguna pregunta o necesitas asistencia?",
+      "header_size": "h1",
+      "_css_classes": "lvw-title lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "c44826b",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>En Level Wireless nuestro equipo de atención al cliente está listo para ayudarte en cualquier parte de México. Cotiza, solicita una prueba gratuita o reporta una incidencia.</p>",
+      "_css_classes": "lvw-lead lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "f0c17ad",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "flex_wrap": "wrap"
+     },
+     "elements": [
+      {
+       "id": "7279c10",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Llamar: +52 (664) 641 0640",
+        "link": {
+         "url": "tel:+526646410640",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw"
+       },
+       "elements": []
+      },
+      {
+       "id": "3fe139f",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Escribir un correo",
+        "link": {
+         "url": "mailto:info@levelwireless.mx",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw lvw-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "fb03e13",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--glow",
+    "_element_id": "cotizar",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "666db6d",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 50,
+       "column": "50",
+       "row": "50",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "33a5c44",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-left",
+        "width": {
+         "unit": "%",
+         "size": 42
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 18,
+         "column": "18",
+         "row": "18",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "c1c2edf",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Formulario de cotización",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "2e91109",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Cuéntanos qué necesita tu empresa",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "9503857",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Cuéntanos cómo opera tu empresa y un ingeniero de Level Wireless diseñará la solución de conectividad ideal: tecnología, ancho de banda y presupuesto. <strong>Te respondemos en menos de 24 horas hábiles.</strong></p>",
+          "_css_classes": "lvw-lead"
+         },
+         "elements": []
+        },
+        {
+         "id": "c158633",
+         "elType": "widget",
+         "widgetType": "html",
+         "settings": {
+          "html": "<div class='lvw-contact-item'><svg viewBox='0 0 24 24'><path d='M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1l-2.2 2.2Z'/></svg><div><b>Teléfono</b><a href='tel:+526646410640'>+52 (664) 641 0640</a></div></div><div class='lvw-contact-item' style='margin-top:18px'><svg viewBox='0 0 24 24'><path d='M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z'/></svg><div><b>Correo electrónico</b><a href='mailto:info@levelwireless.mx'>info@levelwireless.mx</a></div></div><div class='lvw-contact-item' style='margin-top:18px'><svg viewBox='0 0 24 24'><path d='M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z'/></svg><div><b>Oficinas</b><span>Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª, Fracc. El Paraíso, 22106 Tijuana, B.C., México</span></div></div><div class='lvw-contact-item' style='margin-top:18px'><svg viewBox='0 0 24 24'><path d='M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3Z'/></svg><div><b>Horario de atención</b><span>Lunes a viernes, 9:00 a 18:00 h · Soporte técnico 24/7</span></div></div>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "12cc091",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-glass lvw-gradient-border lvw-reveal-right",
+        "width": {
+         "unit": "%",
+         "size": 58
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "3da32c2",
+         "elType": "widget",
+         "widgetType": "form",
+         "settings": {
+          "form_name": "Cotización Level Wireless",
+          "form_fields": [
+           {
+            "_id": "01edbcf",
+            "custom_id": "name",
+            "field_type": "text",
+            "field_label": "Nombre completo",
+            "placeholder": "Tu nombre",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100"
+           },
+           {
+            "_id": "68e6173",
+            "custom_id": "company",
+            "field_type": "text",
+            "field_label": "Empresa",
+            "placeholder": "Nombre de tu empresa",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100"
+           },
+           {
+            "_id": "50c4ed3",
+            "custom_id": "email",
+            "field_type": "email",
+            "field_label": "Correo electrónico",
+            "placeholder": "nombre@empresa.com",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100"
+           },
+           {
+            "_id": "6e8ee4a",
+            "custom_id": "phone",
+            "field_type": "tel",
+            "field_label": "Teléfono",
+            "placeholder": "664 000 0000",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100"
+           },
+           {
+            "_id": "74a4a93",
+            "custom_id": "city",
+            "field_type": "text",
+            "field_label": "Ciudad / ubicación",
+            "placeholder": "Ej. Tijuana, B.C.",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100"
+           },
+           {
+            "_id": "fa96197",
+            "custom_id": "service",
+            "field_type": "select",
+            "field_label": "Servicio de interés",
+            "placeholder": "",
+            "required": "true",
+            "width": "50",
+            "width_mobile": "100",
+            "field_options": "Internet dedicado y simétrico|Internet por fibra óptica|Enlace por microondas|Internet satelital|Telefonía IP (SIP)|Internet + Telefonía IP|Redes, Smart Wi-Fi o videovigilancia|Otro / asesoría"
+           },
+           {
+            "_id": "abc4db7",
+            "custom_id": "message",
+            "field_type": "textarea",
+            "field_label": "Mensaje",
+            "placeholder": "Cuéntanos cuántos usuarios, sucursales y qué velocidad necesitas",
+            "required": "",
+            "width": "100",
+            "width_mobile": "100",
+            "rows": 4
+           },
+           {
+            "_id": "2afd43b",
+            "custom_id": "privacy",
+            "field_type": "acceptance",
+            "field_label": "Privacidad",
+            "acceptance_text": "Acepto el aviso de privacidad de Level Wireless.",
+            "required": "true",
+            "width": "100"
+           }
+          ],
+          "button_text": "Solicitar cotización",
+          "button_width": "100",
+          "submit_actions": [
+           "email"
+          ],
+          "email_to": "info@levelwireless.mx",
+          "email_subject": "Nueva solicitud de cotización desde levelwireless.mx",
+          "email_content": "[all-fields]",
+          "success_message": "¡Gracias! Un asesor de Level Wireless te contactará en menos de 24 horas hábiles.",
+          "show_labels": "yes",
+          "mark_required": "yes",
+          "button_size": "md",
+          "_css_classes": "lvw-form"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "473f225",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--alt",
+    "_element_id": "ubicacion",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "af8b010",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_gap": {
+       "unit": "px",
+       "size": 50,
+       "column": "50",
+       "row": "50",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "6509ab5",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-left",
+        "width": {
+         "unit": "%",
+         "size": 40
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 20,
+         "column": "20",
+         "row": "20",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "285ea18",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Visítanos",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "44b1b24",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Oficinas en <em>Tijuana</em>, B.C.",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "bf6a7c1",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª, Fracc. El Paraíso, 22106 Tijuana, B.C., México</p><p><strong>Horario:</strong> lunes a viernes de 9:00 a 18:00 h.<br><strong>Soporte técnico:</strong> 24 horas, 365 días.</p>",
+          "_css_classes": "lvw-lead"
+         },
+         "elements": []
+        },
+        {
+         "id": "d91fd89",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Cómo llegar",
+          "link": {
+           "url": "https://www.google.com/maps/search/?api=1&query=Blvd.+Gustavo+Diaz+Ordaz+12415+El+Paraiso+Tijuana",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "lvw-btnw"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "eeef0e3",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-reveal-right",
+        "width": {
+         "unit": "%",
+         "size": 60
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "5a3d2f4",
+         "elType": "widget",
+         "widgetType": "google_maps",
+         "settings": {
+          "address": "Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª, Fracc. El Paraíso, 22106 Tijuana, B.C., México",
+          "zoom": {
+           "unit": "px",
+           "size": 15
+          },
+          "height": {
+           "unit": "px",
+           "size": 460
+          },
+          "_css_classes": "lvw-map"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

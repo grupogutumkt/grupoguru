@@ -1,0 +1,1873 @@
+{
+ "version": "0.4",
+ "title": "Servicios",
+ "type": "page",
+ "content": [
+  {
+   "id": "77071d5",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-page-hero lvw-net",
+    "flex_gap": {
+     "unit": "px",
+     "size": 18,
+     "column": "18",
+     "row": "18",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://lvw-assets.local/img/internet-empresarial-tijuana-red-de-datos.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "28a45c4",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href='/'>Inicio</a> &nbsp;/&nbsp; Servicios</p>",
+      "_css_classes": "lvw-crumbs lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "9be6f58",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Conectados contigo",
+      "header_size": "p",
+      "_css_classes": "lvw-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "5c3348c",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Servicios de internet y telecomunicaciones para empresas",
+      "header_size": "h1",
+      "_css_classes": "lvw-title lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "caf6e36",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>En Level Wireless tu conexión es nuestra prioridad. Te ofrecemos una amplia gama de servicios de telecomunicaciones diseñados para las necesidades específicas de tu empresa: confiables, rápidos y seguros.</p>",
+      "_css_classes": "lvw-lead lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "f71e84d",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<ul class='lvw-hero__chips'><li>Internet dedicado</li><li>Fibra óptica</li><li>Microondas</li><li>Satelital</li><li>Telefonía IP</li></ul>",
+      "_css_classes": "lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "d6c22bd",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "row",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      },
+      "flex_wrap": "wrap"
+     },
+     "elements": [
+      {
+       "id": "1fb96bf",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "¡Cotiza ahora!",
+        "link": {
+         "url": "/contacto/#cotizar",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw"
+       },
+       "elements": []
+      },
+      {
+       "id": "63b1ab0",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Llamar: +52 (664) 641 0640",
+        "link": {
+         "url": "tel:+526646410640",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw lvw-btn--ghost"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "6f28dae",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--grid",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "da7ce64",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "3623e00",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Servicios empresariales",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "lvw-kicker lvw-kicker--center"
+       },
+       "elements": []
+      },
+      {
+       "id": "b12b93d",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Elige la tecnología <em>ideal</em> para tu operación",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "lvw-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "a26593e",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Con nuestra experiencia y tecnología de vanguardia te garantizamos una conexión confiable, rápida y segura. Nuestro equipo de expertos te brinda un servicio personalizado para que te concentres en lo que realmente importa: tu negocio.</p>",
+        "_css_classes": "lvw-lead lvw-center"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "5f1dcfa",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "lvw-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 26,
+       "column": "26",
+       "row": "26",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "79411b3",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-card lvw-tilt",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 12,
+         "column": "12",
+         "row": "12",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://lvw-assets.local/img/centro-de-datos-internet-dedicado.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/internet-dedicado-empresarial/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "242f706",
+         "elType": "widget",
+         "widgetType": "icon",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-server",
+           "library": "fa-solid"
+          },
+          "align": "left",
+          "_css_classes": "lvw-card__icon"
+         },
+         "elements": []
+        },
+        {
+         "id": "1ebf5dd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Internet dedicado y simétrico",
+          "header_size": "h3",
+          "_css_classes": "lvw-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "1bed943",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Ancho de banda exclusivo para tu empresa, misma velocidad de subida y bajada, IP pública fija y SLA de 99.85%.</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "ffc113a",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Conocer más</p>",
+          "_css_classes": "lvw-card__more"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "8095879",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-card lvw-tilt",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 12,
+         "column": "12",
+         "row": "12",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://lvw-assets.local/img/internet-por-fibra-optica-empresas.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/internet-fibra-optica-empresarial/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "11dcdcc",
+         "elType": "widget",
+         "widgetType": "icon",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-network-wired",
+           "library": "fa-solid"
+          },
+          "align": "left",
+          "_css_classes": "lvw-card__icon"
+         },
+         "elements": []
+        },
+        {
+         "id": "bc5a923",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Internet por fibra óptica",
+          "header_size": "h3",
+          "_css_classes": "lvw-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "9d5567c",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Conectividad de alta densidad, escalable y con latencia ultra baja para aplicaciones críticas y la nube.</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "8e5ed7a",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Conocer más</p>",
+          "_css_classes": "lvw-card__more"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "986a74b",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-card lvw-tilt",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 12,
+         "column": "12",
+         "row": "12",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://lvw-assets.local/img/enlace-por-microondas-torre-tijuana.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/enlaces-por-microondas/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "a562c42",
+         "elType": "widget",
+         "widgetType": "icon",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-broadcast-tower",
+           "library": "fa-solid"
+          },
+          "align": "left",
+          "_css_classes": "lvw-card__icon"
+         },
+         "elements": []
+        },
+        {
+         "id": "371a60c",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Enlaces por microondas",
+          "header_size": "h3",
+          "_css_classes": "lvw-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "0d71250",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Internet empresarial de alta disponibilidad donde no llega la fibra, instalado en días, no en meses.</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "aaf49d2",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Conocer más</p>",
+          "_css_classes": "lvw-card__more"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "da6bae7",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-card lvw-tilt",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 12,
+         "column": "12",
+         "row": "12",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://lvw-assets.local/img/internet-satelital-empresarial-mexico.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/internet-satelital-empresarial/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "ef5c134",
+         "elType": "widget",
+         "widgetType": "icon",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-satellite",
+           "library": "fa-solid"
+          },
+          "align": "left",
+          "_css_classes": "lvw-card__icon"
+         },
+         "elements": []
+        },
+        {
+         "id": "7d62c60",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Internet satelital",
+          "header_size": "h3",
+          "_css_classes": "lvw-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "06a31cb",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>La tecnología satelital más avanzada: alta velocidad y baja latencia en cualquier punto de México.</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "738e420",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Conocer más</p>",
+          "_css_classes": "lvw-card__more"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "95dbe7c",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-card lvw-tilt",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 12,
+         "column": "12",
+         "row": "12",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://lvw-assets.local/img/telefonia-ip-sip-oficina-empresarial.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/telefonia-ip-sip-empresas/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "93a40cd",
+         "elType": "widget",
+         "widgetType": "icon",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-phone-volume",
+           "library": "fa-solid"
+          },
+          "align": "left",
+          "_css_classes": "lvw-card__icon"
+         },
+         "elements": []
+        },
+        {
+         "id": "9b51b9e",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Telefonía IP (SIP)",
+          "header_size": "h3",
+          "_css_classes": "lvw-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "9289885",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Troncales SIP, conmutador en la nube y números locales que aumentan la productividad de tu equipo.</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "d1ae4e7",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Conocer más</p>",
+          "_css_classes": "lvw-card__more"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "fb0e6de",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "css_classes": "lvw-card lvw-tilt",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 12,
+         "column": "12",
+         "row": "12",
+         "isLinked": true
+        },
+        "background_background": "classic",
+        "background_image": {
+         "url": "https://lvw-assets.local/img/videovigilancia-ip-empresas-tijuana.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_repeat": "no-repeat",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "html_tag": "a",
+        "link": {
+         "url": "/soluciones-empresariales/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        }
+       },
+       "elements": [
+        {
+         "id": "440e29e",
+         "elType": "widget",
+         "widgetType": "icon",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-shield-alt",
+           "library": "fa-solid"
+          },
+          "align": "left",
+          "_css_classes": "lvw-card__icon"
+         },
+         "elements": []
+        },
+        {
+         "id": "6f707a8",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Redes, Wi-Fi y videovigilancia",
+          "header_size": "h3",
+          "_css_classes": "lvw-card__title"
+         },
+         "elements": []
+        },
+        {
+         "id": "1d31102",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Cableado estructurado, Smart Wi-Fi, videovigilancia IP y enlaces a la nube para operar sin límites.</p>"
+         },
+         "elements": []
+        },
+        {
+         "id": "76e3912",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Conocer más</p>",
+          "_css_classes": "lvw-card__more"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "fa87f8c",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--alt",
+    "flex_gap": {
+     "unit": "px",
+     "size": 40,
+     "column": "40",
+     "row": "40",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "887a57d",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e8d3179",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Comparativa",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "lvw-kicker lvw-kicker--center"
+       },
+       "elements": []
+      },
+      {
+       "id": "fa2102c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "¿Qué tecnología necesita <em>tu empresa</em>?",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "lvw-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "99bf8ee",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<div class='lvw-table-wrap'><table class='lvw-table'><thead><tr><th>Característica</th><th>Fibra óptica</th><th>Microondas</th><th>Satelital</th></tr></thead><tbody><tr><td>Ideal para</td><td>Zonas urbanas y corporativos</td><td>Parques industriales y zonas sin fibra</td><td>Sitios remotos y respaldo</td></tr><tr><td>Latencia</td><td>Ultra baja</td><td>Baja</td><td>Baja (órbita baja)</td></tr><tr><td>Tiempo de instalación</td><td>Según factibilidad de red</td><td>24 a 72 horas</td><td>24 a 72 horas</td></tr><tr><td>Internet simétrico</td><td class='yes'>Sí</td><td class='yes'>Sí</td><td>Según plan</td></tr><tr><td>Escalabilidad</td><td>Muy alta</td><td>Alta</td><td>Media</td></tr><tr><td>Uso como respaldo</td><td>Enlace principal</td><td class='yes'>Excelente</td><td class='yes'>Excelente</td></tr></tbody></table></div>",
+      "_css_classes": "lvw-reveal-3d"
+     },
+     "elements": []
+    },
+    {
+     "id": "1f6daaa",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p class='lvw-center'>¿No sabes cuál elegir? Un ingeniero de Level Wireless realiza un <strong>estudio de factibilidad sin costo</strong> y te recomienda la combinación ideal.</p>",
+      "_css_classes": "lvw-lead lvw-center"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "a5532e0",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-light",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "add7c8b",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "2e814c4",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Servicios adicionales",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "lvw-kicker lvw-kicker--center"
+       },
+       "elements": []
+      },
+      {
+       "id": "9ed693e",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Todo lo que tu red necesita, <em>en un solo lugar</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "lvw-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "4fca17f",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "lvw-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 22,
+       "column": "22",
+       "row": "22",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "7c26e75",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "f71844b",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-wifi",
+           "library": "fa-solid"
+          },
+          "title_text": "Smart Wi-Fi",
+          "description_text": "Redes inalámbricas administradas en la nube, con portal cautivo, analítica y cobertura total para oficinas, hoteles y comercios.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "d9fd878",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "d03f933",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-video",
+           "library": "fa-solid"
+          },
+          "title_text": "Videovigilancia",
+          "description_text": "Cámaras IP, grabación en la nube y monitoreo remoto para proteger tus instalaciones las 24 horas.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "ae7b318",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "91628cd",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-cloud",
+           "library": "fa-solid"
+          },
+          "title_text": "Cloud Enlace",
+          "description_text": "Conexiones privadas y seguras hacia tus servicios en la nube y centros de datos.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "a601341",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "18c704c",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-project-diagram",
+           "library": "fa-solid"
+          },
+          "title_text": "Redes empresariales",
+          "description_text": "Cableado estructurado, switches, VLAN y diseño de red LAN/WAN para tu operación.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "8e2f15d",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "57d234f",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-random",
+           "library": "fa-solid"
+          },
+          "title_text": "Alta disponibilidad",
+          "description_text": "Enlaces de respaldo con conmutación automática para que tu empresa nunca se desconecte.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "4d8a5ea",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "6d6e116",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-sitemap",
+           "library": "fa-solid"
+          },
+          "title_text": "Soluciones de valor",
+          "description_text": "Interconexión de sucursales, VPN y proyectos especiales de telecomunicaciones a la medida.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "fbc987c",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e92b2e8",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Ver soluciones empresariales",
+        "link": {
+         "url": "/soluciones-empresariales/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "lvw-btnw"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "d5b297b",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-net",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "f6b2dcf",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "lvw-reveal",
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "d45aeaf",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Planes Enlace",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "lvw-kicker lvw-kicker--center"
+       },
+       "elements": []
+      },
+      {
+       "id": "7f6193f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Nuestra oferta cubre todas las necesidades de tu <em>empresa o negocio</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "lvw-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "fc2d0d9",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "css_classes": "lvw-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 22,
+       "column": "22",
+       "row": "22",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "b892338",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "129468b",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-globe-americas",
+           "library": "fa-solid"
+          },
+          "title_text": "Internet",
+          "description_text": "Internet empresarial plus, avanzado, simétrico y seguro por fibra óptica, microondas o satélite.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "fc38104",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "97634c8",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-phone-alt",
+           "library": "fa-solid"
+          },
+          "title_text": "Telefonía IP + Internet",
+          "description_text": "Productividad y conexión SIP con internet dedicado en una sola solución y una sola factura.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "5313afa",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 33
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 48
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "fe5b5d2",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-plus-circle",
+           "library": "fa-solid"
+          },
+          "title_text": "Servicios adicionales",
+          "description_text": "Smart Wi-Fi, videovigilancia, Cloud Enlace y redes para completar tu ecosistema digital.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "129c6f4",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section lvw-section--tight",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "bfd8219",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "css_classes": "lvw-cta-band lvw-reveal-3d",
+      "flex_gap": {
+       "unit": "px",
+       "size": 40,
+       "column": "40",
+       "row": "40",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "40eaa4d",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 62
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "e5e3f65",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Level Wireless",
+          "header_size": "p",
+          "_css_classes": "lvw-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "263bb08",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Conecta tu empresa con un internet que no se detiene",
+          "header_size": "h2",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "deb9314",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Prueba nuestro servicio sin costo, instálalo en 24 a 72 horas y respáldalo con un SLA de 99.85% y soporte técnico 24/7.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "2341aa0",
+       "elType": "container",
+       "settings": {
+        "content_width": "boxed",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 38
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 100
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 14,
+         "column": "14",
+         "row": "14",
+         "isLinked": true
+        },
+        "flex_justify_content": "center",
+        "flex_align_items": "flex-end",
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "f68eb4b",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "¡Solicita tu prueba gratis!",
+          "link": {
+           "url": "/contacto/#cotizar",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "align": "right",
+          "_css_classes": "lvw-btnw"
+         },
+         "elements": []
+        },
+        {
+         "id": "cb38935",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Llamar ahora",
+          "link": {
+           "url": "tel:+526646410640",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "align": "right",
+          "_css_classes": "lvw-btnw lvw-btn--ghost"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

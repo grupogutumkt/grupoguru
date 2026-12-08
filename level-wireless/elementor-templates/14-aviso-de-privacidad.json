@@ -1,0 +1,156 @@
+{
+ "version": "0.4",
+ "title": "Aviso de privacidad",
+ "type": "page",
+ "content": [
+  {
+   "id": "16ebcf1",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-page-hero lvw-net",
+    "flex_gap": {
+     "unit": "px",
+     "size": 18,
+     "column": "18",
+     "row": "18",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://lvw-assets.local/img/centro-de-datos-internet-dedicado.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "flex_justify_content": "center",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "fc814b6",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><a href='/'>Inicio</a> &nbsp;/&nbsp; Aviso de privacidad</p>",
+      "_css_classes": "lvw-crumbs lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "173e7c2",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Legal",
+      "header_size": "p",
+      "_css_classes": "lvw-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "5e5c869",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Aviso de privacidad",
+      "header_size": "h1",
+      "_css_classes": "lvw-title lvw-reveal"
+     },
+     "elements": []
+    },
+    {
+     "id": "86f7954",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Conoce cómo protegemos y tratamos tus datos personales.</p>",
+      "_css_classes": "lvw-lead lvw-reveal"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "d29cd90",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "lvw-section",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    },
+    "boxed_width": {
+     "unit": "px",
+     "size": 880
+    }
+   },
+   "elements": [
+    {
+     "id": "e82de14",
+     "elType": "container",
+     "settings": {
+      "content_width": "boxed",
+      "flex_direction": "column",
+      "css_classes": "lvw-glass",
+      "flex_gap": {
+       "unit": "px",
+       "size": 10,
+       "column": "10",
+       "row": "10",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "9b71f2c",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p><strong>Level Wireless</strong>, con domicilio en Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª, Fracc. El Paraíso, 22106 Tijuana, B.C., México, es responsable del tratamiento de tus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).</p><h2>Datos que recabamos</h2><p>Nombre, empresa, correo electrónico, teléfono, ubicación del servicio y la información que nos proporciones en formularios, llamadas o correos.</p><h2>Finalidades</h2><p>Primarias: atender solicitudes de cotización, realizar estudios de factibilidad, prestar y facturar los servicios contratados y brindar soporte técnico. Secundarias: enviarte información comercial y encuestas de calidad. Puedes oponerte a las finalidades secundarias escribiendo a info@levelwireless.mx.</p><h2>Transferencias</h2><p>No transferimos tus datos a terceros sin tu consentimiento, salvo las excepciones previstas en el artículo 37 de la LFPDPPP o por requerimiento de autoridad competente.</p><h2>Derechos ARCO</h2><p>Puedes ejercer tus derechos de acceso, rectificación, cancelación y oposición, así como revocar tu consentimiento, enviando una solicitud a info@levelwireless.mx con tu nombre, medio de contacto y descripción clara de lo que solicitas. Responderemos en los plazos que marca la ley.</p><h2>Cookies</h2><p>Este sitio utiliza cookies y tecnologías similares para mejorar tu experiencia y analizar el uso del sitio. Puedes deshabilitarlas desde la configuración de tu navegador.</p><h2>Cambios al aviso</h2><p>Cualquier modificación a este aviso de privacidad se publicará en esta misma página.</p><p><em>Última actualización: diciembre de 2026.</em></p>"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}
