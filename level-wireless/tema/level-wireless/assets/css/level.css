@@ -203,7 +203,8 @@ body.lvw-site ::selection { background: var(--lvw-cyan); color: var(--lvw-navy);
 .lvw-hero__content { position: absolute; inset: 0; display: flex; align-items: center; z-index: 3; }
 .lvw-hero__content-inner { width: min(1240px, 90vw); margin-inline: auto; padding: 110px 0 190px; will-change: transform; }
 .lvw-hero__content-inner > * { max-width: 760px; }
-.lvw-hero__title { font-size: clamp(2.5rem, 6.2vw, 5.4rem) !important; line-height: 1.02 !important; margin: 10px 0 22px; letter-spacing: -.035em; text-shadow: 0 10px 50px rgba(0,0,0,.4); }
+.lvw-hero__content-inner > .lvw-hero__title { max-width: 900px; }
+.lvw-hero__title { font-size: clamp(2.3rem, min(5.4vw, 8.2vh), 5rem) !important; line-height: 1.02 !important; margin: 10px 0 22px; letter-spacing: -.035em; text-shadow: 0 10px 50px rgba(0,0,0,.4); }
 .lvw-hero__title em { filter: drop-shadow(0 0 22px rgba(0, 208, 252, .35)); }
 .lvw-hero__text { font-size: clamp(1.02rem, 1.4vw, 1.24rem); color: #d7e0ff; max-width: 58ch; margin: 0 0 22px; }
 .lvw-hero__chips { list-style: none; margin: 0 0 30px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
