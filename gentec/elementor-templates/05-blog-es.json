@@ -1,0 +1,141 @@
+{
+ "version": "0.4",
+ "title": "GENTEC · Blog (ES)",
+ "type": "page",
+ "content": [
+  {
+   "id": "6128e15",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-page-hero gtc-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://gtc-assets.local/img/hero-gases-especiales-alta-pureza.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 60
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "170",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "ce07a9f",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Blog",
+      "header_size": "p",
+      "_css_classes": "gtc-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "df78db3",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Blog técnico de <em>gases</em>",
+      "header_size": "h1",
+      "_css_classes": "gtc-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "95c3cca",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Guías prácticas sobre gases medicinales, reguladores, manifolds, alta pureza y criogenia escritas por especialistas.</p>",
+      "_css_classes": "gtc-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "3002fbe",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "100",
+     "right": "24",
+     "bottom": "100",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "aadce64",
+     "elType": "widget",
+     "widgetType": "posts",
+     "settings": {
+      "_skin": "cards",
+      "cards_columns": "3",
+      "cards_columns_tablet": "2",
+      "cards_columns_mobile": "1",
+      "cards_posts_per_page": 9,
+      "cards_show_excerpt": "yes",
+      "cards_excerpt_length": 22,
+      "cards_meta_data": [
+       "date"
+      ],
+      "cards_show_read_more": "yes",
+      "cards_read_more_text": "Leer artículo »",
+      "cards_show_badge": "yes",
+      "cards_badge_taxonomy": "category",
+      "cards_thumbnail_size_size": "medium_large",
+      "posts_post_type": "post",
+      "cards_item_ratio": {
+       "unit": "px",
+       "size": 0.62
+      },
+      "pagination_type": "numbers_and_prev_next",
+      "pagination_prev_label": "« Anterior",
+      "pagination_next_label": "Siguiente »",
+      "_css_classes": "gtc-posts"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

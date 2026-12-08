@@ -1,0 +1,91 @@
+{
+ "version": "0.4",
+ "title": "GENTEC · Aviso de privacidad (ES)",
+ "type": "page",
+ "content": [
+  {
+   "id": "32a3a9b",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 6,
+     "column": "6",
+     "row": "6",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "160",
+     "right": "24",
+     "bottom": "30",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "06e5318",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Legal",
+      "header_size": "p",
+      "_css_classes": "gtc-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "1171233",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Aviso de privacidad",
+      "header_size": "h1",
+      "_css_classes": "gtc-title"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "63a865f",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "20",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    },
+    "boxed_width": {
+     "unit": "px",
+     "size": 860
+    }
+   },
+   "elements": [
+    {
+     "id": "9a627a5",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p><strong>Special Gas Accessories (GENTEC México)</strong>, con domicilio en Calle Vista del Rey 2371, Otay Vista, Tijuana, Baja California, C.P. 22450, es responsable del uso y protección de sus datos personales, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.</p><h2>Datos que recabamos</h2><p>Nombre, empresa o institución, correo electrónico, teléfono y la información que usted nos proporcione voluntariamente mediante los formularios, WhatsApp o correo electrónico.</p><h2>Finalidades</h2><p>Atender solicitudes de cotización e información, dar seguimiento a pedidos, envíos y garantías, y enviarle información comercial cuando usted lo autorice.</p><h2>Transferencias</h2><p>Sus datos no se venden ni se comparten con terceros, salvo con empresas de paquetería para la entrega de pedidos o cuando lo requiera una autoridad competente.</p><h2>Derechos ARCO</h2><p>Puede acceder, rectificar, cancelar u oponerse al uso de sus datos enviando una solicitud a <a href='mailto:contacto@specialgasaccesories.com'>contacto@specialgasaccesories.com</a>.</p><h2>Cookies</h2><p>Este sitio utiliza cookies y tecnologías similares para mejorar la navegación y obtener estadísticas de uso. Puede deshabilitarlas desde la configuración de su navegador.</p><h2>Marcas</h2><p>GENTEC® es marca registrada de Genstar Technologies Co., Inc. Las demás marcas mencionadas pertenecen a sus respectivos titulares y se citan solo con fines de compatibilidad.</p><h2>Cambios al aviso</h2><p>Cualquier modificación a este aviso será publicada en esta página.</p>",
+      "_css_classes": "gtc-legal"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

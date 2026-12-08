@@ -1,0 +1,2128 @@
+{
+ "version": "0.4",
+ "title": "GENTEC · Inicio (ES)",
+ "type": "page",
+ "content": [
+  {
+   "id": "aa833b6",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "5580e26",
+     "elType": "widget",
+     "widgetType": "gtc-slider-3d",
+     "settings": {
+      "slides": [
+       {
+        "_id": "f61cf68",
+        "image": {
+         "url": "https://gtc-assets.local/img/hero-gases-medicinales-hospital.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Medicinal",
+        "kicker": "Línea 01 · Gases Medicinales",
+        "title": "Equipos para <em>gases medicinales</em> que salvan vidas",
+        "text": "Flujómetros, tomas murales, cajas de seccionamiento, alarmas y manifolds GENTEC® para hospitales y clínicas de todo México.",
+        "btn_text": "Ver gases medicinales",
+        "btn_link": {
+         "url": "/catalogo/gases-medicinales/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "Cotizar ahora",
+        "btn2_link": {
+         "url": "/contacto/#cotizar",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       },
+       {
+        "_id": "86a8aee",
+        "image": {
+         "url": "https://gtc-assets.local/img/hero-oxicorte-industrial.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Industrial",
+        "kicker": "Línea 02 · Gases Industriales",
+        "title": "Precisión y potencia para <em>oxicorte y soldadura</em>",
+        "text": "Reguladores industriales, antorchas, boquillas, arrestaflamas y equipos de oxicorte listos para el trabajo pesado.",
+        "btn_text": "Ver gases industriales",
+        "btn_link": {
+         "url": "/catalogo/gases-industriales/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "Hablar con un asesor",
+        "btn2_link": {
+         "url": "https://wa.me/5216645995242",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       },
+       {
+        "_id": "e5dfcbf",
+        "image": {
+         "url": "https://gtc-assets.local/img/hero-gases-especiales-alta-pureza.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Alta pureza",
+        "kicker": "Línea 03 · Gases Especiales",
+        "title": "Alta pureza para <em>laboratorios y semiconductores</em>",
+        "text": "Reguladores de ultra alta pureza en acero inoxidable 316L, paneles de gas y manifolds para procesos críticos.",
+        "btn_text": "Ver gases especiales",
+        "btn_link": {
+         "url": "/catalogo/gases-especiales/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "Ver catálogo completo",
+        "btn2_link": {
+         "url": "/catalogo/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       },
+       {
+        "_id": "12cf0f5",
+        "image": {
+         "url": "https://gtc-assets.local/img/hero-criogenia.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Criogenia",
+        "kicker": "Línea 04 · Criogenia",
+        "title": "Control total a <em>-196 °C</em>",
+        "text": "Válvulas criogénicas, reguladores para termos Dewar, manómetros y accesorios GNL para LN₂, LO₂, LAr y CO₂.",
+        "btn_text": "Ver criogenia",
+        "btn_link": {
+         "url": "/catalogo/criogenia/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "Cotizar ahora",
+        "btn2_link": {
+         "url": "/contacto/#cotizar",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       },
+       {
+        "_id": "3bd55c2",
+        "image": {
+         "url": "https://gtc-assets.local/img/hero-manifold-oxigeno.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "thumb_label": "Manifolds",
+        "kicker": "Suministro continuo · Centrales de gases",
+        "title": "Manifolds automáticos <em>sin interrupciones</em>",
+        "text": "Diseñamos, suministramos e instalamos centrales de oxígeno, aire medicinal y gases industriales con cambio automático de banco.",
+        "btn_text": "Nuestros servicios",
+        "btn_link": {
+         "url": "/servicios/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "btn2_text": "Ver manifolds",
+        "btn2_link": {
+         "url": "/catalogo/gases-medicinales/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "focus": "center center"
+       }
+      ],
+      "delay": 7000,
+      "show_thumbs": "yes",
+      "show_particles": "yes",
+      "title_tag": "h1",
+      "scroll_label": "Desliza"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "e48c683",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "css_classes": "gtc-section",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "108ebad",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 54
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 16,
+       "column": "16",
+       "row": "16",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "b362517",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "GENTEC México · Distribuidor autorizado",
+        "header_size": "p",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "4f068b7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Tecnología GENTEC® para <em>gases medicinales, industriales y criogénicos</em>",
+        "header_size": "h2",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "ccc3a3a",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Somos <strong>GENTEC México</strong>, distribuidor autorizado de <strong>Genstar Technologies</strong> con sede en Tijuana, Baja California. Suministramos <strong>equipos para gases medicinales</strong>, reguladores industriales, manifolds, equipos de alta pureza y criogenia con precios directos, existencia local y asesoría técnica especializada.</p><p>Desde una toma mural para una clínica hasta la central de gases completa de un hospital o una planta industrial: te ayudamos a elegir, instalar y mantener la solución correcta.</p>",
+        "_css_classes": "gtc-lead"
+       },
+       "elements": []
+      },
+      {
+       "id": "8fe7ebd",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_wrap": "wrap",
+        "flex_gap": {
+         "unit": "px",
+         "size": 12,
+         "column": "12",
+         "row": "12",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "b532844",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Conoce GENTEC",
+          "link": {
+           "url": "/nosotros/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "gtc-btn"
+         },
+         "elements": []
+        },
+        {
+         "id": "cef9d81",
+         "elType": "widget",
+         "widgetType": "button",
+         "settings": {
+          "text": "Explorar catálogo",
+          "link": {
+           "url": "/catalogo/",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          },
+          "size": "md",
+          "_css_classes": "gtc-btn gtc-btn--line"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "37f3907",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_wrap": "wrap",
+        "css_classes": "gtc-stats",
+        "flex_gap": {
+         "unit": "px",
+         "size": 20,
+         "column": "20",
+         "row": "20",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "9f235fe",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "css_classes": "gtc-stat",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "8d883e3",
+           "elType": "widget",
+           "widgetType": "counter",
+           "settings": {
+            "starting_number": 0,
+            "ending_number": 240,
+            "suffix": "+",
+            "title": "Productos en catálogo",
+            "thousand_separator": "",
+            "duration": 2200
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "03ff8fe",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "css_classes": "gtc-stat",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "e0c3265",
+           "elType": "widget",
+           "widgetType": "counter",
+           "settings": {
+            "starting_number": 0,
+            "ending_number": 4,
+            "suffix": "",
+            "title": "Líneas especializadas",
+            "thousand_separator": "",
+            "duration": 2200
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "770e244",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "css_classes": "gtc-stat",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "6102405",
+           "elType": "widget",
+           "widgetType": "counter",
+           "settings": {
+            "starting_number": 0,
+            "ending_number": 32,
+            "suffix": "",
+            "title": "Estados con envío",
+            "thousand_separator": "",
+            "duration": 2200
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "4b48430",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "css_classes": "gtc-stat",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "24d131f",
+           "elType": "widget",
+           "widgetType": "counter",
+           "settings": {
+            "starting_number": 0,
+            "ending_number": 5,
+            "suffix": " años",
+            "title": "Garantía en flujómetros",
+            "thousand_separator": "",
+            "duration": 2200
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "633f4da",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 42
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "a541ea4",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://gtc-assets.local/img/seccion-instalacion-red-gases.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "full",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "gtc-img-frame gtc-mask-reveal"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "b84df65",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-dark gtc-section",
+    "flex_gap": {
+     "unit": "px",
+     "size": 46,
+     "column": "46",
+     "row": "46",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "82576ab",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<canvas class='gtc-molecules' aria-hidden='true'></canvas>"
+     },
+     "elements": []
+    },
+    {
+     "id": "f6ceb7c",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal gtc-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "3de0ac9",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Catálogo GENTEC®",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "c4b7a5f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Cuatro líneas, <em>una sola fuente</em> confiable",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "5bbb094",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Más de 240 productos organizados por aplicación. Elige tu línea y encuentra el equipo exacto para tu instalación.</p>",
+        "_css_classes": "gtc-lead gtc-center"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "fdcc179",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[gtc_lineas]"
+     },
+     "elements": []
+    },
+    {
+     "id": "07935cb",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal",
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "c71e09a",
+       "elType": "widget",
+       "widgetType": "shortcode",
+       "settings": {
+        "shortcode": "[gtc_buscador]"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "e964e32",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-section gtc-ice gtc-grid-bg",
+    "flex_gap": {
+     "unit": "px",
+     "size": 46,
+     "column": "46",
+     "row": "46",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "1e627de",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal gtc-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "be0c0ea",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Por qué elegirnos",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "3c120ff",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Seguridad certificada en <em>cada conexión</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "0872524",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "gtc-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 24,
+       "column": "24",
+       "row": "24",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "b6938fd",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-glass gtc-feature-wrap",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "db98c12",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-certificate",
+           "library": "fa-solid"
+          },
+          "title_text": "Distribuidor autorizado",
+          "description_text": "Representamos a Genstar Technologies en México: productos originales GENTEC® con garantía de fábrica y trazabilidad completa.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "gtc-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "fd6d9d5",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-glass gtc-feature-wrap",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "7f478da",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-hospital",
+           "library": "fa-solid"
+          },
+          "title_text": "Calidad hospitalaria",
+          "description_text": "Equipos fabricados en plantas ISO 13485 e ISO 9001, diseñados bajo NFPA 99 y CGA para instalaciones críticas.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "gtc-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "979f5b7",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-glass gtc-feature-wrap",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "0c3d4ab",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-truck-fast",
+           "library": "fa-solid"
+          },
+          "title_text": "Envío a todo México",
+          "description_text": "Existencia en Tijuana y envíos asegurados a los 32 estados. Entregas programadas para proyectos.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "gtc-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "83ce007",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-glass gtc-feature-wrap",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "ad79ce1",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-user-gear",
+           "library": "fa-solid"
+          },
+          "title_text": "Asesoría de ingeniería",
+          "description_text": "Te ayudamos a seleccionar presiones, conexiones CGA/DISS y configuraciones de manifold para tu aplicación.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "gtc-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "63d511f",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-glass gtc-feature-wrap",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "f231f73",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-screwdriver-wrench",
+           "library": "fa-solid"
+          },
+          "title_text": "Instalación y mantenimiento",
+          "description_text": "Instalamos redes de gases medicinales, centrales de manifold, compresores y bombas de vacío.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "gtc-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "c60dd07",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-glass gtc-feature-wrap",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "2d11973",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-tags",
+           "library": "fa-solid"
+          },
+          "title_text": "Precio directo",
+          "description_text": "Precios competitivos de distribuidor y cotizaciones por volumen para hospitales, gaseras e integradores.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "gtc-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "a944e51",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 40,
+     "column": "40",
+     "row": "40",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "b4bcb55",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal gtc-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "d95c725",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Productos destacados",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "0408a07",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Los equipos <em>más solicitados</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "e2673f3",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[gtc_productos destacados='1' limit='8']"
+     },
+     "elements": []
+    },
+    {
+     "id": "54620dc",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "4cd411e",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Ver todo el catálogo",
+        "link": {
+         "url": "/catalogo/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "bde1159",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "52b7cc9",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[gtc_marquee]"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "e38f97a",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "css_classes": "gtc-section",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "fd45de0",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 46
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "caaa13d",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://gtc-assets.local/img/seccion-compresores-medicinales.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "full",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "gtc-img-frame gtc-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "abd73e0",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 50
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "aec5ce2",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Servicios integrales",
+        "header_size": "p",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "4668678",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Instalación de <em>redes de gases medicinales</em> llave en mano",
+        "header_size": "h2",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "5e5345c",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Diseñamos y ejecutamos instalaciones completas: tubería de cobre tipo K/L limpia para oxígeno, cajas de seccionamiento, tomas, alarmas, centrales de manifold, compresores de aire medicinal y bombas de vacío.</p>",
+        "_css_classes": "gtc-lead"
+       },
+       "elements": []
+      },
+      {
+       "id": "9db7db1",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "c47325f",
+          "text": "Ingeniería y cálculo de demanda",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          }
+         },
+         {
+          "_id": "72330b4",
+          "text": "Pruebas de hermeticidad, pureza y conexiones cruzadas",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          }
+         },
+         {
+          "_id": "956fec7",
+          "text": "Pólizas de mantenimiento preventivo",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          }
+         },
+         {
+          "_id": "b5d6ac1",
+          "text": "Capacitación al personal de biomédica",
+          "selected_icon": {
+           "value": "fas fa-check",
+           "library": "fa-solid"
+          }
+         }
+        ],
+        "space_between": {
+         "unit": "px",
+         "size": 14
+        },
+        "_css_classes": "gtc-list"
+       },
+       "elements": []
+      },
+      {
+       "id": "11a6d1b",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Ver servicios",
+        "link": {
+         "url": "/servicios/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "de295ed",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-dark gtc-section",
+    "flex_gap": {
+     "unit": "px",
+     "size": 46,
+     "column": "46",
+     "row": "46",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "f838093",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<canvas class='gtc-molecules' aria-hidden='true'></canvas>"
+     },
+     "elements": []
+    },
+    {
+     "id": "88ebcfa",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal gtc-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "3d5c03a",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Cómo trabajamos",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "b0b6d5f",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "De la cotización a la <em>puesta en marcha</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "bff2107",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "gtc-steps gtc-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 20,
+       "column": "20",
+       "row": "20",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "2bde3f4",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-step gtc-glass",
+        "width": {
+         "unit": "%",
+         "size": 23.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "d2237f4",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Diagnóstico",
+          "header_size": "h3",
+          "_css_classes": "gtc-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "284b9d0",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Nos cuentas tu aplicación, gases, presiones y volumen de consumo.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "1280200",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-step gtc-glass",
+        "width": {
+         "unit": "%",
+         "size": 23.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "77febe4",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Propuesta",
+          "header_size": "h3",
+          "_css_classes": "gtc-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "972cf5b",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Seleccionamos equipos y te enviamos una cotización clara en menos de 24 h.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "afb4d15",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-step gtc-glass",
+        "width": {
+         "unit": "%",
+         "size": 23.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "1cbd315",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Entrega",
+          "header_size": "h3",
+          "_css_classes": "gtc-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "c9ae7ef",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Despachamos desde Tijuana a todo México con empaque protegido.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "fd4fd3d",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-step gtc-glass",
+        "width": {
+         "unit": "%",
+         "size": 23.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "2e026d2",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Soporte",
+          "header_size": "h3",
+          "_css_classes": "gtc-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "9de7402",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Instalación, arranque, garantía y mantenimiento con técnicos especializados.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "a8c784e",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "css_classes": "gtc-section gtc-ice",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "52aabb7",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "width": {
+       "unit": "%",
+       "size": 36
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e4287a7",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-reveal",
+        "flex_gap": {
+         "unit": "px",
+         "size": 6,
+         "column": "6",
+         "row": "6",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "eafe7b3",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Preguntas frecuentes",
+          "header_size": "p",
+          "_css_classes": "gtc-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "cf2f088",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Resolvemos tus <em>dudas</em>",
+          "header_size": "h2",
+          "_css_classes": "gtc-title"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "e4ecc66",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>¿No encuentras tu respuesta? Escríbenos por WhatsApp y un asesor te atiende de inmediato.</p>",
+        "_css_classes": "gtc-lead"
+       },
+       "elements": []
+      },
+      {
+       "id": "df5822d",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "WhatsApp",
+        "link": {
+         "url": "https://wa.me/5216645995242",
+         "is_external": "on",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn gtc-btn--red"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "40a1f3f",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal",
+      "width": {
+       "unit": "%",
+       "size": 60
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "b776882",
+       "elType": "widget",
+       "widgetType": "accordion",
+       "settings": {
+        "tabs": [
+         {
+          "_id": "6b2fb03",
+          "tab_title": "¿Qué productos vende GENTEC México?",
+          "tab_content": "<p>Distribuimos equipos para gases medicinales, industriales, especiales y criogénicos de la marca GENTEC®: flujómetros, reguladores, manifolds, tomas murales, cajas de seccionamiento, alarmas, válvulas criogénicas, equipos de oxicorte, conexiones CGA y más de 240 productos.</p>"
+         },
+         {
+          "_id": "de90220",
+          "tab_title": "¿Hacen envíos a toda la República Mexicana?",
+          "tab_content": "<p>Sí. Enviamos desde Tijuana, Baja California, a los 32 estados de México por paquetería asegurada. Para proyectos hospitalarios e industriales coordinamos entregas programadas.</p>"
+         },
+         {
+          "_id": "cafa6c7",
+          "tab_title": "¿Los equipos para gases medicinales cumplen la normatividad?",
+          "tab_content": "<p>Los equipos GENTEC® se fabrican en plantas certificadas ISO 9001 e ISO 13485 y están diseñados conforme a NFPA 99 y CGA. Te ayudamos a integrar tu instalación bajo la NOM-016-SSA3 para establecimientos de atención médica.</p>"
+         },
+         {
+          "_id": "ce6adb0",
+          "tab_title": "¿Cómo solicito una cotización?",
+          "tab_content": "<p>Escríbenos por WhatsApp al 664 599 5242, llena el formulario de contacto o envía tu lista de materiales a contacto@specialgasaccesories.com. Respondemos en menos de 24 horas hábiles.</p>"
+         },
+         {
+          "_id": "1673de3",
+          "tab_title": "¿Instalan redes de gases medicinales y manifolds?",
+          "tab_content": "<p>Sí. Además del suministro de equipos, ofrecemos instalación de tubería de cobre para gases medicinales, centrales de manifold, compresores y bombas de vacío, pruebas de hermeticidad y mantenimiento preventivo.</p>"
+         },
+         {
+          "_id": "1013d01",
+          "tab_title": "¿Qué garantía tienen los productos?",
+          "tab_content": "<p>Todos los productos cuentan con garantía de fábrica; los flujómetros GENTEC® tienen 5 años de garantía. Como distribuidor autorizado te damos soporte directo en México.</p>"
+         }
+        ],
+        "title_html_tag": "h3",
+        "_css_classes": "gtc-accordion"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "419f82b",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 40,
+     "column": "40",
+     "row": "40",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "40",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "7338f73",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal gtc-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "9dcbece",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Blog técnico",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "aca700c",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Guías y noticias sobre <em>gases</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "14a4c2e",
+     "elType": "widget",
+     "widgetType": "posts",
+     "settings": {
+      "_skin": "cards",
+      "cards_columns": "3",
+      "cards_columns_tablet": "2",
+      "cards_columns_mobile": "1",
+      "cards_posts_per_page": 3,
+      "cards_show_excerpt": "yes",
+      "cards_excerpt_length": 22,
+      "cards_meta_data": [
+       "date"
+      ],
+      "cards_show_read_more": "yes",
+      "cards_read_more_text": "Leer artículo »",
+      "cards_show_badge": "yes",
+      "cards_badge_taxonomy": "category",
+      "cards_thumbnail_size_size": "medium_large",
+      "posts_post_type": "post",
+      "cards_item_ratio": {
+       "unit": "px",
+       "size": 0.62
+      },
+      "_css_classes": "gtc-posts"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

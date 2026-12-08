@@ -1,0 +1,877 @@
+{
+ "version": "0.4",
+ "title": "GENTEC · Services (EN)",
+ "type": "page",
+ "content": [
+  {
+   "id": "410b3ec",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-page-hero gtc-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://gtc-assets.local/img/seccion-instalacion-red-gases.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 70
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "170",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "43f0092",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Services",
+      "header_size": "p",
+      "_css_classes": "gtc-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "1c636c4",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Gas system <em>installation & maintenance</em>",
+      "header_size": "h1",
+      "_css_classes": "gtc-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "86996b6",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Turnkey projects for hospitals, industries and laboratories: engineering, supply, installation, testing and support.</p>",
+      "_css_classes": "gtc-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f65a0e2",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "_element_id": "instalacion",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "100",
+     "right": "24",
+     "bottom": "100",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "07bc068",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 46
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "2c66e22",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://gtc-assets.local/img/seccion-instalacion-red-gases.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "full",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "gtc-img-frame gtc-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "1a253e8",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "f57ce71",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<span class='gtc-card__num'>01</span>"
+       },
+       "elements": []
+      },
+      {
+       "id": "d2ff4e0",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Medical gas pipeline installation",
+        "header_size": "h2",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "7a5d210",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Design, calculation and installation of oxygen-clean copper piping for oxygen, medical air, vacuum, nitrous oxide and nitrogen. Integration of zone valve boxes, wall outlets, headwalls and alarms, with leak, purity and cross-connection testing per NFPA 99 and NOM-016-SSA3.</p>",
+        "_css_classes": "gtc-lead"
+       },
+       "elements": []
+      },
+      {
+       "id": "aebf2fd",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Request a site visit",
+        "link": {
+         "url": "/en/contact/#cotizar",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "4de293a",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "css_classes": "gtc-ice",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "_element_id": "manifolds",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "100",
+     "right": "24",
+     "bottom": "100",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "b545068",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "ead6a54",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<span class='gtc-card__num'>02</span>"
+       },
+       "elements": []
+      },
+      {
+       "id": "d227c72",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Manifold plants and gas supply",
+        "header_size": "h2",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "c5a00f4",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Supply and installation of automatic, semi-automatic and high-purity manifolds for hospitals, industrial plants and laboratories. Uninterrupted bank changeover, remote alarms and header bars sized to your consumption.</p>",
+        "_css_classes": "gtc-lead"
+       },
+       "elements": []
+      },
+      {
+       "id": "7213a74",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Request a site visit",
+        "link": {
+         "url": "/en/contact/#cotizar",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "87c8a3c",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 46
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "2a73cac",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://gtc-assets.local/img/hero-manifold-oxigeno.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "full",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "gtc-img-frame gtc-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "2a5aba7",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "_element_id": "compresores",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "100",
+     "right": "24",
+     "bottom": "100",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "55b28c7",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 46
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "267f854",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://gtc-assets.local/img/seccion-compresores-medicinales.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "full",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "gtc-img-frame gtc-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "4b03b25",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "ef5bd0c",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<span class='gtc-card__num'>03</span>"
+       },
+       "elements": []
+      },
+      {
+       "id": "2dcbb6b",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Medical air compressors and vacuum pumps",
+        "header_size": "h2",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "215bdfa",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Selection, installation and start-up of medical-grade air compressors, dryers, filtration and clinical vacuum pumps, with dew point and CO monitoring.</p>",
+        "_css_classes": "gtc-lead"
+       },
+       "elements": []
+      },
+      {
+       "id": "e789c6b",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Request a site visit",
+        "link": {
+         "url": "/en/contact/#cotizar",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "4a773d3",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "css_classes": "gtc-ice",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "_element_id": "mantenimiento",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "100",
+     "right": "24",
+     "bottom": "100",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "97792c5",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 48
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "fb40b87",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<span class='gtc-card__num'>04</span>"
+       },
+       "elements": []
+      },
+      {
+       "id": "4b28b07",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Preventive and corrective maintenance",
+        "header_size": "h2",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "bf72a57",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Maintenance contracts for regulators, flowmeters, outlets, manifolds and alarms. Calibration, genuine GENTEC® spare parts and reports for health authority audits.</p>",
+        "_css_classes": "gtc-lead"
+       },
+       "elements": []
+      },
+      {
+       "id": "d313098",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Request a site visit",
+        "link": {
+         "url": "/en/contact/#cotizar",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "47a8145",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 46
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "54c0d7c",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://gtc-assets.local/img/equipos-gases-medicinales-hospital-3.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "full",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "gtc-img-frame gtc-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f59573a",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 30,
+     "column": "30",
+     "row": "30",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "24",
+     "bottom": "110",
+     "left": "24",
+     "isLinked": false
+    },
+    "boxed_width": {
+     "unit": "px",
+     "size": 900
+    }
+   },
+   "elements": [
+    {
+     "id": "baa45b3",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal gtc-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "bf15b4a",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "FAQ",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "04c8748",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "About our <em>services</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "5139949",
+     "elType": "widget",
+     "widgetType": "accordion",
+     "settings": {
+      "tabs": [
+       {
+        "_id": "f1cde50",
+        "tab_title": "How long does a medical gas pipeline installation take?",
+        "tab_content": "<p>It depends on the number of outlets and gases. A clinic with 10–20 outlets typically takes 2 to 4 weeks including testing; a hospital is planned in stages.</p>"
+       },
+       {
+        "_id": "59f94a2",
+        "tab_title": "Do you work outside Baja California?",
+        "tab_content": "<p>Yes. We supply all of Mexico and coordinate installation projects in other states with our technical team.</p>"
+       },
+       {
+        "_id": "887cf17",
+        "tab_title": "Do you provide documentation for audits?",
+        "tab_content": "<p>We deliver technical reports, drawings, test reports and certificates for the installed equipment.</p>"
+       }
+      ],
+      "title_html_tag": "h3",
+      "_css_classes": "gtc-accordion"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

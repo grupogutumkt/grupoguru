@@ -1,0 +1,699 @@
+{
+ "version": "0.4",
+ "title": "GENTEC · Catálogo (ES)",
+ "type": "page",
+ "content": [
+  {
+   "id": "59ba1d6",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-page-hero gtc-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://gtc-assets.local/img/hero-manifold-oxigeno.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 62
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "170",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "ef8163d",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Catálogo de productos",
+      "header_size": "p",
+      "_css_classes": "gtc-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "3e913af",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Catálogo <em>GENTEC®</em> completo",
+      "header_size": "h1",
+      "_css_classes": "gtc-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "82e4ff2",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>Más de 240 equipos para gases medicinales, industriales, especiales y criogénicos. Busca por nombre, modelo o serie.</p>",
+      "_css_classes": "gtc-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "4b4e127",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-reveal",
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "50",
+     "right": "24",
+     "bottom": "0",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "4088eb7",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[gtc_buscador]"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "97ff388",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 40,
+     "column": "40",
+     "row": "40",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "80",
+     "right": "24",
+     "bottom": "80",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "07c6341",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal gtc-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "7dfc388",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Líneas de producto",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "00428ad",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Elige tu <em>aplicación</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "4c4865e",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[gtc_lineas]"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "f7540fa",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-reveal",
+    "flex_gap": {
+     "unit": "px",
+     "size": 30,
+     "column": "30",
+     "row": "30",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "60",
+     "right": "24",
+     "bottom": "60",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "9e63e34",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_justify_content": "space-between",
+      "flex_align_items": "flex-end",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "02626d3",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "13c0494",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Línea",
+          "header_size": "p",
+          "_css_classes": "gtc-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "cce2761",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Gases medicinales",
+          "header_size": "h2",
+          "_css_classes": "gtc-title"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "569241d",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Ver línea completa",
+        "link": {
+         "url": "/catalogo/gases-medicinales/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn gtc-btn--line"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "3e48530",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[gtc_categorias linea='medicinal']"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "cce1360",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-reveal gtc-ice",
+    "flex_gap": {
+     "unit": "px",
+     "size": 30,
+     "column": "30",
+     "row": "30",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "60",
+     "right": "24",
+     "bottom": "60",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "6b2aae2",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_justify_content": "space-between",
+      "flex_align_items": "flex-end",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "50a25c8",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "e0d1198",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Línea",
+          "header_size": "p",
+          "_css_classes": "gtc-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "222c326",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Gases industriales",
+          "header_size": "h2",
+          "_css_classes": "gtc-title"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "cc5421d",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Ver línea completa",
+        "link": {
+         "url": "/catalogo/gases-industriales/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn gtc-btn--line"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "0954087",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[gtc_categorias linea='industrial']"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "a1ecb45",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-reveal",
+    "flex_gap": {
+     "unit": "px",
+     "size": 30,
+     "column": "30",
+     "row": "30",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "60",
+     "right": "24",
+     "bottom": "60",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "09732f8",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_justify_content": "space-between",
+      "flex_align_items": "flex-end",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "845cca6",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "923b066",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Línea",
+          "header_size": "p",
+          "_css_classes": "gtc-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "5757ab0",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Gases especiales y alta pureza",
+          "header_size": "h2",
+          "_css_classes": "gtc-title"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "64780be",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Ver línea completa",
+        "link": {
+         "url": "/catalogo/gases-especiales/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn gtc-btn--line"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "f0e34cf",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[gtc_categorias linea='especiales']"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "7b169e3",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-reveal gtc-ice",
+    "flex_gap": {
+     "unit": "px",
+     "size": 30,
+     "column": "30",
+     "row": "30",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "60",
+     "right": "24",
+     "bottom": "60",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "c026737",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_justify_content": "space-between",
+      "flex_align_items": "flex-end",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "6930caa",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "flex_gap": {
+         "unit": "px",
+         "size": 4,
+         "column": "4",
+         "row": "4",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "c38593a",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Línea",
+          "header_size": "p",
+          "_css_classes": "gtc-kicker"
+         },
+         "elements": []
+        },
+        {
+         "id": "725180f",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Criogenia",
+          "header_size": "h2",
+          "_css_classes": "gtc-title"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "47bd426",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Ver línea completa",
+        "link": {
+         "url": "/catalogo/criogenia/",
+         "is_external": "",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn gtc-btn--line"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "0bd88ff",
+     "elType": "widget",
+     "widgetType": "shortcode",
+     "settings": {
+      "shortcode": "[gtc_categorias linea='criogenia']"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

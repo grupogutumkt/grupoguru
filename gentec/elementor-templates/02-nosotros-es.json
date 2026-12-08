@@ -1,0 +1,831 @@
+{
+ "version": "0.4",
+ "title": "GENTEC · Nosotros (ES)",
+ "type": "page",
+ "content": [
+  {
+   "id": "d49b58a",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-page-hero gtc-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://gtc-assets.local/img/seccion-almacen-distribucion.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 70
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "170",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "be27a20",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Nosotros",
+      "header_size": "p",
+      "_css_classes": "gtc-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "25556a6",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Expertos en <em>tecnología para gases</em>",
+      "header_size": "h1",
+      "_css_classes": "gtc-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "6dc20ab",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>GENTEC México es el puente entre la ingeniería de Genstar Technologies y los hospitales, industrias y laboratorios de México.</p>",
+      "_css_classes": "gtc-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "d047714",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "dfbb2cf",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 54
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 16,
+       "column": "16",
+       "row": "16",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "67955ce",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Quiénes somos",
+        "header_size": "p",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "a3d6ae5",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Special Gas Accessories: <em>GENTEC® en México</em>",
+        "header_size": "h2",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "f07c181",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p><strong>Special Gas Accessories</strong> opera la marca comercial <strong>GENTEC México</strong> desde Tijuana, Baja California. Como <strong>distribuidor autorizado de Genstar Technologies Co., Inc.</strong>, fabricante californiano con más de 30 años de experiencia, ponemos al alcance de México una de las líneas más completas de equipos para el control de gases.</p><p>Atendemos hospitales públicos y privados, clínicas, gaseras, talleres de soldadura, plantas manufactureras, laboratorios de análisis y la industria de semiconductores y aeroespacial de la frontera.</p>"
+       },
+       "elements": []
+      },
+      {
+       "id": "013443e",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "row",
+        "flex_direction_mobile": "row",
+        "flex_wrap": "wrap",
+        "css_classes": "gtc-stats",
+        "flex_gap": {
+         "unit": "px",
+         "size": 20,
+         "column": "20",
+         "row": "20",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "a058ace",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "css_classes": "gtc-stat",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "03a50c4",
+           "elType": "widget",
+           "widgetType": "counter",
+           "settings": {
+            "starting_number": 0,
+            "ending_number": 240,
+            "suffix": "+",
+            "title": "Productos en catálogo",
+            "thousand_separator": "",
+            "duration": 2200
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "9c1ddfc",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "css_classes": "gtc-stat",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "7089584",
+           "elType": "widget",
+           "widgetType": "counter",
+           "settings": {
+            "starting_number": 0,
+            "ending_number": 4,
+            "suffix": "",
+            "title": "Líneas especializadas",
+            "thousand_separator": "",
+            "duration": 2200
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "d4a20bb",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "css_classes": "gtc-stat",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "960e1c7",
+           "elType": "widget",
+           "widgetType": "counter",
+           "settings": {
+            "starting_number": 0,
+            "ending_number": 32,
+            "suffix": "",
+            "title": "Estados con envío",
+            "thousand_separator": "",
+            "duration": 2200
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        },
+        {
+         "id": "ec7c5e6",
+         "elType": "container",
+         "settings": {
+          "content_width": "full",
+          "flex_direction": "column",
+          "css_classes": "gtc-stat",
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          }
+         },
+         "elements": [
+          {
+           "id": "521b224",
+           "elType": "widget",
+           "widgetType": "counter",
+           "settings": {
+            "starting_number": 0,
+            "ending_number": 5,
+            "suffix": " años",
+            "title": "Garantía en flujómetros",
+            "thousand_separator": "",
+            "duration": 2200
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "99aead3",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 40
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "c81bf2f",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://gtc-assets.local/img/certificado-distribuidor-autorizado-genstar.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "full",
+        "motion_fx_motion_fx_mouse": "yes",
+        "motion_fx_tilt_effect": "yes",
+        "motion_fx_tilt_speed": {
+         "unit": "px",
+         "size": 4
+        },
+        "_css_classes": "gtc-img-frame gtc-float"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "7de2a2a",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-dark gtc-section",
+    "flex_gap": {
+     "unit": "px",
+     "size": 46,
+     "column": "46",
+     "row": "46",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "abbb6bf",
+     "elType": "widget",
+     "widgetType": "html",
+     "settings": {
+      "html": "<canvas class='gtc-molecules' aria-hidden='true'></canvas>"
+     },
+     "elements": []
+    },
+    {
+     "id": "b39ef1b",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal gtc-center",
+      "flex_gap": {
+       "unit": "px",
+       "size": 6,
+       "column": "6",
+       "row": "6",
+       "isLinked": true
+      },
+      "flex_align_items": "center",
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "b0aba10",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Misión, visión y valores",
+        "header_size": "p",
+        "align": "center",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "3b2f6d1",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Lo que nos <em>mueve</em>",
+        "header_size": "h2",
+        "align": "center",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "d6781c0",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "row",
+      "flex_direction_mobile": "column",
+      "flex_wrap": "wrap",
+      "css_classes": "gtc-stagger",
+      "flex_gap": {
+       "unit": "px",
+       "size": 24,
+       "column": "24",
+       "row": "24",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "5d46c76",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-glass gtc-feature-wrap",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "ae612b2",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-bullseye",
+           "library": "fa-solid"
+          },
+          "title_text": "Misión",
+          "description_text": "Suministrar equipos para gases seguros, certificados y de alto desempeño, con asesoría técnica honesta y servicio ágil.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "gtc-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "b0233f5",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-glass gtc-feature-wrap",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "22eb831",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-eye",
+           "library": "fa-solid"
+          },
+          "title_text": "Visión",
+          "description_text": "Ser el referente nacional en soluciones para gases medicinales, industriales y especiales.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "gtc-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "7bfc953",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "gtc-glass gtc-feature-wrap",
+        "width": {
+         "unit": "%",
+         "size": 31.5
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 50
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "34",
+         "right": "34",
+         "bottom": "34",
+         "left": "34",
+         "isLinked": true
+        }
+       },
+       "elements": [
+        {
+         "id": "0143dfc",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-shield-heart",
+           "library": "fa-solid"
+          },
+          "title_text": "Valores",
+          "description_text": "Seguridad, calidad, responsabilidad y compromiso con la vida de los pacientes y la productividad de nuestros clientes.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "gtc-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "71001d3",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "css_classes": "gtc-ice",
+    "flex_gap": {
+     "unit": "px",
+     "size": 60,
+     "column": "60",
+     "row": "60",
+     "isLinked": true
+    },
+    "flex_align_items": "center",
+    "padding": {
+     "unit": "px",
+     "top": "120",
+     "right": "24",
+     "bottom": "120",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "df2a674",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 52
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "331d3f9",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Certificaciones y normas",
+        "header_size": "p",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "df034d7",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Calidad que puedes <em>comprobar</em>",
+        "header_size": "h2",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "4ee3103",
+       "elType": "widget",
+       "widgetType": "text-editor",
+       "settings": {
+        "editor": "<p>Los productos GENTEC® se fabrican bajo sistemas de gestión de calidad certificados y se prueban al 100 % antes de salir de planta: pruebas de fuga con helio, limpieza para servicio de oxígeno y calibración individual.</p>",
+        "_css_classes": "gtc-lead"
+       },
+       "elements": []
+      },
+      {
+       "id": "f6c1f7e",
+       "elType": "widget",
+       "widgetType": "html",
+       "settings": {
+        "html": "<div class='gtc-certs-row'><span>ISO 9001</span><span>ISO 13485</span><span>NFPA 99</span><span>CGA</span><span>CE</span><span>NOM-016-SSA3</span></div>"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "d53b602",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 42
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "014404e",
+       "elType": "widget",
+       "widgetType": "image",
+       "settings": {
+        "image": {
+         "url": "https://gtc-assets.local/img/equipos-gases-medicinales-hospital-2.jpg",
+         "id": "",
+         "alt": "",
+         "source": "library"
+        },
+        "image_size": "full",
+        "_css_classes": "gtc-img-frame gtc-zoom"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}

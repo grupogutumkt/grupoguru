@@ -1,0 +1,443 @@
+{
+ "version": "0.4",
+ "title": "GENTEC · Contact (EN)",
+ "type": "page",
+ "content": [
+  {
+   "id": "160e286",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "css_classes": "gtc-page-hero gtc-reveal-3d",
+    "flex_gap": {
+     "unit": "px",
+     "size": 8,
+     "column": "8",
+     "row": "8",
+     "isLinked": true
+    },
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://gtc-assets.local/img/hero-gases-medicinales-hospital.jpg",
+     "id": "",
+     "alt": "",
+     "source": "library"
+    },
+    "background_position": "center center",
+    "background_size": "cover",
+    "background_repeat": "no-repeat",
+    "background_motion_fx_motion_fx_scrolling": "yes",
+    "background_motion_fx_translateY_effect": "yes",
+    "background_motion_fx_translateY_speed": {
+     "unit": "px",
+     "size": 3
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 60
+    },
+    "flex_justify_content": "flex-end",
+    "padding": {
+     "unit": "px",
+     "top": "170",
+     "right": "24",
+     "bottom": "90",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "709589d",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Contact & quotes",
+      "header_size": "p",
+      "_css_classes": "gtc-kicker"
+     },
+     "elements": []
+    },
+    {
+     "id": "19655b7",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Get your equipment <em>quoted today</em>",
+      "header_size": "h1",
+      "_css_classes": "gtc-title"
+     },
+     "elements": []
+    },
+    {
+     "id": "6767134",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p>We reply within 24 business hours. Send us your bill of materials or the model you need.</p>",
+      "_css_classes": "gtc-lead"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "feee310",
+   "elType": "container",
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "row",
+    "flex_direction_mobile": "column",
+    "flex_gap": {
+     "unit": "px",
+     "size": 50,
+     "column": "50",
+     "row": "50",
+     "isLinked": true
+    },
+    "padding": {
+     "unit": "px",
+     "top": "110",
+     "right": "24",
+     "bottom": "110",
+     "left": "24",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "e872ca4",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-reveal-left",
+      "width": {
+       "unit": "%",
+       "size": 40
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "flex_gap": {
+       "unit": "px",
+       "size": 14,
+       "column": "14",
+       "row": "14",
+       "isLinked": true
+      },
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "251dcac",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "Contact information",
+        "header_size": "p",
+        "_css_classes": "gtc-kicker"
+       },
+       "elements": []
+      },
+      {
+       "id": "1616c52",
+       "elType": "widget",
+       "widgetType": "heading",
+       "settings": {
+        "title": "GENTEC <em>México</em>",
+        "header_size": "h2",
+        "_css_classes": "gtc-title"
+       },
+       "elements": []
+      },
+      {
+       "id": "45c1e67",
+       "elType": "widget",
+       "widgetType": "icon-list",
+       "settings": {
+        "icon_list": [
+         {
+          "_id": "04511de",
+          "text": "Calle Vista del Rey 2371, Otay Vista, 22450 Tijuana, B.C., México",
+          "selected_icon": {
+           "value": "fas fa-location-dot",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "https://www.google.com/maps/search/?api=1&query=Calle+Vista+del+Rey+2371+Otay+Vista+Tijuana",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "fda3e76",
+          "text": "664 599 5242 · 664 815 5423",
+          "selected_icon": {
+           "value": "fas fa-phone",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "tel:+526645995242",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "f5675fc",
+          "text": "WhatsApp 664 599 5242",
+          "selected_icon": {
+           "value": "fab fa-whatsapp",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "https://wa.me/5216645995242",
+           "is_external": "on",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "24ac18d",
+          "text": "contacto@specialgasaccesories.com",
+          "selected_icon": {
+           "value": "fas fa-envelope",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "mailto:contacto@specialgasaccesories.com",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "e38d32e",
+          "text": "Sales: abraham@gentec.mx",
+          "selected_icon": {
+           "value": "fas fa-envelope-open-text",
+           "library": "fa-solid"
+          },
+          "link": {
+           "url": "mailto:abraham@gentec.mx",
+           "is_external": "",
+           "nofollow": "",
+           "custom_attributes": ""
+          }
+         },
+         {
+          "_id": "e5ab755",
+          "text": "Mon–Fri 8am–6pm · Sat 8am–1pm",
+          "selected_icon": {
+           "value": "fas fa-clock",
+           "library": "fa-solid"
+          }
+         }
+        ],
+        "space_between": {
+         "unit": "px",
+         "size": 14
+        },
+        "_css_classes": "gtc-list"
+       },
+       "elements": []
+      },
+      {
+       "id": "5157dad",
+       "elType": "widget",
+       "widgetType": "button",
+       "settings": {
+        "text": "Message us on WhatsApp",
+        "link": {
+         "url": "https://wa.me/5216645995242",
+         "is_external": "on",
+         "nofollow": "",
+         "custom_attributes": ""
+        },
+        "size": "md",
+        "_css_classes": "gtc-btn gtc-btn--red"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    },
+    {
+     "id": "ff00971",
+     "elType": "container",
+     "settings": {
+      "content_width": "full",
+      "flex_direction": "column",
+      "css_classes": "gtc-glass gtc-reveal-right",
+      "width": {
+       "unit": "%",
+       "size": 56
+      },
+      "width_tablet": {
+       "unit": "%",
+       "size": 100
+      },
+      "width_mobile": {
+       "unit": "%",
+       "size": 100
+      },
+      "_element_id": "cotizar",
+      "padding": {
+       "unit": "px",
+       "top": "40",
+       "right": "34",
+       "bottom": "40",
+       "left": "34",
+       "isLinked": false
+      }
+     },
+     "elements": [
+      {
+       "id": "33e991c",
+       "elType": "widget",
+       "widgetType": "form",
+       "settings": {
+        "form_name": "Quote request",
+        "form_fields": [
+         {
+          "_id": "bb423cb",
+          "custom_id": "name",
+          "field_type": "text",
+          "field_label": "Name",
+          "placeholder": "Your name",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "399df1f",
+          "custom_id": "company",
+          "field_type": "text",
+          "field_label": "Company / Institution",
+          "placeholder": "",
+          "required": "",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "8b21cd5",
+          "custom_id": "email",
+          "field_type": "email",
+          "field_label": "Email",
+          "placeholder": "you@company.com",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "482f2c0",
+          "custom_id": "phone",
+          "field_type": "tel",
+          "field_label": "Phone / WhatsApp",
+          "placeholder": "",
+          "required": "true",
+          "width": "50",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "22a62bc",
+          "custom_id": "producto",
+          "field_type": "text",
+          "field_label": "Product or model",
+          "placeholder": "E.g. FM197B Flowmeter",
+          "required": "",
+          "width": "100",
+          "width_mobile": "100"
+         },
+         {
+          "_id": "2407047",
+          "custom_id": "message",
+          "field_type": "textarea",
+          "field_label": "Message",
+          "placeholder": "Quantities, gas, connection, delivery city…",
+          "required": "true",
+          "width": "100",
+          "width_mobile": "100"
+         }
+        ],
+        "button_text": "Send request",
+        "button_width": "100",
+        "submit_actions": [
+         "email"
+        ],
+        "email_to": "contacto@specialgasaccesories.com",
+        "email_subject": "New quote request · gentec.mx",
+        "email_content": "[all-fields]",
+        "success_message": "Thank you! We received your request and an advisor will contact you within 24 business hours.",
+        "show_labels": "yes",
+        "mark_required": "yes",
+        "button_size": "md",
+        "_css_classes": "gtc-form"
+       },
+       "elements": []
+      }
+     ],
+     "isInner": true
+    }
+   ],
+   "isInner": false
+  },
+  {
+   "id": "b4c47c0",
+   "elType": "container",
+   "settings": {
+    "content_width": "full",
+    "flex_direction": "column",
+    "css_classes": "gtc-reveal",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "f219413",
+     "elType": "widget",
+     "widgetType": "google_maps",
+     "settings": {
+      "address": "Calle Vista del Rey 2371, Otay Vista, 22450 Tijuana, Baja California",
+      "zoom": {
+       "unit": "px",
+       "size": 16
+      },
+      "height": {
+       "unit": "px",
+       "size": 480
+      },
+      "_css_classes": "gtc-map"
+     },
+     "elements": []
+    }
+   ],
+   "isInner": false
+  }
+ ],
+ "page_settings": {
+  "hide_title": "yes"
+ }
+}
