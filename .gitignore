@@ -3,3 +3,4 @@ __pycache__/
 .DS_Store
 museo-de-cera-tijuana/build/_artifact/
 level-wireless/build/_artifact/
+cloudflare/_dist/

@@ -1,0 +1,3 @@
+# nombre-del-proyecto-en-cloudflare | carpeta con el sitio estático (relativa a la raíz del repositorio) | comando previo (opcional)
+museo-de-cera-tijuana | museo-de-cera-tijuana/preview |
+level-wireless | level-wireless/build/_artifact | python3 level-wireless/build/generar_preview.py
