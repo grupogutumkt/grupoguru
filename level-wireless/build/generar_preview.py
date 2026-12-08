@@ -163,7 +163,7 @@ def render_form(s):
             ctrl = '<input id="f-%s" type="%s" class="elementor-field elementor-field-textual" placeholder="%s"%s>' % (fl["custom_id"], t, esc(fl["placeholder"]), req)
         f.append('<div class="elementor-field-group elementor-column elementor-field-type-%s" style="--fw:%s%%">%s%s</div>' % (t, fl["width"], lab, ctrl))
     f.append('<div class="elementor-field-group elementor-column elementor-field-type-submit" style="--fw:100%%"><button type="submit" class="elementor-button elementor-size-md"><span class="elementor-button-text">%s</span></button></div>' % esc(s["button_text"]))
-    return '<form class="elementor-form" onsubmit="event.preventDefault();this.querySelector(\'.lvp-ok\').hidden=false"><div class="elementor-form-fields-wrapper">%s</div><div class="elementor-message elementor-message-success lvp-ok" hidden>%s</div></form>' % ("".join(f), esc(s["success_message"]))
+    return '<form class="elementor-form" onsubmit="event.preventDefault();this.querySelector(\'.lvp-ok\').hidden=false"><div class="elementor-form-fields-wrapper">%s</div><div class="elementor-message elementor-message-success lvp-ok" hidden>%s</div></form>' % ("".join(f), esc('Vista previa: en WordPress este formulario envía la solicitud a info@levelwireless.mx. Aquí no se envió nada.'))
 
 
 def render_slider(s):
@@ -366,6 +366,7 @@ def doc(title, desc, body, current, A, prefix):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%s</title>
+<meta name="claude:search" content="Vista previa del sitio web de Level Wireless, proveedor de internet empresarial en Tijuana: portada con slider panorámico 3D, páginas de servicios de fibra óptica, microondas, satelital y telefonía IP, blog y contacto. Diseño oscuro azul eléctrico con animaciones.">
 <meta name="description" content="%s">
 <link rel="icon" href="%simg/icono-level-wireless.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
