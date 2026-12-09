@@ -349,13 +349,13 @@
       loop: true,
       speed: reduceMotion ? 0 : 750,
       grabCursor: true,
-      slidesPerView: 1.12,
+      slidesPerView: 1,
       spaceBetween: 16,
       keyboard: { enabled: true, onlyInViewport: true },
       autoplay: reduceMotion ? false : { delay: 4200, disableOnInteraction: false, pauseOnMouseEnter: true },
       navigation: { prevEl: root.querySelector('.lvw-svc-carousel__prev'), nextEl: root.querySelector('.lvw-svc-carousel__next') },
       pagination: { el: root.querySelector('.lvw-svc-carousel__progress'), type: 'progressbar' },
-      breakpoints: { 640: { slidesPerView: 2.1, spaceBetween: 20 }, 1024: { slidesPerView: 3.2, spaceBetween: 24 } }
+      breakpoints: { 640: { slidesPerView: 2, spaceBetween: 20 }, 1024: { slidesPerView: 3, spaceBetween: 24 } }
     });
   }
 
