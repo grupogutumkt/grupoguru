@@ -44,3 +44,4 @@ Se reemplazaron las imágenes generadas con IA por **fotografía real de stock d
 | videovigilancia-ip-empresas-tijuana.jpg | Cámara de videovigilancia en fachada |
 | router-empresarial-fibra-optica.jpg | Ingeniero de red junto a switches |
 | instalacion-de-redes-cableado-estructurado.jpg | Ingeniero probando fibra en rack |
+| torres-de-telecomunicaciones-antenas-noche.jpg | Torres de telecomunicaciones con antenas bajo cielo estrellado (fondo atenuado de "Sectores que conectamos", 1.0.7) |
