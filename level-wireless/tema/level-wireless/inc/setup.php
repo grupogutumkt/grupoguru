@@ -351,6 +351,8 @@ function lvw_setup_reading( $pages, $map, &$log ) {
 	if ( ! empty( $pages['home'] ) ) {
 		update_option( 'show_on_front', 'page' );
 		update_option( 'page_on_front', $pages['home'] );
+		// El Blog es una página de Elementor con el widget Entradas: no debe ser la "página de entradas" de WordPress.
+		update_option( 'page_for_posts', 0 );
 	}
 	update_option( 'blogname', 'Level Wireless' );
 	update_option( 'blogdescription', 'Internet dedicado, fibra óptica y telefonía IP para empresas en México' );
