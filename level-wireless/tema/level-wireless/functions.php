@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LVW_VERSION', '1.0.2' );
+define( 'LVW_VERSION', '1.0.3' );
 define( 'LVW_DIR', trailingslashit( get_stylesheet_directory() ) );
 define( 'LVW_URI', trailingslashit( get_stylesheet_directory_uri() ) );
 

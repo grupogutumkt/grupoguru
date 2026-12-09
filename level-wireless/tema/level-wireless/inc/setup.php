@@ -241,6 +241,7 @@ function lvw_setup_elementor_data( $posts, $map, &$log ) {
 			continue;
 		}
 		lvw_replace_placeholders( $data, $map );
+		lvw_fix_layout( $data );
 		update_post_meta( $p->ID, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
 		update_post_meta( $p->ID, '_elementor_edit_mode', 'builder' );
 		delete_post_meta( $p->ID, '_elementor_css' );
@@ -255,6 +256,50 @@ function lvw_setup_elementor_data( $posts, $map, &$log ) {
 		}
 	}
 	$log[] = sprintf( 'Páginas de Elementor actualizadas: %d.', $n );
+}
+
+/**
+ * Corrige el layout de contenedores importados con versiones anteriores del XML:
+ * - los contenedores hijos con ancho en % pasan a "ancho completo" (Elementor ignora el ancho en los "en caja");
+ * - en filas, el ancho baja 3 puntos y la fila recibe la clase lvw-row (los hijos crecen con flex-grow).
+ * Es idempotente: marca cada contenedor ajustado con `_lvw_w`.
+ */
+function lvw_fix_layout( &$elements, $parent_row = false, $depth = 0 ) {
+	if ( ! is_array( $elements ) ) {
+		return;
+	}
+	foreach ( $elements as &$el ) {
+		if ( ! is_array( $el ) || ! isset( $el['elType'] ) || 'container' !== $el['elType'] ) {
+			continue;
+		}
+		if ( ! isset( $el['settings'] ) || ! is_array( $el['settings'] ) ) {
+			$el['settings'] = array();
+		}
+		$s   = &$el['settings'];
+		$row = isset( $s['flex_direction'] ) && 'row' === $s['flex_direction'];
+		if ( $row ) {
+			$cls = isset( $s['css_classes'] ) ? trim( $s['css_classes'] ) : '';
+			if ( ! in_array( 'lvw-row', preg_split( '/\s+/', $cls ), true ) ) {
+				$s['css_classes'] = trim( $cls . ' lvw-row' );
+			}
+		}
+		if ( $depth > 0 && isset( $s['width'] ) ) {
+			$s['content_width'] = 'full';
+			if ( $parent_row && empty( $s['_lvw_w'] ) ) {
+				foreach ( array( 'width', 'width_tablet' ) as $k ) {
+					if ( isset( $s[ $k ]['size'] ) && '' !== $s[ $k ]['size'] && (float) $s[ $k ]['size'] < 100 ) {
+						$s[ $k ]['size'] = (float) $s[ $k ]['size'] - 3;
+					}
+				}
+				$s['_lvw_w'] = '1';
+			}
+		}
+		unset( $s );
+		if ( isset( $el['elements'] ) ) {
+			lvw_fix_layout( $el['elements'], $row, $depth + 1 );
+		}
+	}
+	unset( $el );
 }
 
 /* 3. Imágenes destacadas ------------------------------------------------------ */

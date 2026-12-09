@@ -264,6 +264,8 @@ body.lvw-site ::selection { background: var(--lvw-cyan); color: var(--lvw-navy);
 .lvw-section > .e-con-inner, .lvw-section > * { position: relative; z-index: 2; }
 /* Margen lateral seguro para secciones encajonadas (los contenedores se exportan con padding 0) */
 .e-con.e-parent.e-con-boxed { padding-left: max(20px, 3vw) !important; padding-right: max(20px, 3vw) !important; }
+/* Filas: las columnas crecen para llenar el espacio que deja el gap (anchos exportados con -3%) */
+.e-con.lvw-row > .e-con.e-child, .e-con.lvw-row > .e-con-inner > .e-con.e-child { --flex-grow: 1; flex-grow: 1; }
 /* Sección clara (contraste) */
 .lvw-light { background: var(--lvw-mist) !important; color: #4a5682; }
 .lvw-light h2, .lvw-light h3, .lvw-light .elementor-heading-title { color: #0a1447 !important; }
@@ -621,6 +623,7 @@ body.lvw-site ::selection { background: var(--lvw-cyan); color: var(--lvw-navy);
 }
 @media (max-width: 767px) {
   body.lvw-site { font-size: 15.5px; }
+  .e-con.lvw-row > .e-con.e-child, .e-con.lvw-row > .e-con-inner > .e-con.e-child { --flex-grow: 0; flex-grow: 0; }
   .lvw-hero { min-height: 620px; height: 92svh; }
   .lvw-hero__content-inner { padding: 86px 0 110px; }
   .lvw-hero__ctas .lvw-btn { padding: 13px 22px; font-size: .9rem; }

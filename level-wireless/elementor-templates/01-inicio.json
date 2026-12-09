@@ -286,19 +286,20 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "css_classes": "lvw-row"
      },
      "elements": [
       {
        "id": "7c8892a",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-reveal-left",
         "width": {
          "unit": "%",
-         "size": 52
+         "size": 49
         },
         "width_tablet": {
          "unit": "%",
@@ -322,7 +323,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -418,7 +420,8 @@
            "left": "0",
            "isLinked": true
           },
-          "flex_wrap": "wrap"
+          "flex_wrap": "wrap",
+          "css_classes": "lvw-row"
          },
          "elements": [
           {
@@ -465,12 +468,12 @@
        "id": "cc758dc",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-reveal-right",
         "width": {
          "unit": "%",
-         "size": 48
+         "size": 45
         },
         "width_tablet": {
          "unit": "%",
@@ -487,7 +490,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -560,7 +564,7 @@
       "flex_direction": "row",
       "flex_direction_mobile": "row",
       "flex_wrap": "wrap",
-      "css_classes": "lvw-stats lvw-reveal-3d",
+      "css_classes": "lvw-stats lvw-reveal-3d lvw-row",
       "padding": {
        "unit": "px",
        "top": "0",
@@ -575,15 +579,15 @@
        "id": "597bc2d",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -596,7 +600,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -622,15 +627,15 @@
        "id": "1673b0a",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -643,7 +648,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -669,15 +675,15 @@
        "id": "c467dfe",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -690,7 +696,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -716,15 +723,15 @@
        "id": "1094505",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -737,7 +744,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -859,7 +867,7 @@
       "flex_direction": "row",
       "flex_direction_mobile": "column",
       "flex_wrap": "wrap",
-      "css_classes": "lvw-stagger",
+      "css_classes": "lvw-stagger lvw-row",
       "flex_gap": {
        "unit": "px",
        "size": 26,
@@ -881,16 +889,16 @@
        "id": "37a04de",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-card lvw-tilt",
         "width": {
          "unit": "%",
-         "size": 33
+         "size": 30
         },
         "width_tablet": {
          "unit": "%",
-         "size": 48
+         "size": 45
         },
         "width_mobile": {
          "unit": "%",
@@ -927,7 +935,8 @@
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -981,16 +990,16 @@
        "id": "2237bc2",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-card lvw-tilt",
         "width": {
          "unit": "%",
-         "size": 33
+         "size": 30
         },
         "width_tablet": {
          "unit": "%",
-         "size": 48
+         "size": 45
         },
         "width_mobile": {
          "unit": "%",
@@ -1027,7 +1036,8 @@
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1081,16 +1091,16 @@
        "id": "12b31e5",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-card lvw-tilt",
         "width": {
          "unit": "%",
-         "size": 33
+         "size": 30
         },
         "width_tablet": {
          "unit": "%",
-         "size": 48
+         "size": 45
         },
         "width_mobile": {
          "unit": "%",
@@ -1127,7 +1137,8 @@
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1181,16 +1192,16 @@
        "id": "338d6c1",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-card lvw-tilt",
         "width": {
          "unit": "%",
-         "size": 33
+         "size": 30
         },
         "width_tablet": {
          "unit": "%",
-         "size": 48
+         "size": 45
         },
         "width_mobile": {
          "unit": "%",
@@ -1227,7 +1238,8 @@
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1281,16 +1293,16 @@
        "id": "c913d7f",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-card lvw-tilt",
         "width": {
          "unit": "%",
-         "size": 33
+         "size": 30
         },
         "width_tablet": {
          "unit": "%",
-         "size": 48
+         "size": 45
         },
         "width_mobile": {
          "unit": "%",
@@ -1327,7 +1339,8 @@
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1381,16 +1394,16 @@
        "id": "813e8be",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-card lvw-tilt",
         "width": {
          "unit": "%",
-         "size": 33
+         "size": 30
         },
         "width_tablet": {
          "unit": "%",
-         "size": 48
+         "size": 45
         },
         "width_mobile": {
          "unit": "%",
@@ -1427,7 +1440,8 @@
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1614,7 +1628,7 @@
       "flex_direction": "row",
       "flex_direction_mobile": "column",
       "flex_wrap": "wrap",
-      "css_classes": "lvw-stagger",
+      "css_classes": "lvw-stagger lvw-row",
       "flex_gap": {
        "unit": "px",
        "size": 22,
@@ -1636,15 +1650,15 @@
        "id": "83d4481",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -1657,7 +1671,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1685,15 +1700,15 @@
        "id": "effd43a",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -1706,7 +1721,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1734,15 +1750,15 @@
        "id": "b3f1f48",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -1755,7 +1771,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1783,15 +1800,15 @@
        "id": "f09c2c4",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -1804,7 +1821,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1832,15 +1850,15 @@
        "id": "c76a754",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -1853,7 +1871,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1881,15 +1900,15 @@
        "id": "577e1e9",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -1902,7 +1921,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1930,15 +1950,15 @@
        "id": "d41e8be",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -1951,7 +1971,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -1979,15 +2000,15 @@
        "id": "0c3cb3c",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -2000,7 +2021,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -2124,7 +2146,7 @@
       "flex_direction": "row",
       "flex_direction_mobile": "column",
       "flex_wrap": "wrap",
-      "css_classes": "lvw-steps lvw-stagger",
+      "css_classes": "lvw-steps lvw-stagger lvw-row",
       "flex_gap": {
        "unit": "px",
        "size": 26,
@@ -2146,16 +2168,16 @@
        "id": "e0ee937",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-step",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -2175,7 +2197,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -2205,16 +2228,16 @@
        "id": "6be8cd0",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-step",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -2234,7 +2257,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -2264,16 +2288,16 @@
        "id": "9253847",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-step",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -2293,7 +2317,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -2323,16 +2348,16 @@
        "id": "05c632f",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-step",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -2352,7 +2377,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -2478,7 +2504,7 @@
       "content_width": "boxed",
       "flex_direction": "row",
       "flex_direction_mobile": "column",
-      "css_classes": "lvw-stagger",
+      "css_classes": "lvw-stagger lvw-row",
       "flex_gap": {
        "unit": "px",
        "size": 26,
@@ -2501,16 +2527,16 @@
        "id": "7a8d45b",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-plan lvw-tilt",
         "width": {
          "unit": "%",
-         "size": 33
+         "size": 30
         },
         "width_tablet": {
          "unit": "%",
-         "size": 48
+         "size": 45
         },
         "width_mobile": {
          "unit": "%",
@@ -2530,7 +2556,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -2635,16 +2662,16 @@
        "id": "b0c8e7b",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-plan lvw-plan--hot lvw-tilt lvw-gradient-border",
         "width": {
          "unit": "%",
-         "size": 33
+         "size": 30
         },
         "width_tablet": {
          "unit": "%",
-         "size": 48
+         "size": 45
         },
         "width_mobile": {
          "unit": "%",
@@ -2664,7 +2691,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -2769,16 +2797,16 @@
        "id": "9ed8f94",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-plan lvw-tilt",
         "width": {
          "unit": "%",
-         "size": 33
+         "size": 30
         },
         "width_tablet": {
          "unit": "%",
-         "size": 48
+         "size": 45
         },
         "width_mobile": {
          "unit": "%",
@@ -2798,7 +2826,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -2989,7 +3018,7 @@
       "flex_direction": "row",
       "flex_direction_mobile": "column",
       "flex_wrap": "wrap",
-      "css_classes": "lvw-stagger",
+      "css_classes": "lvw-stagger lvw-row",
       "flex_gap": {
        "unit": "px",
        "size": 20,
@@ -3011,15 +3040,15 @@
        "id": "9ac7a92",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -3032,7 +3061,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3060,15 +3090,15 @@
        "id": "bd7b373",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -3081,7 +3111,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3109,15 +3140,15 @@
        "id": "56c43e2",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -3130,7 +3161,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3158,15 +3190,15 @@
        "id": "d05f4d9",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -3179,7 +3211,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3207,15 +3240,15 @@
        "id": "202c2f6",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -3228,7 +3261,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3256,15 +3290,15 @@
        "id": "ac4de8b",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -3277,7 +3311,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3305,15 +3340,15 @@
        "id": "d1c17a0",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -3326,7 +3361,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3354,15 +3390,15 @@
        "id": "df61764",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "width": {
          "unit": "%",
-         "size": 25
+         "size": 22
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -3375,7 +3411,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3444,19 +3481,20 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "css_classes": "lvw-row"
      },
      "elements": [
       {
        "id": "b12897b",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-reveal-left",
         "width": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_tablet": {
          "unit": "%",
@@ -3473,7 +3511,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3499,12 +3538,12 @@
        "id": "a3d7712",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-reveal-right",
         "width": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_tablet": {
          "unit": "%",
@@ -3528,7 +3567,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3675,19 +3715,20 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "css_classes": "lvw-row"
      },
      "elements": [
       {
        "id": "ba87d9b",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-reveal-left",
         "width": {
          "unit": "%",
-         "size": 38
+         "size": 35
         },
         "width_tablet": {
          "unit": "%",
@@ -3711,7 +3752,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -3770,12 +3812,12 @@
        "id": "d90c843",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-reveal-right",
         "width": {
          "unit": "%",
-         "size": 62
+         "size": 59
         },
         "width_tablet": {
          "unit": "%",
@@ -3792,7 +3834,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -4048,19 +4091,20 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "css_classes": "lvw-row"
      },
      "elements": [
       {
        "id": "984216a",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-reveal-left",
         "width": {
          "unit": "%",
-         "size": 42
+         "size": 39
         },
         "width_tablet": {
          "unit": "%",
@@ -4084,7 +4128,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {
@@ -4135,12 +4180,12 @@
        "id": "f3410c1",
        "elType": "container",
        "settings": {
-        "content_width": "boxed",
+        "content_width": "full",
         "flex_direction": "column",
         "css_classes": "lvw-glass lvw-gradient-border lvw-reveal-right",
         "width": {
          "unit": "%",
-         "size": 58
+         "size": 55
         },
         "width_tablet": {
          "unit": "%",
@@ -4157,7 +4202,8 @@
          "bottom": "0",
          "left": "0",
          "isLinked": true
-        }
+        },
+        "_lvw_w": "1"
        },
        "elements": [
         {

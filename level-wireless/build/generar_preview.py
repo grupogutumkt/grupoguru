@@ -68,7 +68,7 @@ def render_container(el, depth):
     outer = []
     if "width" in s:
         w, wt = s["width"]["size"], s.get("width_tablet", {}).get("size", 100)
-        outer.append("--w:calc(%s%% - var(--pg,0px));--wt:calc(%s%% - var(--pg,0px))" % (w, wt))
+        outer.append("--w:%s%%;--wt:%s%%" % (w, wt))
     p = s.get("padding")
     if p and any(p[k] != "0" for k in ("top", "right", "bottom", "left")):
         outer.append("padding:%s%s %s%s %s%s %s%s" % (p["top"], p["unit"], p["right"], p["unit"], p["bottom"], p["unit"], p["left"], p["unit"]))
@@ -85,12 +85,7 @@ def render_container(el, depth):
         tag, attrs = "a", ' href="%s"' % esc(s["link"]["url"])
     if s.get("_element_id"):
         attrs += ' id="%s"' % s["_element_id"]
-    # El gap se resta a los hijos con ancho en % (equivalente al cálculo de Elementor)
     flex = ";".join(st)
-    n_cols = sum(1 for c in el["elements"] if c["elType"] == "container" and "width" in c["settings"])
-    if row and n_cols:
-        cols = max(1, round(100.0 / el["elements"][0]["settings"].get("width", {}).get("size", 100)))
-        flex += ";--pg:%spx" % round(gap * (cols - 1) / cols, 2)
     if s.get("content_width") == "boxed":
         return '<%s class="%s e-con-boxed" style="%s"%s><div class="e-con-inner" style="%s">%s</div></%s>' % (
             tag, cls, ";".join(outer), attrs, flex, inner, tag)
