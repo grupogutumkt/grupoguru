@@ -24,3 +24,23 @@ Todas están en `tema/level-wireless/assets/img/`. La configuración en un clic 
 - **Higgsfield** respondió que la generación requería un plan de pago ("basic plan or higher"), así que todas las imágenes de IA se hicieron con **Magnific** usando el kit de marca *Level Wireless* (colores y estilo del sitio).
 - Las fotos de personas generadas por IA son ilustrativas y no representan a colaboradores reales. Cuando haya fotos reales del equipo, las oficinas o las instalaciones, conviene reemplazarlas: aportan confianza y mejoran el SEO local.
 - Para reemplazar una imagen, cámbiala en Elementor o sube a la biblioteca un archivo con el mismo nombre antes de ejecutar la configuración.
+
+## Actualización 1.0.5 — fotografía real
+
+Se reemplazaron las imágenes generadas con IA por **fotografía real de stock de Freepik** (licencia del plan Premium de Magnific/Freepik, filtro "sin IA"). Se usan los mismos nombres de archivo SEO, así que todas las páginas se actualizan solas. Al actualizar el tema, `lvw_refresh_media()` sustituye los archivos en la Biblioteca de medios y regenera sus miniaturas.
+
+| Archivo | Foto |
+|---|---|
+| internet-empresarial-tijuana-red-de-datos.jpg | Equipo de trabajo en sala de juntas |
+| internet-por-fibra-optica-empresas.jpg | Técnico empalmando fibra óptica en gabinete |
+| enlace-por-microondas-torre-tijuana.jpg | Técnico escalando torre de telecomunicaciones |
+| internet-satelital-empresarial-mexico.jpg | Antena satelital en azotea corporativa |
+| telefonia-ip-sip-oficina-empresarial.jpg | Ejecutivo al teléfono en su oficina |
+| centro-de-datos-internet-dedicado.jpg | Técnico de red con tablet en rack |
+| soporte-tecnico-24-7-centro-de-monitoreo.jpg | Ingeniero en centro de datos (misma sesión de fotos usada en levelwireless.mx) |
+| atencion-a-clientes-soporte-tecnico.jpg | Agente de soporte con diadema |
+| asesor-comercial-level-wireless.jpg | Equipo revisando reportes |
+| conectividad-parques-industriales-tijuana.jpg | Vista aérea de nave industrial con tráileres |
+| videovigilancia-ip-empresas-tijuana.jpg | Cámara de videovigilancia en fachada |
+| router-empresarial-fibra-optica.jpg | Ingeniero de red junto a switches |
+| instalacion-de-redes-cableado-estructurado.jpg | Ingeniero probando fibra en rack |

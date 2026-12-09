@@ -144,6 +144,37 @@ function lvw_run_setup() {
 }
 
 /* 1. Imágenes del tema → Biblioteca de medios ------------------------------ */
+/**
+ * Sustituye en la Biblioteca de medios las imágenes del tema que cambiaron
+ * (misma URL, archivo nuevo) y regenera sus miniaturas.
+ */
+function lvw_refresh_media( &$log = null ) {
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+	$map = get_option( 'lvw_media_map', array() );
+	$n   = 0;
+	foreach ( $map as $name => $id ) {
+		$src  = LVW_DIR . 'assets/img/' . $name;
+		$dest = get_attached_file( $id );
+		if ( ! $dest || ! file_exists( $src ) || ! get_post( $id ) ) {
+			continue;
+		}
+		$md5 = md5_file( $src );
+		if ( get_post_meta( $id, '_lvw_md5', true ) === $md5 || ( file_exists( $dest ) && md5_file( $dest ) === $md5 ) ) {
+			update_post_meta( $id, '_lvw_md5', $md5 );
+			continue;
+		}
+		if ( copy( $src, $dest ) ) {
+			wp_update_attachment_metadata( $id, wp_generate_attachment_metadata( $id, $dest ) );
+			update_post_meta( $id, '_lvw_md5', $md5 );
+			$n++;
+		}
+	}
+	if ( is_array( $log ) ) {
+		$log[] = sprintf( 'Imágenes actualizadas en la biblioteca: %d.', $n );
+	}
+	return $n;
+}
+
 function lvw_setup_media( &$log ) {
 	require_once ABSPATH . 'wp-admin/includes/file.php';
 	require_once ABSPATH . 'wp-admin/includes/media.php';
@@ -173,6 +204,7 @@ function lvw_setup_media( &$log ) {
 		$new++;
 	}
 	update_option( 'lvw_media_map', $map );
+	lvw_refresh_media( $log );
 	$log[] = sprintf( 'Imágenes en biblioteca: %d (%d nuevas).', count( $map ), $new );
 	return $map;
 }
@@ -287,6 +319,7 @@ add_action(
 			update_post_meta( $id, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
 			delete_post_meta( $id, '_elementor_css' );
 		}
+		lvw_refresh_media();
 		if ( class_exists( '\\Elementor\\Plugin' ) && isset( \Elementor\Plugin::$instance->files_manager ) ) {
 			\Elementor\Plugin::$instance->files_manager->clear_cache();
 		}
