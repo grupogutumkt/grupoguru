@@ -259,6 +259,42 @@ function lvw_setup_elementor_data( $posts, $map, &$log ) {
 }
 
 /**
+ * Al actualizar el tema, repara automáticamente el layout de las páginas ya importadas
+ * (sin volver a ejecutar la configuración) y regenera el CSS de Elementor.
+ */
+add_action(
+	'admin_init',
+	function () {
+		if ( get_option( 'lvw_layout_version' ) === LVW_VERSION || ! current_user_can( 'manage_options' ) || wp_doing_ajax() ) {
+			return;
+		}
+		$ids = get_posts(
+			array(
+				'post_type'      => array( 'page', 'post', 'elementor_library' ),
+				'post_status'    => 'any',
+				'posts_per_page' => -1,
+				'fields'         => 'ids',
+				'meta_key'       => '_elementor_data', // phpcs:ignore WordPress.DB.SlowDBQuery
+			)
+		);
+		foreach ( $ids as $id ) {
+			$raw  = get_post_meta( $id, '_elementor_data', true );
+			$data = is_array( $raw ) ? $raw : json_decode( (string) $raw, true );
+			if ( ! is_array( $data ) || false === strpos( (string) wp_json_encode( $data ), 'lvw-' ) ) {
+				continue;
+			}
+			lvw_fix_layout( $data );
+			update_post_meta( $id, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
+			delete_post_meta( $id, '_elementor_css' );
+		}
+		if ( class_exists( '\\Elementor\\Plugin' ) && isset( \Elementor\Plugin::$instance->files_manager ) ) {
+			\Elementor\Plugin::$instance->files_manager->clear_cache();
+		}
+		update_option( 'lvw_layout_version', LVW_VERSION );
+	}
+);
+
+/**
  * Corrige el layout de contenedores importados con versiones anteriores del XML:
  * - los contenedores hijos con ancho en % pasan a "ancho completo" (Elementor ignora el ancho en los "en caja");
  * - en filas, el ancho baja 3 puntos y la fila recibe la clase lvw-row (los hijos crecen con flex-grow).
