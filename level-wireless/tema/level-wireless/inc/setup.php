@@ -90,6 +90,7 @@ function lvw_run_setup() {
 	$log = array();
 	@set_time_limit( 300 ); // phpcs:ignore
 
+	lvw_setup_elementor_features( $log );
 	$map   = lvw_setup_media( $log );
 	$posts = get_posts(
 		array(
@@ -371,6 +372,26 @@ function lvw_setup_reading( $pages, $map, &$log ) {
 }
 
 /* 6. Kit de Elementor: colores y tipografías globales ---------------------- */
+/* 0. Requisitos de Elementor: contenedores Flexbox activos y versiones ------- */
+function lvw_setup_elementor_features( &$log ) {
+	// Todas las páginas están hechas con contenedores Flexbox: sin este experimento Elementor no muestra nada.
+	foreach ( array( 'container', 'nested-elements' ) as $exp ) {
+		if ( 'active' !== get_option( 'elementor_experiment-' . $exp ) ) {
+			update_option( 'elementor_experiment-' . $exp, 'active' );
+			$log[] = 'Elementor: se activó la función "' . $exp . '" (contenedores Flexbox).';
+		}
+	}
+	if ( defined( 'ELEMENTOR_VERSION' ) && defined( 'ELEMENTOR_PRO_VERSION' ) && version_compare( ELEMENTOR_PRO_VERSION, '3.20', '<' ) ) {
+		$log[] = 'AVISO: Elementor Pro ' . ELEMENTOR_PRO_VERSION . ' es muy antiguo para Elementor ' . ELEMENTOR_VERSION . '. Actualiza Elementor Pro a la última versión.';
+	}
+	if ( ! defined( 'ELEMENTOR_VERSION' ) ) {
+		$log[] = 'AVISO: Elementor no está activo. Actívalo y vuelve a ejecutar la configuración.';
+	}
+	if ( ! class_exists( 'RankMath' ) ) {
+		$log[] = 'AVISO: Rank Math no está activo. Instálalo y vuelve a ejecutar la configuración para aplicar el SEO.';
+	}
+}
+
 function lvw_setup_elementor_kit( &$log ) {
 	$kit_id = (int) get_option( 'elementor_active_kit' );
 	if ( ! $kit_id ) {
