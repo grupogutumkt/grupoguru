@@ -78,7 +78,7 @@ def render_container(el, depth):
         outer.append("background-image:url('%s');background-size:cover;background-position:center" % s["background_image"]["url"])
     if s.get("boxed_width"):
         outer.append("--boxed:%s" % sz(s["boxed_width"]))
-    cls = "e-con %s %s %s" % ("e-parent" if depth == 0 else "e-child", "lvp-row" if row else "", s.get("css_classes", ""))
+    cls = "e-con %s %s %s" % ("e-parent" if depth == 0 else "e-child", ("lvp-row" + (" lvp-mrow" if s.get("flex_direction_mobile") == "row" else "")) if row else "", s.get("css_classes", ""))
     inner = "".join(render(c, depth + 1) for c in el["elements"])
     tag, attrs = "div", ""
     if s.get("html_tag") == "a":
@@ -312,7 +312,7 @@ PREVIEW_CSS = """
 /* Emulación mínima del layout de Elementor para la vista previa */
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0}
-.e-con{box-sizing:border-box;position:relative;width:var(--w,100%);flex-shrink:0;max-width:100%}
+.e-con{--w:100%;--wt:100%;box-sizing:border-box;position:relative;width:var(--w,100%);flex-shrink:0;max-width:100%}
 .e-con-inner{width:100%;max-width:var(--boxed,1200px);margin:0 auto;box-sizing:border-box}
 .e-con-boxed{display:block}
 .e-con>.e-con-inner{height:100%}
@@ -342,7 +342,7 @@ body{margin:0}
 .elementor-select-wrapper,.elementor-select-wrapper select{width:100%}
 .lvp-accept{display:flex;gap:8px;align-items:center;font-size:.92rem}
 @media(max-width:1024px){.e-con{width:var(--wt,100%)}.lvp-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:767px){.e-con{width:100%}.lvp-row{flex-direction:column!important}.lvp-row>.e-con-inner{flex-direction:column!important}
+@media(max-width:767px){.e-con{width:100%}.lvp-row{flex-direction:column!important}.lvp-row>.e-con-inner{flex-direction:column!important}.lvp-mrow,.lvp-mrow>.e-con-inner{flex-direction:row!important}
 .lvp-grid{grid-template-columns:1fr}.elementor-form .elementor-field-group{flex-basis:100%}}
 """
 

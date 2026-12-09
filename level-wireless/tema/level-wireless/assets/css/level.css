@@ -1067,3 +1067,63 @@ a.lvw-btn--ghost:hover, .lvw-btnw.lvw-btn--ghost .elementor-button:hover { backg
 .lvw-cta-band .lvw-btnw .elementor-button { width: 100%; justify-content: center; }
 .lvw-cta-band .lvw-btnw:not(.lvw-btn--ghost) .elementor-button { justify-content: space-between; }
 @media (max-width: 767px) { .lvw-cta-band .lvw-btnw { max-width: none; } }
+
+/* ============================================================ 1.0.10 — Subtítulos, botones en fila e intro */
+/* Subtítulo (kicker): un solo guion */
+.elementor-widget.lvw-kicker::before { display: none !important; content: none !important; }
+.lvw-kicker::before, .lvw-kicker .elementor-heading-title::before { width: 28px !important; background: #1f6bff !important; box-shadow: none !important; }
+
+/* Botones dentro de filas: uno al lado del otro */
+.e-con.lvw-row:has(> .elementor-widget-button), .e-con.lvw-row:has(> .e-con-inner > .elementor-widget-button) { width: 100% !important; max-width: 100% !important; }
+.e-con.lvw-row > .elementor-widget-button, .e-con.lvw-row > .e-con-inner > .elementor-widget-button { width: auto !important; max-width: 100%; flex: 0 0 auto !important; }
+
+/* Intro con imagen + insignia: más ancha, imagen mayor y composición cuidada */
+.e-con.lvw-section:has(.lvw-badge) > .e-con-inner,
+.e-con.lvw-row:has(.lvw-badge) > .e-con-inner { max-width: min(1340px, 92vw) !important; }
+.e-con.lvw-row:has(.lvw-badge) > .e-con-inner { gap: clamp(40px, 5.5vw, 88px) !important; align-items: center !important; }
+.e-con.lvw-row:has(.lvw-badge) > .e-con-inner > .e-con:not(:has(> .lvw-badge)) { flex: 1 1 0 !important; width: auto !important; min-width: 0; }
+.e-con.lvw-row:has(.lvw-badge) > .e-con-inner > .e-con:has(> .lvw-badge) { flex: 0 0 52% !important; width: 52% !important; max-width: 52% !important; position: relative; }
+.e-con:has(> .lvw-badge)::before {
+  content: ''; position: absolute; inset: 34px -26px -26px 34px; border-radius: 26px; z-index: 0; pointer-events: none;
+  border: 1px solid rgba(59,139,255,.35); background: radial-gradient(120% 90% at 100% 100%, rgba(31,107,255,.16), transparent 60%);
+}
+.e-con:has(> .lvw-badge) > .lvw-img { position: relative; z-index: 1; }
+.e-con:has(> .lvw-badge) > .lvw-img img { aspect-ratio: 5 / 4; height: auto !important; object-fit: cover; border-radius: 22px !important; box-shadow: 0 40px 80px -40px rgba(0,0,0,.85) !important; }
+.e-con.lvw-badge { left: -38px !important; bottom: 38px !important; z-index: 2; padding: 16px 22px 16px 16px !important; border-radius: 18px !important;
+  background: rgba(13,15,19,.86) !important; border: 1px solid rgba(255,255,255,.1) !important; box-shadow: 0 30px 60px -22px rgba(0,0,0,.8) !important; }
+.e-con.lvw-badge > .e-con-inner { display: grid !important; grid-template-columns: 48px auto; column-gap: 14px; row-gap: 4px; align-items: center; }
+.e-con.lvw-badge > .e-con-inner::before {
+  content: ''; grid-row: 1 / span 2; width: 48px; height: 48px; border-radius: 13px;
+  background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23ffffff%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z%22/%3E%3Cpath d=%22m9 12 2 2 4-4%22/%3E%3C/svg%3E") center / 24px no-repeat, linear-gradient(180deg, #3d86ff, #1f6bff); box-shadow: 0 10px 22px -10px rgba(31,107,255,.9);
+}
+.lvw-badge .elementor-heading-title { font-size: 1.85rem !important; line-height: 1 !important; margin: 0 !important; letter-spacing: -.02em; }
+.lvw-badge .elementor-widget-text-editor, .lvw-badge .elementor-widget-text-editor p { font-size: .84rem !important; line-height: 1.3 !important; color: #9aa3b2 !important; margin: 0 !important; }
+/* Título y texto de la columna */
+.e-con.lvw-row:has(.lvw-badge) > .e-con-inner > .e-con:not(:has(> .lvw-badge)) .lvw-title .elementor-heading-title {
+  font-size: clamp(2.2rem, 3.5vw, 3.35rem) !important; line-height: 1.07 !important; letter-spacing: -.028em !important; max-width: 15ch; text-wrap: balance;
+}
+.e-con.lvw-row:has(.lvw-badge) > .e-con-inner > .e-con:not(:has(> .lvw-badge)) .lvw-title em {
+  font-style: normal; color: #3b8bff !important; text-decoration: underline; text-decoration-color: rgba(59,139,255,.35);
+  text-decoration-thickness: .07em; text-underline-offset: .16em; text-decoration-skip-ink: none;
+}
+.e-con.lvw-row:has(.lvw-badge) .lvw-lead p { font-size: 1.02rem; line-height: 1.75; color: #aab2c0; }
+.e-con.lvw-row:has(.lvw-badge) .lvw-lead strong { color: #fff; font-weight: 600; }
+@media (max-width: 1024px) {
+  .e-con.lvw-row:has(.lvw-badge) > .e-con-inner > .e-con:has(> .lvw-badge) { flex-basis: 100% !important; width: 100% !important; max-width: 100% !important; }
+  .e-con:has(> .lvw-badge)::before { inset: 22px -12px -12px 22px; }
+  .e-con.lvw-badge { left: 14px !important; bottom: 14px !important; }
+}
+a.lvw-btn--ghost, .lvw-btnw.lvw-btn--ghost .elementor-button { min-height: 56px; }
+.lvw-header a.lvw-btn--ghost { min-height: 0; }
+.e-con.lvw-section:has(.lvw-badge) { overflow-x: clip; }
+@media (max-width: 767px) {
+  .e-con:has(> .lvw-badge)::before { inset: 16px -6px -14px 16px; }
+  .e-con.lvw-badge { left: 12px !important; bottom: 12px !important; padding: 10px 14px 10px 10px !important; border-radius: 14px !important; }
+  .e-con.lvw-badge > .e-con-inner { grid-template-columns: 36px auto; column-gap: 10px; row-gap: 2px; }
+  .e-con.lvw-badge > .e-con-inner::before { width: 36px; height: 36px; border-radius: 10px; background-size: 18px, auto; }
+  .lvw-badge .elementor-heading-title { font-size: 1.3rem !important; }
+  .lvw-badge .elementor-widget-text-editor, .lvw-badge .elementor-widget-text-editor p { font-size: .74rem !important; }
+  .lvw-btn, .lvw-btnw .elementor-button { padding: 13px 14px 13px 18px !important; font-size: .88rem !important; gap: 10px !important; }
+  .lvw-btn::after, .lvw-btnw .elementor-button::after { width: 24px; height: 24px; flex-basis: 24px; }
+  a.lvw-btn--ghost, .lvw-btnw.lvw-btn--ghost .elementor-button { padding: 13px 18px !important; min-height: 50px; }
+}
