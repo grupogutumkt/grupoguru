@@ -107,7 +107,7 @@
       "flex_direction": "row",
       "flex_direction_mobile": "column",
       "flex_wrap": "wrap",
-      "css_classes": "mct-stagger",
+      "css_classes": "mct-stagger mct-row",
       "flex_gap": {
        "unit": "px",
        "size": 24,
@@ -134,11 +134,11 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 23.5
+         "size": 20.5
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -176,7 +176,8 @@
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
+        },
+        "_mct_w": "1"
        },
        "elements": [
         {
@@ -220,11 +221,11 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 23.5
+         "size": 20.5
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -262,7 +263,8 @@
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
+        },
+        "_mct_w": "1"
        },
        "elements": [
         {
@@ -306,11 +308,11 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 23.5
+         "size": 20.5
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -348,7 +350,8 @@
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
+        },
+        "_mct_w": "1"
        },
        "elements": [
         {
@@ -392,11 +395,11 @@
         "css_classes": "mct-card mct-tilt",
         "width": {
          "unit": "%",
-         "size": 23.5
+         "size": 20.5
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -434,7 +437,8 @@
          "is_external": "",
          "nofollow": "",
          "custom_attributes": ""
-        }
+        },
+        "_mct_w": "1"
        },
        "elements": [
         {
@@ -498,7 +502,8 @@
      "bottom": "100",
      "left": "24",
      "isLinked": false
-    }
+    },
+    "css_classes": "mct-row"
    },
    "elements": [
     {
@@ -509,7 +514,7 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 52
+       "size": 49
       },
       "width_tablet": {
        "unit": "%",
@@ -526,7 +531,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -563,7 +569,7 @@
       "css_classes": "mct-reveal-right",
       "width": {
        "unit": "%",
-       "size": 42
+       "size": 39
       },
       "width_tablet": {
        "unit": "%",
@@ -587,7 +593,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -635,7 +642,7 @@
     "flex_direction": "row",
     "flex_direction_mobile": "column",
     "flex_wrap": "wrap",
-    "css_classes": "mct-stagger",
+    "css_classes": "mct-stagger mct-row",
     "flex_gap": {
      "unit": "px",
      "size": 20,
@@ -661,7 +668,7 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 48
+       "size": 45
       },
       "width_tablet": {
        "unit": "%",
@@ -678,7 +685,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -708,7 +716,7 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 48
+       "size": 45
       },
       "width_tablet": {
        "unit": "%",
@@ -725,7 +733,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -773,7 +782,8 @@
      "bottom": "100",
      "left": "24",
      "isLinked": false
-    }
+    },
+    "css_classes": "mct-row"
    },
    "elements": [
     {
@@ -785,7 +795,7 @@
       "css_classes": "mct-reveal-left",
       "width": {
        "unit": "%",
-       "size": 42
+       "size": 39
       },
       "width_tablet": {
        "unit": "%",
@@ -809,7 +819,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -854,7 +865,7 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 52
+       "size": 49
       },
       "width_tablet": {
        "unit": "%",
@@ -871,7 +882,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -925,7 +937,8 @@
      "bottom": "100",
      "left": "24",
      "isLinked": false
-    }
+    },
+    "css_classes": "mct-row"
    },
    "elements": [
     {
@@ -936,7 +949,7 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 52
+       "size": 49
       },
       "width_tablet": {
        "unit": "%",
@@ -953,7 +966,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -990,7 +1004,7 @@
       "css_classes": "mct-reveal-right",
       "width": {
        "unit": "%",
-       "size": 42
+       "size": 39
       },
       "width_tablet": {
        "unit": "%",
@@ -1014,7 +1028,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -1062,7 +1077,7 @@
     "flex_direction": "row",
     "flex_direction_mobile": "column",
     "flex_wrap": "wrap",
-    "css_classes": "mct-stagger",
+    "css_classes": "mct-stagger mct-row",
     "flex_gap": {
      "unit": "px",
      "size": 20,
@@ -1088,11 +1103,11 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 23.5
+       "size": 20.5
       },
       "width_tablet": {
        "unit": "%",
-       "size": 50
+       "size": 47
       },
       "width_mobile": {
        "unit": "%",
@@ -1105,7 +1120,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -1135,11 +1151,11 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 23.5
+       "size": 20.5
       },
       "width_tablet": {
        "unit": "%",
-       "size": 50
+       "size": 47
       },
       "width_mobile": {
        "unit": "%",
@@ -1152,7 +1168,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -1182,11 +1199,11 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 23.5
+       "size": 20.5
       },
       "width_tablet": {
        "unit": "%",
-       "size": 50
+       "size": 47
       },
       "width_mobile": {
        "unit": "%",
@@ -1199,7 +1216,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -1229,11 +1247,11 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 23.5
+       "size": 20.5
       },
       "width_tablet": {
        "unit": "%",
-       "size": 50
+       "size": 47
       },
       "width_mobile": {
        "unit": "%",
@@ -1246,7 +1264,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -1504,7 +1523,8 @@
          "left": "0",
          "isLinked": true
         },
-        "flex_wrap": "wrap"
+        "flex_wrap": "wrap",
+        "css_classes": "mct-row"
        },
        "elements": [
         {

@@ -101,11 +101,26 @@ def con(*children, cls="", row=False, boxed=True, width=None, gap=None, anchor=N
     return {"id": eid(), "elType": "container", "settings": s, "elements": list(children), "isInner": False}
 
 
-def mark_inner(elements, depth=0):
+def mark_inner(elements, depth=0, parent_row=False):
+    """Marca contenedores internos y ajusta el layout para Elementor:
+    un hijo con ancho en % debe ser de "ancho completo" (Elementor ignora `width` en los "en caja");
+    en filas el ancho baja 3 puntos y la clase mct-row hace crecer a los hijos (flex-grow)."""
     for el in elements:
-        if el["elType"] == "container":
-            el["isInner"] = depth > 0
-            mark_inner(el["elements"], depth + 1)
+        if el["elType"] != "container":
+            continue
+        s = el["settings"]
+        el["isInner"] = depth > 0
+        row = s.get("flex_direction") == "row"
+        if row and "mct-row" not in s.get("css_classes", "").split():
+            s["css_classes"] = (s.get("css_classes", "") + " mct-row").strip()
+        if depth > 0 and "width" in s:
+            s["content_width"] = "full"
+            if parent_row and not s.get("_mct_w"):
+                for k in ("width", "width_tablet"):
+                    if k in s and s[k]["size"] < 100:
+                        s[k]["size"] = s[k]["size"] - 3
+                s["_mct_w"] = "1"
+        mark_inner(el["elements"], depth + 1, row)
     return elements
 
 

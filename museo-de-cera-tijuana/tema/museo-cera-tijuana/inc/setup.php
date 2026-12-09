@@ -92,6 +92,7 @@ function mct_run_setup() {
 	$log = array();
 	@set_time_limit( 300 ); // phpcs:ignore
 
+	mct_setup_elementor_features( $log );
 	$map   = mct_setup_media( $log );
 	$posts = get_posts(
 		array(
@@ -242,12 +243,76 @@ function mct_setup_elementor_data( $posts, $map, &$log ) {
 			continue;
 		}
 		mct_replace_placeholders( $data, $map );
+		mct_fix_layout( $data );
 		update_post_meta( $p->ID, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
 		update_post_meta( $p->ID, '_elementor_edit_mode', 'builder' );
 		delete_post_meta( $p->ID, '_elementor_css' );
 		$n++;
 	}
 	$log[] = sprintf( 'Páginas de Elementor actualizadas: %d.', $n );
+}
+
+/* 0. Requisitos de Elementor: contenedores Flexbox activos y avisos --------- */
+function mct_setup_elementor_features( &$log ) {
+	foreach ( array( 'container', 'nested-elements' ) as $exp ) {
+		if ( 'active' !== get_option( 'elementor_experiment-' . $exp ) ) {
+			update_option( 'elementor_experiment-' . $exp, 'active' );
+			$log[] = 'Elementor: se activó la función "' . $exp . '" (contenedores Flexbox).';
+		}
+	}
+	if ( ! defined( 'ELEMENTOR_VERSION' ) ) {
+		$log[] = 'AVISO: Elementor no está activo. Actívalo y vuelve a ejecutar la configuración.';
+	} elseif ( defined( 'ELEMENTOR_PRO_VERSION' ) && version_compare( ELEMENTOR_PRO_VERSION, '3.20', '<' ) ) {
+		$log[] = 'AVISO: Elementor Pro ' . ELEMENTOR_PRO_VERSION . ' es muy antiguo para Elementor ' . ELEMENTOR_VERSION . '. Actualízalo.';
+	}
+	if ( ! class_exists( 'RankMath' ) ) {
+		$log[] = 'AVISO: Rank Math no está activo. Instálalo y vuelve a ejecutar la configuración para aplicar el SEO.';
+	}
+	if ( ! function_exists( 'pll_set_post_language' ) ) {
+		$log[] = 'AVISO: Polylang no está activo. Actívalo y vuelve a ejecutar la configuración para enlazar Español/English.';
+	}
+}
+
+/**
+ * Corrige el layout de contenedores: los hijos con ancho en % pasan a "ancho completo"
+ * y las filas reciben la clase mct-row. Idempotente (marca `_mct_w`).
+ */
+function mct_fix_layout( &$elements, $parent_row = false, $depth = 0 ) {
+	if ( ! is_array( $elements ) ) {
+		return;
+	}
+	foreach ( $elements as &$el ) {
+		if ( ! is_array( $el ) || ! isset( $el['elType'] ) || 'container' !== $el['elType'] ) {
+			continue;
+		}
+		if ( ! isset( $el['settings'] ) || ! is_array( $el['settings'] ) ) {
+			$el['settings'] = array();
+		}
+		$s   = &$el['settings'];
+		$row = isset( $s['flex_direction'] ) && 'row' === $s['flex_direction'];
+		if ( $row ) {
+			$cls = isset( $s['css_classes'] ) ? trim( $s['css_classes'] ) : '';
+			if ( ! in_array( 'mct-row', preg_split( '/\s+/', $cls ), true ) ) {
+				$s['css_classes'] = trim( $cls . ' mct-row' );
+			}
+		}
+		if ( $depth > 0 && isset( $s['width'] ) ) {
+			$s['content_width'] = 'full';
+			if ( $parent_row && empty( $s['_mct_w'] ) ) {
+				foreach ( array( 'width', 'width_tablet' ) as $k ) {
+					if ( isset( $s[ $k ]['size'] ) && '' !== $s[ $k ]['size'] && (float) $s[ $k ]['size'] < 100 ) {
+						$s[ $k ]['size'] = (float) $s[ $k ]['size'] - 3;
+					}
+				}
+				$s['_mct_w'] = '1';
+			}
+		}
+		unset( $s );
+		if ( isset( $el['elements'] ) ) {
+			mct_fix_layout( $el['elements'], $row, $depth + 1 );
+		}
+	}
+	unset( $el );
 }
 
 /* 3. Imágenes destacadas ------------------------------------------------------ */
@@ -450,6 +515,7 @@ function mct_setup_reading( $pages, $map, &$log ) {
 	if ( ! empty( $pages['es']['home'] ) ) {
 		update_option( 'show_on_front', 'page' );
 		update_option( 'page_on_front', $pages['es']['home'] );
+		update_option( 'page_for_posts', 0 ); // El Blog es una página de Elementor con el widget Entradas.
 	}
 	update_option( 'blogname', 'Museo de Cera de Tijuana' );
 	update_option( 'blogdescription', 'Más de 80 figuras de cera de personajes históricos y leyendas desde 1993' );

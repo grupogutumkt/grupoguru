@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MCT_VERSION', '1.0.0' );
+define( 'MCT_VERSION', '1.0.1' );
 define( 'MCT_DIR', trailingslashit( get_stylesheet_directory() ) );
 define( 'MCT_URI', trailingslashit( get_stylesheet_directory_uri() ) );
 

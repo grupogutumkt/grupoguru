@@ -508,3 +508,7 @@ body::after {
 .mct-hero .swiper:not(.swiper-initialized) .swiper-slide:first-child { opacity: 1; }
 .mct-hero .swiper:not(.swiper-initialized) .swiper-slide:first-child .mct-anim,
 .mct-hero .swiper:not(.swiper-initialized) .swiper-slide:first-child .mct-char { opacity: 1; transform: none; filter: none; }
+
+/* Filas de contenedores: las columnas crecen para llenar el espacio del gap (anchos exportados con -3%) */
+.e-con.mct-row > .e-con.e-child, .e-con.mct-row > .e-con-inner > .e-con.e-child { --flex-grow: 1; flex-grow: 1; }
+@media (max-width: 767px) { .e-con.mct-row > .e-con.e-child, .e-con.mct-row > .e-con-inner > .e-con.e-child { --flex-grow: 0; flex-grow: 0; } }

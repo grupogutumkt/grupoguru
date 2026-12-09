@@ -189,7 +189,7 @@
       "flex_direction": "row",
       "flex_direction_mobile": "column",
       "flex_wrap": "wrap",
-      "css_classes": "mct-stagger",
+      "css_classes": "mct-stagger mct-row",
       "flex_gap": {
        "unit": "px",
        "size": 20,
@@ -216,11 +216,11 @@
         "css_classes": "mct-glass mct-price mct-tilt mct-price--featured",
         "width": {
          "unit": "%",
-         "size": 23.5
+         "size": 20.5
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -242,7 +242,8 @@
          "left": "28",
          "isLinked": false
         },
-        "_attributes": "data-badge|Más popular"
+        "_attributes": "data-badge|Más popular",
+        "_mct_w": "1"
        },
        "elements": [
         {
@@ -291,11 +292,11 @@
         "css_classes": "mct-glass mct-price mct-tilt",
         "width": {
          "unit": "%",
-         "size": 23.5
+         "size": 20.5
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -316,7 +317,8 @@
          "bottom": "40",
          "left": "28",
          "isLinked": false
-        }
+        },
+        "_mct_w": "1"
        },
        "elements": [
         {
@@ -365,11 +367,11 @@
         "css_classes": "mct-glass mct-price mct-tilt",
         "width": {
          "unit": "%",
-         "size": 23.5
+         "size": 20.5
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -390,7 +392,8 @@
          "bottom": "40",
          "left": "28",
          "isLinked": false
-        }
+        },
+        "_mct_w": "1"
        },
        "elements": [
         {
@@ -439,11 +442,11 @@
         "css_classes": "mct-glass mct-price mct-tilt",
         "width": {
          "unit": "%",
-         "size": 23.5
+         "size": 20.5
         },
         "width_tablet": {
          "unit": "%",
-         "size": 50
+         "size": 47
         },
         "width_mobile": {
          "unit": "%",
@@ -464,7 +467,8 @@
          "bottom": "40",
          "left": "28",
          "isLinked": false
-        }
+        },
+        "_mct_w": "1"
        },
        "elements": [
         {
@@ -598,7 +602,8 @@
      "bottom": "110",
      "left": "24",
      "isLinked": false
-    }
+    },
+    "css_classes": "mct-row"
    },
    "elements": [
     {
@@ -610,7 +615,7 @@
       "css_classes": "mct-reveal-left",
       "width": {
        "unit": "%",
-       "size": 42
+       "size": 39
       },
       "width_tablet": {
        "unit": "%",
@@ -634,7 +639,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -697,7 +703,7 @@
       "css_classes": "mct-reveal-right mct-zoom",
       "width": {
        "unit": "%",
-       "size": 55
+       "size": 52
       },
       "width_tablet": {
        "unit": "%",
@@ -714,7 +720,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -763,7 +770,8 @@
      "bottom": "110",
      "left": "24",
      "isLinked": false
-    }
+    },
+    "css_classes": "mct-row"
    },
    "elements": [
     {
@@ -775,7 +783,7 @@
       "css_classes": "mct-reveal-left",
       "width": {
        "unit": "%",
-       "size": 46
+       "size": 43
       },
       "width_tablet": {
        "unit": "%",
@@ -799,7 +807,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -888,7 +897,7 @@
       "flex_direction": "column",
       "width": {
        "unit": "%",
-       "size": 48
+       "size": 45
       },
       "width_tablet": {
        "unit": "%",
@@ -905,7 +914,8 @@
        "bottom": "0",
        "left": "0",
        "isLinked": true
-      }
+      },
+      "_mct_w": "1"
      },
      "elements": [
       {
@@ -1209,7 +1219,8 @@
          "left": "0",
          "isLinked": true
         },
-        "flex_wrap": "wrap"
+        "flex_wrap": "wrap",
+        "css_classes": "mct-row"
        },
        "elements": [
         {
