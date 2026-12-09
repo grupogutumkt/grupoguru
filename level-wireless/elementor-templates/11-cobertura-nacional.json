@@ -812,7 +812,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Preguntas sobre cobertura",
+          "title": "Preguntas sobre <em>cobertura</em>",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },
@@ -1018,7 +1018,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Consulta la cobertura en tu ubicación",
+          "title": "Consulta la cobertura <em>en tu ubicación</em>",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },

@@ -70,7 +70,7 @@
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
-      "title": "¿Tienes alguna pregunta o necesitas asistencia?",
+      "title": "¿Tienes alguna pregunta o necesitas <em>asistencia</em>?",
       "header_size": "h1",
       "_css_classes": "lvw-title lvw-reveal"
      },
@@ -248,7 +248,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Cuéntanos qué necesita tu empresa",
+          "title": "Cuéntanos qué necesita <em>tu empresa</em>",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },

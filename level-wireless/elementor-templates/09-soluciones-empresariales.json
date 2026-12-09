@@ -1549,7 +1549,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Preguntas frecuentes",
+          "title": "Preguntas <em>frecuentes</em>",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },
@@ -1730,7 +1730,7 @@
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
-        "title": "Complementa tu conectividad",
+        "title": "Complementa tu <em>conectividad</em>",
         "header_size": "h2",
         "align": "center",
         "_css_classes": "lvw-title"
@@ -2373,7 +2373,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Cotiza tu soluciones empresariales hoy mismo",
+          "title": "Cotiza tus soluciones empresariales <em>hoy mismo</em>",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },

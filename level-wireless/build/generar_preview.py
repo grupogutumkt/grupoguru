@@ -421,9 +421,9 @@ def post_body(p):
         '<nav class="rank-math-breadcrumb"><p><a href="/">Inicio</a><span class="separator"> / </span><a href="/blog/">Blog</a><span class="separator"> / </span><span class="last">%s</span></p></nav>'
         '<div class="lvw-single__meta lvw-reveal"><span>%s</span><span>%s</span><span>%d min de lectura</span></div><h1 class="lvw-reveal">%s</h1></div></header>'
         '<article class="lvw-single__body">%s<aside class="lvw-single__cta lvw-glass lvw-reveal"><p class="lvw-kicker">Conectividad empresarial</p>'
-        '<h2>¿Tu empresa necesita un internet que no se detenga?</h2><p>Internet dedicado y simétrico, SLA de 99.85%%, instalación en 24 a 72 horas y soporte técnico 24/7. Prueba el servicio sin costo.</p>'
+        '<h2>¿Tu empresa necesita un internet <em>que no se detenga</em>?</h2><p>Internet dedicado y simétrico, SLA de 99.85%%, instalación en 24 a 72 horas y soporte técnico 24/7. Prueba el servicio sin costo.</p>'
         '<a class="lvw-btn" href="/contacto/#cotizar">¡Cotiza ahora!</a></aside></article>'
-        '<section class="lvw-related"><h2>Sigue leyendo</h2><div class="lvw-related__grid lvw-stagger">%s</div></section></div>'
+        '<section class="lvw-related"><h2>Sigue <em>leyendo</em></h2><div class="lvw-related__grid lvw-stagger">%s</div></section></div>'
         % (PH, p["featured"], esc(p["title"]), CAT[p["cat"]], fecha(p["date"]), max(1, -(-words // 220)), esc(p["title"]), content,
            "".join('<a class="lvw-related__card" href="/%s/"><img src="%s%s" alt="" loading="lazy"><h3>%s</h3></a>' % (r["slug"], PH, r["featured"], esc(r["title"])) for r in related)))
 

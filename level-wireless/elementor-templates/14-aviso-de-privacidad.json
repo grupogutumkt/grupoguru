@@ -70,7 +70,7 @@
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
-      "title": "Aviso de privacidad",
+      "title": "Aviso de <em>privacidad</em>",
       "header_size": "h1",
       "_css_classes": "lvw-title lvw-reveal"
      },

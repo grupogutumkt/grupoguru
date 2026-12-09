@@ -49,7 +49,7 @@ while ( have_posts() ) :
 
 			<aside class="lvw-single__cta lvw-glass lvw-reveal">
 				<p class="lvw-kicker"><?php esc_html_e( 'Conectividad empresarial', 'level-wireless' ); ?></p>
-				<h2><?php esc_html_e( '¿Tu empresa necesita un internet que no se detenga?', 'level-wireless' ); ?></h2>
+				<h2><?php echo wp_kses( __( '¿Tu empresa necesita un internet <em>que no se detenga</em>?', 'level-wireless' ), array( 'em' => array() ) ); ?></h2>
 				<p><?php esc_html_e( 'Internet dedicado y simétrico, SLA de 99.85%, instalación en 24 a 72 horas y soporte técnico 24/7. Prueba el servicio sin costo.', 'level-wireless' ); ?></p>
 				<a class="lvw-btn" href="<?php echo esc_url( lvw_page_url( 'contacto' ) . '#cotizar' ); ?>"><?php esc_html_e( '¡Cotiza ahora!', 'level-wireless' ); ?></a>
 			</aside>
@@ -66,7 +66,7 @@ while ( have_posts() ) :
 		if ( $related ) :
 			?>
 			<section class="lvw-related" aria-label="<?php esc_attr_e( 'Artículos relacionados', 'level-wireless' ); ?>">
-				<h2><?php esc_html_e( 'Sigue leyendo', 'level-wireless' ); ?></h2>
+				<h2><?php echo wp_kses( __( 'Sigue <em>leyendo</em>', 'level-wireless' ), array( 'em' => array() ) ); ?></h2>
 				<div class="lvw-related__grid lvw-stagger">
 					<?php foreach ( $related as $r ) : ?>
 						<a class="lvw-related__card" href="<?php echo esc_url( get_permalink( $r ) ); ?>">

@@ -70,7 +70,7 @@
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
-      "title": "Servicios de internet y telecomunicaciones para empresas",
+      "title": "Servicios de internet y telecomunicaciones <em>para empresas</em>",
       "header_size": "h1",
       "_css_classes": "lvw-title lvw-reveal"
      },
@@ -1782,7 +1782,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Conecta tu empresa con un internet que no se detiene",
+          "title": "Conecta tu empresa con un internet <em>que no se detiene</em>",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },

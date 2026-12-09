@@ -317,6 +317,7 @@ add_action(
 			}
 			lvw_migrate_home_1_0_11( $data );
 			lvw_migrate_plan_titles( $data );
+			lvw_migrate_main_titles( $data );
 			lvw_fix_layout( $data );
 			update_post_meta( $id, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
 			delete_post_meta( $id, '_elementor_css' );
@@ -339,6 +340,38 @@ function lvw_migrate_home_1_0_11( &$elements ) {
 		return;
 	}
 	lvw_services_grid_to_carousel( $elements );
+}
+
+/**
+ * 1.0.14: títulos principales (h1/h2) como el logo: una parte en negrita y otra ligera (<em>).
+ * Lee el mapa de inc/data/titulos.json (el mismo que usa el generador). Idempotente.
+ */
+function lvw_migrate_main_titles( &$elements ) {
+	static $map = null;
+	if ( null === $map ) {
+		$file = LVW_DIR . 'inc/data/titulos.json';
+		$map  = file_exists( $file ) ? json_decode( (string) file_get_contents( $file ), true ) : array(); // phpcs:ignore WordPress.WP.AlternativeFunctions
+		$map  = is_array( $map ) ? $map : array();
+	}
+	if ( ! $map || ! is_array( $elements ) ) {
+		return;
+	}
+	foreach ( $elements as &$el ) {
+		if ( ! is_array( $el ) ) {
+			continue;
+		}
+		if ( isset( $el['widgetType'], $el['settings']['title'] ) && 'heading' === $el['widgetType']
+			&& in_array( $el['settings']['header_size'] ?? 'h2', array( 'h1', 'h2' ), true ) ) {
+			$t = trim( (string) $el['settings']['title'] );
+			if ( isset( $map[ $t ] ) ) {
+				$el['settings']['title'] = $map[ $t ];
+			}
+		}
+		if ( isset( $el['elements'] ) ) {
+			lvw_migrate_main_titles( $el['elements'] );
+		}
+	}
+	unset( $el );
 }
 
 /**

@@ -70,7 +70,7 @@
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
-      "title": "Blog de conectividad empresarial",
+      "title": "Blog de <em>conectividad empresarial</em>",
       "header_size": "h1",
       "_css_classes": "lvw-title lvw-reveal"
      },
@@ -236,7 +236,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "¿Tienes dudas sobre la conectividad de tu empresa?",
+          "title": "¿Tienes dudas sobre la <em>conectividad</em> de tu empresa?",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },

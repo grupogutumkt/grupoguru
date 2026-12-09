@@ -3137,7 +3137,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Preguntas frecuentes",
+          "title": "Preguntas <em>frecuentes</em>",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },
@@ -3513,7 +3513,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Solicita tu cotización sin compromiso",
+          "title": "Solicita tu cotización <em>sin compromiso</em>",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },

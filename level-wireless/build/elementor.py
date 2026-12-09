@@ -118,7 +118,24 @@ def w(wtype, settings, cls=""):
     return {"id": eid(), "elType": "widget", "widgetType": wtype, "settings": settings, "elements": []}
 
 
+_TITULOS = None
+
+
+def _titulo_logo(title, tag):
+    """Títulos principales estilo logo: parte en negrita + parte ligera (<em>).
+    El mapa vive en el tema (inc/data/titulos.json) y lo usa también la migración PHP."""
+    global _TITULOS
+    if tag not in ("h1", "h2"):
+        return title
+    if _TITULOS is None:
+        import json, os
+        f = os.path.join(os.path.dirname(__file__), "..", "tema", "level-wireless", "inc", "data", "titulos.json")
+        _TITULOS = json.load(open(f, encoding="utf-8"))
+    return _TITULOS.get(title, title)
+
+
 def heading(title, tag="h2", cls="lvw-title", align=None):
+    title = _titulo_logo(title, tag)
     s = {"title": _clean(title), "header_size": tag}
     if align:
         s["align"] = align

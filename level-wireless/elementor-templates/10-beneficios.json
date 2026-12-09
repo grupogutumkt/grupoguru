@@ -70,7 +70,7 @@
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
-      "title": "Descubre las ventajas de estar conectado con Level Wireless",
+      "title": "Descubre las ventajas de estar conectado con <em>Level Wireless</em>",
       "header_size": "h1",
       "_css_classes": "lvw-title lvw-reveal"
      },
@@ -1311,7 +1311,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Preguntas frecuentes",
+          "title": "Preguntas <em>frecuentes</em>",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },
@@ -1521,7 +1521,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Conecta tu empresa con un internet que no se detiene",
+          "title": "Conecta tu empresa con un internet <em>que no se detiene</em>",
           "header_size": "h2",
           "_css_classes": "lvw-title"
          },
