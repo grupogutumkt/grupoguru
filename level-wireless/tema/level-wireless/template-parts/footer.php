@@ -17,14 +17,16 @@ $services = array(
 );
 ?>
 <footer class="lvw-footer" role="contentinfo">
-	<div class="lvw-footer__glow" aria-hidden="true"></div>
 	<div class="lvw-container">
 		<div class="lvw-footer__cta">
 			<div>
-				<p class="lvw-kicker"><?php esc_html_e( '¿Listo para conectar tu empresa?', 'level-wireless' ); ?></p>
+				<p class="lvw-footer__eyebrow"><?php esc_html_e( '¿Listo para conectar tu empresa?', 'level-wireless' ); ?></p>
 				<p class="lvw-footer__cta-title"><?php esc_html_e( 'Prueba nuestro servicio sin costo e instálalo en 24 a 72 horas.', 'level-wireless' ); ?></p>
 			</div>
-			<a class="lvw-btn" href="<?php echo esc_url( lvw_page_url( 'contacto' ) . '#cotizar' ); ?>"><?php esc_html_e( '¡Solicita tu prueba gratis!', 'level-wireless' ); ?></a>
+			<div class="lvw-footer__cta-actions">
+				<a class="lvw-btn" href="<?php echo esc_url( lvw_page_url( 'contacto' ) . '#cotizar' ); ?>"><?php esc_html_e( 'Solicita tu prueba gratis', 'level-wireless' ); ?></a>
+				<a class="lvw-btn lvw-btn--ghost" href="tel:<?php echo esc_attr( $i['phone_e164'] ); ?>"><?php echo esc_html( $i['phone'] ); ?></a>
+			</div>
 		</div>
 		<div class="lvw-footer__grid">
 			<div>
@@ -71,7 +73,6 @@ $services = array(
 				</ul>
 			</div>
 		</div>
-		<div class="lvw-footer__giant" aria-hidden="true">Level Wireless</div>
 		<div class="lvw-footer__bottom">
 			<span>© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php echo esc_html( $i['name'] ); ?>. <?php esc_html_e( 'Todos los derechos reservados.', 'level-wireless' ); ?></span>
 			<span><a href="<?php echo esc_url( lvw_page_url( 'privacidad' ) ); ?>"><?php esc_html_e( 'Aviso de privacidad', 'level-wireless' ); ?></a> · <?php esc_html_e( 'Desarrollo web por Grupo Gurú', 'level-wireless' ); ?></span>

@@ -282,7 +282,7 @@ def header(current, A):
     return (
         '<div class="lvw-topbar"><div class="lvw-topbar__inner"><span>%s Tijuana, B.C. · Cobertura en toda la República Mexicana</span>'
         '<span class="lvw-topbar__right"><a href="mailto:%s">%s %s</a><span>%s Soporte técnico 24/7</span></span></div></div>'
-        '<header class="lvw-header"><div class="lvw-header__inner"><a class="lvw-logo" href="/" rel="home"><img src="%simg/logo-level-wireless-blanco.png" alt="Level Wireless" width="208" height="60"></a>%s'
+        '<header class="lvw-header"><div class="lvw-header__inner"><a class="lvw-logo" href="/" rel="home"><img src="%simg/logo-level-wireless.png" alt="Level Wireless" width="208" height="60"></a>%s'
         '<div class="lvw-header__actions"><a class="lvw-header__phone" href="%s">%s<span>%s</span></a><a class="lvw-btn lvw-btn--sm" href="/contacto/#cotizar">Cotiza ahora</a>'
         '<button class="lvw-burger" type="button" aria-controls="lvw-nav" aria-expanded="false" aria-label="Abrir menú"><span></span></button></div></div></header>'
         % (svg("pin"), EMAIL, svg("mail"), EMAIL, svg("clock"), A, nav(current), TEL, svg("phone"), PHONE))
@@ -294,19 +294,18 @@ def footer(A):
     emp = [("empresa", "Nosotros"), ("beneficios", "Beneficios"), ("cobertura", "Cobertura nacional"), ("blog", "Blog"), ("contacto", "Contacto"), ("privacidad", "Aviso de privacidad")]
     li = lambda xs: "".join('<li><a href="%s">%s</a></li>' % (url(g), t) for g, t in xs)
     return (
-        '<footer class="lvw-footer"><div class="lvw-footer__glow" aria-hidden="true"></div><div class="lvw-container">'
-        '<div class="lvw-footer__cta"><div><p class="lvw-kicker">¿Listo para conectar tu empresa?</p><p class="lvw-footer__cta-title">Prueba nuestro servicio sin costo e instálalo en 24 a 72 horas.</p></div>'
-        '<a class="lvw-btn" href="/contacto/#cotizar">¡Solicita tu prueba gratis!</a></div><div class="lvw-footer__grid"><div>'
+        '<footer class="lvw-footer"><div class="lvw-container">'
+        '<div class="lvw-footer__cta"><div><p class="lvw-footer__eyebrow">¿Listo para conectar tu empresa?</p><p class="lvw-footer__cta-title">Prueba nuestro servicio sin costo e instálalo en 24 a 72 horas.</p></div>'
+        '<div class="lvw-footer__cta-actions"><a class="lvw-btn" href="/contacto/#cotizar">Solicita tu prueba gratis</a><a class="lvw-btn lvw-btn--ghost" href="%s">%s</a></div></div><div class="lvw-footer__grid"><div>'
         '<a class="lvw-logo" href="/"><img src="%simg/logo-level-wireless-blanco.png" alt="Level Wireless" width="208" height="60"></a>'
         '<p class="lvw-footer__about">Somos tu socio estratégico en conectividad empresarial. Más de 10 años conectando empresas en México con internet dedicado, fibra óptica, microondas, satelital y telefonía IP.</p>'
         '<div class="lvw-social"><a href="https://www.facebook.com/levelwireless" target="_blank" rel="noopener" aria-label="Facebook">%s</a><a href="https://www.instagram.com/levelwirelessmx" target="_blank" rel="noopener" aria-label="Instagram">%s</a></div></div>'
         '<div><h4>Servicios</h4><ul>%s</ul></div><div><h4>Empresa</h4><ul class="menu">%s</ul></div>'
         '<div><h4>Contacto</h4><ul class="lvw-footer__contact"><li>%s<span>Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª, Fracc. El Paraíso, 22106 Tijuana, B.C.</span></li>'
         '<li>%s<a href="%s">%s</a></li><li>%s<a href="mailto:%s">%s</a></li><li>%s<span>Lunes a viernes de 9:00 a 18:00 h · Soporte técnico 24/7</span></li></ul></div></div>'
-        '<div class="lvw-footer__giant" aria-hidden="true">Level Wireless</div>'
         '<div class="lvw-footer__bottom"><span>© 2026 Level Wireless. Todos los derechos reservados.</span><span><a href="/aviso-de-privacidad/">Aviso de privacidad</a> · Desarrollo web por Grupo Gurú</span></div></div></footer>'
         '<div class="lvw-float" aria-label="Contacto rápido"><a class="lvw-float__btn" href="%s" aria-label="Llamar ahora">%s</a><a class="lvw-float__cta" href="/contacto/#cotizar">¡Cotiza ahora!</a></div>'
-        % (A, svg("facebook"), svg("instagram"), li(svc), li(emp), svg("pin"), svg("phone"), TEL, PHONE, svg("mail"), EMAIL, EMAIL, svg("clock"), TEL, svg("phone")))
+        % (TEL, PHONE, A, svg("facebook"), svg("instagram"), li(svc), li(emp), svg("pin"), svg("phone"), TEL, PHONE, svg("mail"), EMAIL, EMAIL, svg("clock"), TEL, svg("phone")))
 
 
 PREVIEW_CSS = """

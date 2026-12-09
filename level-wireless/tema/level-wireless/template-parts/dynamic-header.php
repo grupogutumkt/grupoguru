@@ -19,7 +19,7 @@ $i = lvw_info();
 </div>
 <header class="lvw-header" role="banner">
 	<div class="lvw-header__inner">
-		<?php echo lvw_logo_html(); // phpcs:ignore WordPress.Security.EscapeOutput ?>
+		<?php echo lvw_logo_html( 'color' ); // phpcs:ignore WordPress.Security.EscapeOutput ?>
 		<?php
 		wp_nav_menu(
 			array(
