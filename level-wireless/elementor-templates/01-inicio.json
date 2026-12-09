@@ -1941,7 +1941,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Internet empresarial",
+          "title": "<strong>Internet</strong> empresarial",
           "header_size": "h3",
           "_css_classes": "lvw-plan__name"
          },
@@ -2076,7 +2076,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Telefonía IP + Internet",
+          "title": "<strong>Telefonía IP</strong> + Internet",
           "header_size": "h3",
           "_css_classes": "lvw-plan__name"
          },
@@ -2211,7 +2211,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Internet dedicado",
+          "title": "<strong>Internet</strong> dedicado",
           "header_size": "h3",
           "_css_classes": "lvw-plan__name"
          },

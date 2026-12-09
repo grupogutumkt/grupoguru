@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LVW_VERSION', '1.0.12' );
+define( 'LVW_VERSION', '1.0.13' );
 define( 'LVW_DIR', trailingslashit( get_stylesheet_directory() ) );
 define( 'LVW_URI', trailingslashit( get_stylesheet_directory_uri() ) );
 
@@ -91,7 +91,7 @@ add_action(
 		wp_enqueue_style( 'hello-elementor', get_template_directory_uri() . '/style.css', array(), LVW_VERSION );
 		wp_enqueue_style(
 			'lvw-fonts',
-			'https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap',
+			'https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Poppins:wght@500;600;700;800&family=Urbanist:wght@300;400;800&display=swap',
 			array(),
 			null
 		);

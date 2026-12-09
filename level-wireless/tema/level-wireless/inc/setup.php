@@ -316,6 +316,7 @@ add_action(
 				continue;
 			}
 			lvw_migrate_home_1_0_11( $data );
+			lvw_migrate_plan_titles( $data );
 			lvw_fix_layout( $data );
 			update_post_meta( $id, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
 			delete_post_meta( $id, '_elementor_css' );
@@ -338,6 +339,36 @@ function lvw_migrate_home_1_0_11( &$elements ) {
 		return;
 	}
 	lvw_services_grid_to_carousel( $elements );
+}
+
+/**
+ * 1.0.13: títulos de planes como el logo (una parte en negrita y otra ligera). Idempotente.
+ */
+function lvw_migrate_plan_titles( &$elements ) {
+	static $map = array(
+		'Internet empresarial'    => '<strong>Internet</strong> empresarial',
+		'Telefonía IP + Internet' => '<strong>Telefonía IP</strong> + Internet',
+		'Internet dedicado'       => '<strong>Internet</strong> dedicado',
+	);
+	if ( ! is_array( $elements ) ) {
+		return;
+	}
+	foreach ( $elements as &$el ) {
+		if ( ! is_array( $el ) ) {
+			continue;
+		}
+		if ( isset( $el['widgetType'], $el['settings']['title'], $el['settings']['_css_classes'] ) && 'heading' === $el['widgetType']
+			&& false !== strpos( (string) $el['settings']['_css_classes'], 'lvw-plan__name' ) ) {
+			$t = trim( (string) $el['settings']['title'] );
+			if ( isset( $map[ $t ] ) ) {
+				$el['settings']['title'] = $map[ $t ];
+			}
+		}
+		if ( isset( $el['elements'] ) ) {
+			lvw_migrate_plan_titles( $el['elements'] );
+		}
+	}
+	unset( $el );
 }
 
 function lvw_remove_widgets_containing( &$elements, $needle ) {
