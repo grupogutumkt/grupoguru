@@ -222,6 +222,7 @@ function lvw_image_alts() {
 		'instalacion-de-redes-cableado-estructurado'  => 'Ingeniero instalando cableado estructurado y redes empresariales',
 		'conectividad-parques-industriales-tijuana'   => 'Conectividad para parques industriales y maquiladoras en Tijuana',
 		'soporte-tecnico-24-7-centro-de-monitoreo'    => 'Centro de monitoreo con soporte técnico 24/7 y cobertura nacional',
+		'cobertura-nacional-desde-tijuana'            => 'Mapa de cobertura nacional: enlaces de internet empresarial desde Tijuana a toda la República Mexicana',
 		'router-empresarial-fibra-optica'             => 'Router empresarial y equipo de fibra óptica instalado',
 		'asesor-comercial-level-wireless'             => 'Asesor comercial de Level Wireless cerrando un acuerdo con una empresa',
 		'atencion-a-clientes-soporte-tecnico'         => 'Ejecutiva de atención a clientes y soporte técnico de Level Wireless',
@@ -318,6 +319,7 @@ add_action(
 			lvw_migrate_home_1_0_11( $data );
 			lvw_migrate_plan_titles( $data );
 			lvw_migrate_main_titles( $data );
+			lvw_migrate_cobertura_mapa( $data );
 			lvw_fix_layout( $data );
 			update_post_meta( $id, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
 			delete_post_meta( $id, '_elementor_css' );
@@ -340,6 +342,83 @@ function lvw_migrate_home_1_0_11( &$elements ) {
 		return;
 	}
 	lvw_services_grid_to_carousel( $elements );
+}
+
+/**
+ * Garantiza que una imagen del tema esté en la biblioteca de medios. Devuelve array( id, url ) o null.
+ */
+function lvw_ensure_media( $name ) {
+	$map = get_option( 'lvw_media_map', array() );
+	if ( ! empty( $map[ $name ] ) && get_post( $map[ $name ] ) ) {
+		return array( (int) $map[ $name ], wp_get_attachment_url( $map[ $name ] ) );
+	}
+	$file = LVW_DIR . 'assets/img/' . $name;
+	if ( ! file_exists( $file ) ) {
+		return null;
+	}
+	require_once ABSPATH . 'wp-admin/includes/file.php';
+	require_once ABSPATH . 'wp-admin/includes/media.php';
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+	$tmp = wp_tempnam( $name );
+	copy( $file, $tmp );
+	$id = media_handle_sideload( array( 'name' => $name, 'tmp_name' => $tmp ), 0 );
+	if ( is_wp_error( $id ) ) {
+		return array( 0, LVW_URI . 'assets/img/' . $name );
+	}
+	$alts = lvw_image_alts();
+	$key  = pathinfo( $name, PATHINFO_FILENAME );
+	if ( isset( $alts[ $key ] ) ) {
+		update_post_meta( $id, '_wp_attachment_image_alt', $alts[ $key ] );
+		wp_update_post( array( 'ID' => $id, 'post_title' => $alts[ $key ], 'post_excerpt' => $alts[ $key ] ) );
+	}
+	$map[ $name ] = $id;
+	update_option( 'lvw_media_map', $map );
+	return array( (int) $id, wp_get_attachment_url( $id ) );
+}
+
+/**
+ * 1.0.15 (inicio): en «Desde Tijuana para toda la República» cambia la foto del centro de monitoreo
+ * por el mapa de cobertura y marca la sección para hacerla más ancha. Idempotente.
+ */
+function lvw_migrate_cobertura_mapa( &$elements ) {
+	if ( ! is_array( $elements ) ) {
+		return;
+	}
+	foreach ( $elements as &$sec ) {
+		if ( ! is_array( $sec ) || ! isset( $sec['elements'] ) || false === strpos( (string) wp_json_encode( $sec ), 'Desde Tijuana para' ) ) {
+			continue;
+		}
+		$cls = trim( (string) ( $sec['settings']['css_classes'] ?? '' ) );
+		if ( false === strpos( $cls, 'lvw-section' ) ) {
+			lvw_migrate_cobertura_mapa( $sec['elements'] ); // aún no es la sección: bajar un nivel
+			continue;
+		}
+		if ( false === strpos( $cls, 'lvw-section--mapa' ) ) {
+			$sec['settings']['css_classes'] = trim( $cls . ' lvw-section--mapa' );
+		}
+		lvw_cobertura_swap_image( $sec['elements'] );
+	}
+	unset( $sec );
+}
+
+function lvw_cobertura_swap_image( &$elements ) {
+	foreach ( $elements as &$el ) {
+		if ( ! is_array( $el ) ) {
+			continue;
+		}
+		if ( isset( $el['widgetType'] ) && 'image' === $el['widgetType']
+			&& false !== strpos( (string) ( $el['settings']['image']['url'] ?? '' ), 'soporte-tecnico-24-7-centro-de-monitoreo' ) ) {
+			$media = lvw_ensure_media( 'cobertura-nacional-desde-tijuana.jpg' );
+			if ( $media ) {
+				$el['settings']['image']        = array( 'url' => $media[1], 'id' => $media[0] ? $media[0] : '', 'alt' => '', 'source' => 'library' );
+				$el['settings']['_css_classes'] = 'lvw-img lvw-img--mapa';
+			}
+		}
+		if ( isset( $el['elements'] ) ) {
+			lvw_cobertura_swap_image( $el['elements'] );
+		}
+	}
+	unset( $el );
 }
 
 /**

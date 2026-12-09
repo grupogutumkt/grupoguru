@@ -46,3 +46,4 @@ Se reemplazaron las imágenes generadas con IA por **fotografía real de stock d
 | instalacion-de-redes-cableado-estructurado.jpg | Ingeniero probando fibra en rack |
 | torres-de-telecomunicaciones-antenas-noche.jpg | Torres de telecomunicaciones con antenas bajo cielo estrellado (fondo atenuado de "Sectores que conectamos", 1.0.7) |
 | antena-celular-ciudad-de-noche.jpg | Antena celular sobre la ciudad de noche, desaturada (fondo atenuado de "Tu empresa conectada en 4 pasos", 1.0.8) |
+| cobertura-nacional-desde-tijuana.jpg | Ilustración propia: mapa de México de noche con enlaces desde Tijuana (generada con `build/mapa_cobertura.py`, contorno de Natural Earth, dominio público; sección "Desde Tijuana para toda la República", 1.0.15) |

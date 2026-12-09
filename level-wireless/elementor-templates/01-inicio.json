@@ -2813,7 +2813,7 @@
    "settings": {
     "content_width": "boxed",
     "flex_direction": "column",
-    "css_classes": "lvw-section lvw-section--glow",
+    "css_classes": "lvw-section lvw-section--glow lvw-section--mapa",
     "padding": {
      "unit": "px",
      "top": "0",
@@ -2859,7 +2859,7 @@
         "css_classes": "lvw-reveal-left",
         "width": {
          "unit": "%",
-         "size": 47
+         "size": 55
         },
         "width_tablet": {
          "unit": "%",
@@ -2886,13 +2886,13 @@
          "widgetType": "image",
          "settings": {
           "image": {
-           "url": "https://lvw-assets.local/img/soporte-tecnico-24-7-centro-de-monitoreo.jpg",
+           "url": "https://lvw-assets.local/img/cobertura-nacional-desde-tijuana.jpg",
            "id": "",
            "alt": "",
            "source": "library"
           },
           "image_size": "large",
-          "_css_classes": "lvw-img lvw-mask-reveal"
+          "_css_classes": "lvw-img lvw-img--mapa"
          },
          "elements": []
         }
@@ -2908,7 +2908,7 @@
         "css_classes": "lvw-reveal-right",
         "width": {
          "unit": "%",
-         "size": 47
+         "size": 39
         },
         "width_tablet": {
          "unit": "%",

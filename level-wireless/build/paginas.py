@@ -326,18 +326,18 @@ def p_home():
         # Cobertura
         con(
             con(
-                con(image("soporte-tecnico-24-7-centro-de-monitoreo.jpg", "lvw-img lvw-mask-reveal"), width=50, cls="lvw-reveal-left"),
+                con(image("cobertura-nacional-desde-tijuana.jpg", "lvw-img lvw-img--mapa"), width=58, cls="lvw-reveal-left"),
                 con(
                     kicker("¡Cobertura nacional de alta velocidad!"),
                     heading("Desde Tijuana para <em>toda la República</em>", "h2"),
                     text("<p>Nuestro centro de monitoreo supervisa cada enlace en tiempo real. Combinamos <strong>fibra óptica, microondas y tecnología satelital</strong> para llevar internet empresarial a oficinas, plantas industriales y sucursales en cualquier estado del país.</p>", "lvw-lead"),
                     icon_list(["Oficinas centrales en Tijuana, Baja California", "Enlaces en parques industriales y zonas remotas", "Redundancia con tecnologías complementarias", "Monitoreo proactivo y soporte 24/7"]),
                     button("Consultar cobertura", U("cobertura")),
-                    width=50, gap=20, cls="lvw-reveal-right",
+                    width=42, gap=20, cls="lvw-reveal-right",
                 ),
                 row=True, gap=60, align="center",
             ),
-            cls="lvw-section lvw-section--glow",
+            cls="lvw-section lvw-section--glow lvw-section--mapa",
         ),
         faq_section(faq),
         # Blog
