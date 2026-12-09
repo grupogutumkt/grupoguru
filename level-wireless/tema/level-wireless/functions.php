@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LVW_VERSION', '1.0.16' );
+define( 'LVW_VERSION', '1.0.17' );
 define( 'LVW_DIR', trailingslashit( get_stylesheet_directory() ) );
 define( 'LVW_URI', trailingslashit( get_stylesheet_directory_uri() ) );
 
@@ -158,4 +158,21 @@ add_action(
 		echo '</div>';
 	},
 	5
+);
+
+/* Favicon: si en Ajustes → Identidad del sitio no hay icono, se usan los del tema. */
+add_action(
+	'wp_head',
+	function () {
+		$u = LVW_URI . 'assets/favicon/';
+		if ( ! has_site_icon() ) {
+			printf( '<link rel="icon" href="%s" sizes="any">' . "\n", esc_url( $u . 'favicon.ico' ) );
+			printf( '<link rel="icon" type="image/png" sizes="32x32" href="%s">' . "\n", esc_url( $u . 'favicon-32x32.png' ) );
+			printf( '<link rel="icon" type="image/png" sizes="16x16" href="%s">' . "\n", esc_url( $u . 'favicon-16x16.png' ) );
+			printf( '<link rel="apple-touch-icon" sizes="180x180" href="%s">' . "\n", esc_url( $u . 'apple-touch-icon.png' ) );
+		}
+		printf( '<link rel="manifest" href="%s">' . "\n", esc_url( $u . 'site.webmanifest' ) );
+		echo '<meta name="theme-color" content="#0d0f13">' . "\n";
+	},
+	2
 );

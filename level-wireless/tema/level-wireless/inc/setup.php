@@ -326,6 +326,13 @@ add_action(
 			delete_post_meta( $id, '_elementor_css' );
 		}
 		lvw_refresh_media();
+		// 1.0.17: icono del sitio (favicon) si aún no hay uno.
+		if ( ! get_option( 'site_icon' ) ) {
+			$icon = lvw_ensure_media( 'icono-level-wireless.png' );
+			if ( $icon && $icon[0] ) {
+				update_option( 'site_icon', $icon[0] );
+			}
+		}
 		if ( class_exists( '\\Elementor\\Plugin' ) && isset( \Elementor\Plugin::$instance->files_manager ) ) {
 			\Elementor\Plugin::$instance->files_manager->clear_cache();
 		}
