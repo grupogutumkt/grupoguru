@@ -341,9 +341,28 @@
     run();
   }
 
+  /* ---------- Carrusel de servicios ---------- */
+  function initSvcCarousel(root) {
+    if (!root || root.dataset.lvwReady || typeof window.Swiper === 'undefined') return;
+    root.dataset.lvwReady = '1';
+    new window.Swiper(root.querySelector('.swiper'), {
+      loop: true,
+      speed: reduceMotion ? 0 : 750,
+      grabCursor: true,
+      slidesPerView: 1.12,
+      spaceBetween: 16,
+      keyboard: { enabled: true, onlyInViewport: true },
+      autoplay: reduceMotion ? false : { delay: 4200, disableOnInteraction: false, pauseOnMouseEnter: true },
+      navigation: { prevEl: root.querySelector('.lvw-svc-carousel__prev'), nextEl: root.querySelector('.lvw-svc-carousel__next') },
+      pagination: { el: root.querySelector('.lvw-svc-carousel__progress'), type: 'progressbar' },
+      breakpoints: { 640: { slidesPerView: 2.1, spaceBetween: 20 }, 1024: { slidesPerView: 3.2, spaceBetween: 24 } }
+    });
+  }
+
   function initAll() {
     initHeader();
     document.querySelectorAll('.lvw-hero').forEach(initHero);
+    document.querySelectorAll('.lvw-svc-carousel').forEach(initSvcCarousel);
     initNetSections(); initReveal(); initTilt(); initMarquee(); initCounters(); initCursor(); initMagnetic(); initParallax();
   }
 
@@ -359,6 +378,7 @@
     });
     window.elementorFrontend.hooks.addAction('frontend/element_ready/global', function () {
       initReveal(); initTilt(); initMarquee(); initNetSections();
+      document.querySelectorAll('.lvw-svc-carousel').forEach(initSvcCarousel);
     });
   });
 })();

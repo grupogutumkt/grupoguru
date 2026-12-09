@@ -154,6 +154,17 @@ SERVICES = [
 ]
 
 
+# Carrusel de servicios (inicio): mismos datos que lvw_services_list() en inc/shortcodes.php
+SERVICES_CAROUSEL = [
+    ("centro-de-datos-internet-dedicado.jpg", "Internet dedicado y simétrico", "Ancho de banda exclusivo, misma velocidad de subida y bajada, IP fija y SLA de 99.85%.", "internet-dedicado"),
+    ("internet-por-fibra-optica-empresas.jpg", "Internet por fibra óptica", "Conectividad escalable y de latencia ultra baja para aplicaciones críticas y la nube.", "fibra-optica"),
+    ("enlace-por-microondas-torre-tijuana.jpg", "Enlaces por microondas", "Alta disponibilidad donde no llega la fibra, instalado en días, no en meses.", "microondas"),
+    ("internet-satelital-empresarial-mexico.jpg", "Internet satelital", "Alta velocidad y baja latencia en cualquier punto de la República Mexicana.", "satelital"),
+    ("telefonia-ip-sip-oficina-empresarial.jpg", "Telefonía IP (SIP)", "Troncales SIP, conmutador en la nube y números locales para tu equipo.", "telefonia-ip"),
+    ("videovigilancia-ip-empresas-tijuana.jpg", "Redes, Wi-Fi y videovigilancia", "Cableado estructurado, Smart Wi-Fi y videovigilancia IP para operar sin límites.", "soluciones"),
+]
+
+
 def services_grid(exclude=None):
     cards = [svc_card(i, ic, t, d, U(g)) for i, ic, t, d, g in SERVICES if g != exclude]
     return con(*cards, row=True, wrap=True, gap=26, cls="lvw-stagger", extra={"flex_direction_mobile": "column"})
@@ -244,7 +255,6 @@ def p_home():
                 con(
                     kicker("Somos Level Wireless"),
                     heading("Conecta tu negocio al futuro con un <em>socio estratégico</em> en conectividad", "h2"),
-                    text("<p>La conectividad de tu empresa está en las mejores manos. Respaldados por <strong>más de una década de experiencia</strong> en telecomunicaciones, ofrecemos soluciones de <strong>internet dedicado y simétrico</strong> de última generación para empresas y PyMEs en Tijuana y en toda la República Mexicana.</p><p>Nuestra infraestructura de <strong>fibra óptica y microondas</strong> garantiza una conexión estable y de alta velocidad, ideal para aplicaciones críticas como videoconferencias, VoIP, ERP en la nube y grandes transferencias de datos.</p>", "lvw-lead"),
                     icon_list([
                         ("fas fa-check", "<strong>Equipo profesional:</strong> ingenieros certificados que diseñan, instalan y monitorean tu red.", None),
                         ("fas fa-check", "<strong>Cobertura nacional:</strong> tu empresa siempre conectada, desde una oficina hasta cientos de sucursales.", None),
@@ -268,9 +278,9 @@ def p_home():
         con(
             section_head("Conectividad de última generación", "Soluciones de internet y telefonía para <em>cada empresa</em>",
                          "Elegimos contigo la tecnología ideal según tu ubicación, número de usuarios y aplicaciones críticas. Un solo proveedor para internet, voz y redes."),
-            services_grid(),
-            con(button("¡Ver todos los servicios!", U("servicios")), align="center"),
-            cls="lvw-section lvw-section--alt lvw-section--grid", gap=50,
+            shortcode("[lvw_servicios_carrusel]"),
+            con(button("¡Ver todos los servicios!", U("servicios"), align="center"), align="center"),
+            cls="lvw-section lvw-section--alt lvw-section--grid lvw-section--carrusel", gap=50,
         ),
         # Beneficios (sección clara)
         con(

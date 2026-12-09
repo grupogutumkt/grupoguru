@@ -80,3 +80,43 @@ add_shortcode(
 		return ob_get_clean();
 	}
 );
+
+/**
+ * Carrusel de servicios: [lvw_servicios_carrusel]
+ * Tarjetas con fotografía, número, título y descripción; Swiper con barra de progreso y flechas.
+ */
+function lvw_services_list() {
+	return array(
+		array( 'centro-de-datos-internet-dedicado.jpg', 'Internet dedicado y simétrico', 'Ancho de banda exclusivo, misma velocidad de subida y bajada, IP fija y SLA de 99.85%.', 'internet-dedicado-empresarial' ),
+		array( 'internet-por-fibra-optica-empresas.jpg', 'Internet por fibra óptica', 'Conectividad escalable y de latencia ultra baja para aplicaciones críticas y la nube.', 'internet-fibra-optica-empresarial' ),
+		array( 'enlace-por-microondas-torre-tijuana.jpg', 'Enlaces por microondas', 'Alta disponibilidad donde no llega la fibra, instalado en días, no en meses.', 'enlaces-por-microondas' ),
+		array( 'internet-satelital-empresarial-mexico.jpg', 'Internet satelital', 'Alta velocidad y baja latencia en cualquier punto de la República Mexicana.', 'internet-satelital-empresarial' ),
+		array( 'telefonia-ip-sip-oficina-empresarial.jpg', 'Telefonía IP (SIP)', 'Troncales SIP, conmutador en la nube y números locales para tu equipo.', 'telefonia-ip-sip-empresas' ),
+		array( 'videovigilancia-ip-empresas-tijuana.jpg', 'Redes, Wi-Fi y videovigilancia', 'Cableado estructurado, Smart Wi-Fi y videovigilancia IP para operar sin límites.', 'soluciones-empresariales' ),
+	);
+}
+
+function lvw_services_carousel_html() {
+	$list  = lvw_services_list();
+	$total = count( $list );
+	$arrow = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>';
+	$out   = '<div class="lvw-svc-carousel"><div class="swiper"><div class="swiper-wrapper">';
+	foreach ( $list as $i => $s ) {
+		$out .= sprintf(
+			'<a class="swiper-slide lvw-svc-slide" href="%1$s"><img src="%2$s" alt="%3$s" loading="lazy" decoding="async"><span class="lvw-svc-slide__go">%4$s</span><span class="lvw-svc-slide__body"><span class="lvw-svc-slide__num">%5$02d <i>/ %6$02d</i></span><span class="lvw-svc-slide__title">%3$s</span><span class="lvw-svc-slide__text">%7$s</span></span></a>',
+			esc_url( home_url( '/' . $s[3] . '/' ) ),
+			esc_url( LVW_URI . 'assets/img/' . $s[0] ),
+			esc_html( $s[1] ),
+			$arrow,
+			$i + 1,
+			$total,
+			esc_html( $s[2] )
+		);
+	}
+	$chev = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="%s"/></svg>';
+	$out .= '</div></div><div class="lvw-svc-carousel__bar"><div class="lvw-svc-carousel__progress"></div><div class="lvw-svc-carousel__nav">';
+	$out .= '<button type="button" class="lvw-svc-carousel__prev" aria-label="Servicio anterior">' . sprintf( $chev, 'm15 18-6-6 6-6' ) . '</button>';
+	$out .= '<button type="button" class="lvw-svc-carousel__next" aria-label="Servicio siguiente">' . sprintf( $chev, 'm9 18 6-6-6-6' ) . '</button>';
+	return $out . '</div></div></div>';
+}
+add_shortcode( 'lvw_servicios_carrusel', 'lvw_services_carousel_html' );

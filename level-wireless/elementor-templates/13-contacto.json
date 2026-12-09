@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "c0cc13a",
+   "id": "0442026",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -45,7 +45,7 @@
    },
    "elements": [
     {
-     "id": "175e81f",
+     "id": "a9bda82",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -55,7 +55,7 @@
      "elements": []
     },
     {
-     "id": "3ea53cc",
+     "id": "66ce3ca",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -66,7 +66,7 @@
      "elements": []
     },
     {
-     "id": "513fe0f",
+     "id": "504c5b0",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -77,7 +77,7 @@
      "elements": []
     },
     {
-     "id": "c44826b",
+     "id": "1d6e32c",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -87,7 +87,7 @@
      "elements": []
     },
     {
-     "id": "f0c17ad",
+     "id": "71b0529",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -113,7 +113,7 @@
      },
      "elements": [
       {
-       "id": "7279c10",
+       "id": "8e44524",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
@@ -130,7 +130,7 @@
        "elements": []
       },
       {
-       "id": "3fe139f",
+       "id": "e961589",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
@@ -153,7 +153,7 @@
    "isInner": false
   },
   {
-   "id": "fb03e13",
+   "id": "a7728a9",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -171,7 +171,7 @@
    },
    "elements": [
     {
-     "id": "666db6d",
+     "id": "0617f3d",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -196,7 +196,7 @@
      },
      "elements": [
       {
-       "id": "33a5c44",
+       "id": "9f7ff5c",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -233,7 +233,7 @@
        },
        "elements": [
         {
-         "id": "c1c2edf",
+         "id": "792b9bf",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -244,7 +244,7 @@
          "elements": []
         },
         {
-         "id": "2e91109",
+         "id": "3474f4c",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -255,7 +255,7 @@
          "elements": []
         },
         {
-         "id": "9503857",
+         "id": "c63b0ae",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -265,7 +265,7 @@
          "elements": []
         },
         {
-         "id": "c158633",
+         "id": "5be72e9",
          "elType": "widget",
          "widgetType": "html",
          "settings": {
@@ -277,7 +277,7 @@
        "isInner": true
       },
       {
-       "id": "12cc091",
+       "id": "21e8cae",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -307,14 +307,14 @@
        },
        "elements": [
         {
-         "id": "3da32c2",
+         "id": "7d8ba16",
          "elType": "widget",
          "widgetType": "form",
          "settings": {
           "form_name": "Cotización Level Wireless",
           "form_fields": [
            {
-            "_id": "01edbcf",
+            "_id": "977ef0d",
             "custom_id": "name",
             "field_type": "text",
             "field_label": "Nombre completo",
@@ -324,7 +324,7 @@
             "width_mobile": "100"
            },
            {
-            "_id": "68e6173",
+            "_id": "a7cef57",
             "custom_id": "company",
             "field_type": "text",
             "field_label": "Empresa",
@@ -334,7 +334,7 @@
             "width_mobile": "100"
            },
            {
-            "_id": "50c4ed3",
+            "_id": "544dc11",
             "custom_id": "email",
             "field_type": "email",
             "field_label": "Correo electrónico",
@@ -344,7 +344,7 @@
             "width_mobile": "100"
            },
            {
-            "_id": "6e8ee4a",
+            "_id": "5a71374",
             "custom_id": "phone",
             "field_type": "tel",
             "field_label": "Teléfono",
@@ -354,7 +354,7 @@
             "width_mobile": "100"
            },
            {
-            "_id": "74a4a93",
+            "_id": "3406d0f",
             "custom_id": "city",
             "field_type": "text",
             "field_label": "Ciudad / ubicación",
@@ -364,7 +364,7 @@
             "width_mobile": "100"
            },
            {
-            "_id": "fa96197",
+            "_id": "af7a7a3",
             "custom_id": "service",
             "field_type": "select",
             "field_label": "Servicio de interés",
@@ -375,7 +375,7 @@
             "field_options": "Internet dedicado y simétrico|Internet por fibra óptica|Enlace por microondas|Internet satelital|Telefonía IP (SIP)|Internet + Telefonía IP|Redes, Smart Wi-Fi o videovigilancia|Otro / asesoría"
            },
            {
-            "_id": "abc4db7",
+            "_id": "38f3735",
             "custom_id": "message",
             "field_type": "textarea",
             "field_label": "Mensaje",
@@ -386,7 +386,7 @@
             "rows": 4
            },
            {
-            "_id": "2afd43b",
+            "_id": "283dadf",
             "custom_id": "privacy",
             "field_type": "acceptance",
             "field_label": "Privacidad",
@@ -421,7 +421,7 @@
    "isInner": false
   },
   {
-   "id": "473f225",
+   "id": "513fe0f",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -439,7 +439,7 @@
    },
    "elements": [
     {
-     "id": "af8b010",
+     "id": "3ea53cc",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -465,7 +465,7 @@
      },
      "elements": [
       {
-       "id": "6509ab5",
+       "id": "4135d40",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -502,7 +502,7 @@
        },
        "elements": [
         {
-         "id": "285ea18",
+         "id": "197886d",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -513,7 +513,7 @@
          "elements": []
         },
         {
-         "id": "44b1b24",
+         "id": "592ccb5",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -524,7 +524,7 @@
          "elements": []
         },
         {
-         "id": "bf6a7c1",
+         "id": "78c438c",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -534,7 +534,7 @@
          "elements": []
         },
         {
-         "id": "d91fd89",
+         "id": "7208ab7",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -554,7 +554,7 @@
        "isInner": true
       },
       {
-       "id": "eeef0e3",
+       "id": "175e81f",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -584,7 +584,7 @@
        },
        "elements": [
         {
-         "id": "5a3d2f4",
+         "id": "8d633bc",
          "elType": "widget",
          "widgetType": "google_maps",
          "settings": {

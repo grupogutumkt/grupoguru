@@ -315,6 +315,7 @@ add_action(
 			if ( ! is_array( $data ) || false === strpos( (string) wp_json_encode( $data ), 'lvw-' ) ) {
 				continue;
 			}
+			lvw_migrate_home_1_0_11( $data );
 			lvw_fix_layout( $data );
 			update_post_meta( $id, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
 			delete_post_meta( $id, '_elementor_css' );
@@ -326,6 +327,76 @@ add_action(
 		update_option( 'lvw_layout_version', LVW_VERSION );
 	}
 );
+
+/**
+ * 1.0.11 (inicio): quita los párrafos de la intro y cambia la rejilla de servicios por el carrusel.
+ * Es idempotente: si el carrusel ya existe no toca la sección.
+ */
+function lvw_migrate_home_1_0_11( &$elements ) {
+	lvw_remove_widgets_containing( $elements, 'La conectividad de tu empresa está en las mejores manos' );
+	if ( false !== strpos( (string) wp_json_encode( $elements ), 'lvw_servicios_carrusel' ) ) {
+		return;
+	}
+	lvw_services_grid_to_carousel( $elements );
+}
+
+function lvw_remove_widgets_containing( &$elements, $needle ) {
+	if ( ! is_array( $elements ) ) {
+		return;
+	}
+	foreach ( $elements as $k => &$el ) {
+		if ( ! is_array( $el ) ) {
+			continue;
+		}
+		if ( isset( $el['elType'] ) && 'widget' === $el['elType'] && isset( $el['widgetType'] ) && 'text-editor' === $el['widgetType']
+			&& isset( $el['settings']['editor'] ) && false !== strpos( (string) $el['settings']['editor'], $needle ) ) {
+			unset( $elements[ $k ] );
+			continue;
+		}
+		if ( isset( $el['elements'] ) ) {
+			lvw_remove_widgets_containing( $el['elements'], $needle );
+		}
+	}
+	unset( $el );
+	$elements = array_values( $elements );
+}
+
+function lvw_services_grid_to_carousel( &$elements ) {
+	if ( ! is_array( $elements ) ) {
+		return;
+	}
+	foreach ( $elements as &$sec ) {
+		if ( ! is_array( $sec ) || ! isset( $sec['elType'] ) || 'container' !== $sec['elType'] ) {
+			continue;
+		}
+		$own  = isset( $sec['elements'] ) ? (string) wp_json_encode( $sec['elements'] ) : '';
+		if ( false !== strpos( $own, 'Conectividad de última generación' ) && false !== strpos( $own, 'lvw-card' ) ) {
+			foreach ( $sec['elements'] as &$child ) {
+				if ( is_array( $child ) && isset( $child['elType'] ) && 'container' === $child['elType']
+					&& false !== strpos( (string) wp_json_encode( $child ), 'lvw-card' ) ) {
+					$child = array(
+						'id'         => substr( md5( uniqid( 'lvw', true ) ), 0, 7 ),
+						'elType'     => 'widget',
+						'widgetType' => 'shortcode',
+						'settings'   => array( 'shortcode' => '[lvw_servicios_carrusel]' ),
+						'elements'   => array(),
+					);
+					break;
+				}
+			}
+			unset( $child );
+			$cls = isset( $sec['settings']['css_classes'] ) ? trim( $sec['settings']['css_classes'] ) : '';
+			if ( false === strpos( $cls, 'lvw-section--carrusel' ) ) {
+				$sec['settings']['css_classes'] = trim( $cls . ' lvw-section--carrusel' );
+			}
+			return;
+		}
+		if ( isset( $sec['elements'] ) ) {
+			lvw_services_grid_to_carousel( $sec['elements'] );
+		}
+	}
+	unset( $sec );
+}
 
 /**
  * Corrige el layout de contenedores importados con versiones anteriores del XML:

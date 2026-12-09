@@ -17,7 +17,7 @@ import shutil
 from datetime import datetime
 
 from elementor import PH, mark_inner
-from paginas import PAGES, SLUGS, ADDRESS, PHONE, TEL, EMAIL
+from paginas import PAGES, SLUGS, U, ADDRESS, PHONE, TEL, EMAIL
 from contenido_blog import POSTS, CATEGORIAS
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -108,7 +108,23 @@ def wrap(t, s, body):
         t, s.get("_css_classes", ""), style, body)
 
 
+def carousel_html():
+    from paginas import SERVICES_CAROUSEL
+    arrow = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>'
+    chev = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="%s"/></svg>'
+    n = len(SERVICES_CAROUSEL)
+    slides = "".join(
+        '<a class="swiper-slide lvw-svc-slide" href="%s"><img src="%s" alt="%s" loading="lazy" decoding="async"><span class="lvw-svc-slide__go">%s</span>'
+        '<span class="lvw-svc-slide__body"><span class="lvw-svc-slide__num">%02d <i>/ %02d</i></span><span class="lvw-svc-slide__title">%s</span><span class="lvw-svc-slide__text">%s</span></span></a>'
+        % (U(g), PH + f, esc(t), arrow, i + 1, n, esc(t), esc(d)) for i, (f, t, d, g) in enumerate(SERVICES_CAROUSEL))
+    return ('<div class="lvw-svc-carousel"><div class="swiper"><div class="swiper-wrapper">%s</div></div><div class="lvw-svc-carousel__bar"><div class="lvw-svc-carousel__progress"></div><div class="lvw-svc-carousel__nav">'
+            '<button type="button" class="lvw-svc-carousel__prev" aria-label="Servicio anterior">%s</button><button type="button" class="lvw-svc-carousel__next" aria-label="Servicio siguiente">%s</button></div></div></div>'
+            % (slides, chev % "m15 18-6-6 6-6", chev % "m9 18 6-6-6-6"))
+
+
 def shortcode_html(sc):
+    if sc.startswith("[lvw_servicios_carrusel"):
+        return carousel_html()
     m = re.match(r"\[lvw_marquee items=['“\"](.*?)['”\"]\]", sc)
     if m or sc.startswith("[lvw_marquee"):
         items = m.group(1).split(",") if m else []
