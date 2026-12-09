@@ -1286,3 +1286,49 @@ a.lvw-btn--ghost, .lvw-btnw.lvw-btn--ghost .elementor-button { min-height: 56px;
   .e-con.lvw-section--mapa .e-con.lvw-row > .e-con-inner > .e-con:has(> .lvw-img--mapa) { flex-basis: 100% !important; width: 100% !important; max-width: 100% !important; }
   .e-con:has(> .lvw-img--mapa)::before { inset: -14px 18px 18px -14px; }
 }
+
+/* ============================================================ 1.0.16 — Ubicación: tarjeta de mapa (sin iframe) y WhatsApp */
+.lvw-mapcard { position: relative; overflow: hidden; border-radius: 26px; aspect-ratio: 14 / 9.6; min-height: 380px; background: #0b0f16;
+  border: 1px solid rgba(106,166,255,.2); box-shadow: 0 50px 90px -45px rgba(0,0,0,.9), 0 30px 120px -60px rgba(31,107,255,.5); isolation: isolate; }
+.lvw-mapcard__bg { position: absolute; inset: 0; width: 100% !important; height: 100% !important; object-fit: cover; border-radius: 0 !important;
+  transform: scale(1.04); transition: transform 1.2s cubic-bezier(.2,.8,.2,1); }
+.lvw-mapcard:hover .lvw-mapcard__bg { transform: scale(1.09); }
+/* Pin */
+.lvw-mapcard__pin { position: absolute; left: 50%; top: 50%; z-index: 2; width: 0; height: 0; text-decoration: none !important; }
+.lvw-mapcard__pin i { position: absolute; left: -22px; top: -56px; width: 44px; height: 44px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg);
+  background: linear-gradient(135deg, #5d9dff, #1f6bff); box-shadow: 0 14px 30px -6px rgba(31,107,255,.9), inset 0 0 0 2px rgba(255,255,255,.35);
+  animation: lvw-pin-drop 1s cubic-bezier(.3,1.6,.5,1) both; }
+.lvw-mapcard__pin i::after { content: ''; position: absolute; inset: 14px; border-radius: 50%; background: #fff; }
+.lvw-mapcard__pin::before, .lvw-mapcard__pin::after { content: ''; position: absolute; left: -14px; top: -7px; width: 28px; height: 14px; border-radius: 50%;
+  border: 2px solid rgba(93,157,255,.8); animation: lvw-pin-pulse 2.4s ease-out infinite; }
+.lvw-mapcard__pin::after { animation-delay: 1.2s; }
+.lvw-mapcard__tag { position: absolute; left: 50%; top: -102px; transform: translateX(-50%); white-space: nowrap; padding: 8px 14px; border-radius: 999px;
+  font-family: var(--lvw-font-logo); font-weight: 800; font-size: .95rem; letter-spacing: -.01em; color: #fff; background: rgba(13,15,19,.88);
+  border: 1px solid rgba(255,255,255,.12); box-shadow: 0 16px 30px -14px rgba(0,0,0,.9); }
+@keyframes lvw-pin-drop { 0% { transform: translateY(-40px) rotate(-45deg); opacity: 0; } 100% { transform: rotate(-45deg); opacity: 1; } }
+@keyframes lvw-pin-pulse { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(3.4); opacity: 0; } }
+/* Dirección y accesos */
+.lvw-mapcard__info { position: absolute; left: 18px; right: 18px; bottom: 18px; z-index: 3; display: grid; gap: 4px; padding: 18px 20px;
+  border-radius: 18px; background: rgba(13,15,19,.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,.1); }
+.lvw-mapcard__info b { color: #fff; font-weight: 700; font-size: 1rem; }
+.lvw-mapcard__info > span { color: #9aa3b2; font-size: .9rem; }
+.lvw-mapcard__links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.lvw-mapcard__links a { display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px; border-radius: 999px; font-size: .84rem; font-weight: 700;
+  color: #dfe6ff !important; text-decoration: none !important; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); transition: all .3s ease; }
+.lvw-mapcard__links a:hover { background: #1f6bff; border-color: #1f6bff; color: #fff !important; }
+.lvw-mapcard__links a.is-wa:hover { background: #25d366; border-color: #25d366; }
+.elementor-widget.lvw-map { display: none !important; }
+@media (max-width: 767px) {
+  .lvw-mapcard { aspect-ratio: auto; min-height: 460px; }
+  .lvw-mapcard__pin { top: 38%; }
+}
+/* Botón de WhatsApp */
+.lvw-btnw.lvw-btn--wa .elementor-button { background: linear-gradient(180deg, #2fe073, #1fbd5a) !important; color: #fff !important; border: 0 !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,.25) inset, 0 18px 36px -16px rgba(37,211,102,.8) !important; }
+.lvw-btnw.lvw-btn--wa .elementor-button:hover { background: linear-gradient(180deg, #3aeb7e, #22c862) !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,.25) inset, 0 20px 38px -14px rgba(37,211,102,.9) !important; }
+.lvw-btnw.lvw-btn--wa .elementor-button-text { display: inline-flex; align-items: center; gap: 10px; }
+.lvw-btnw.lvw-btn--wa .elementor-button-text::before { content: ''; flex: 0 0 20px; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22%23ffffff%22%3E%3Cpath d=%22M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.4.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4ZM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2Z%22/%3E%3C/svg%3E") center / contain no-repeat; }
+/* Título del CTA del pie con la tipografía del logo */
+.lvw-footer__cta-title { font-family: var(--lvw-font-logo) !important; font-weight: 800 !important; letter-spacing: -.03em !important; }
+.lvw-footer__cta-title em { font-weight: 300 !important; font-style: normal !important; color: #3b8bff !important; background: none !important; -webkit-text-fill-color: currentColor !important; }

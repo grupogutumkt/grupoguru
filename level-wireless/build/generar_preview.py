@@ -26,6 +26,7 @@ CAT = dict(CATEGORIAS)
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 
 ICON = {
+    "whatsapp": '<path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.4.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4ZM12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2Z"/>',
     "facebook": '<path d="M14 9h3V5h-3c-2.8 0-4 1.7-4 4.3V11H7v4h3v9h4v-9h3l.6-4H14V9.6c0-.4.3-.6.6-.6Z"/>',
     "instagram": '<path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM21.9 7c-.1-1.6-.4-3-1.6-4.2S17.6 1.2 16 1.1C14.4 1 9.6 1 8 1.1 6.4 1.2 5 1.5 3.8 2.7S1.2 5.4 1.1 7C1 8.6 1 13.4 1.1 15c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4 0-8Z"/>',
     "pin": '<path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/>',
@@ -122,9 +123,25 @@ def carousel_html():
             % (slides, chev % "m15 18-6-6 6-6", chev % "m9 18 6-6-6-6"))
 
 
+def office_map_html():
+    """Igual que lvw_office_map_html() del tema."""
+    from paginas import WA
+    ext = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>'
+    maps = "https://www.google.com/maps/search/?api=1&query=Blvd.+Gustavo+Diaz+Ordaz+12415+El+Paraiso+Tijuana"
+    waze = "https://waze.com/ul?q=Blvd.%20Gustavo%20D%C3%ADaz%20Ordaz%2012415%2C%20Fracc.%20El%20Para%C3%ADso%2C%2022106%20Tijuana%2C%20B.C.&navigate=yes"
+    wa = WA.split("?")[0] + "?text=Hola%20Level%20Wireless%2C%20quiero%20visitar%20sus%20oficinas."
+    return ('<div class="lvw-mapcard"><img class="lvw-mapcard__bg" src="%smapa-oficinas-level-wireless-tijuana.jpg" alt="Mapa de ubicación de las oficinas de Level Wireless en Tijuana" width="1400" height="920" loading="lazy" decoding="async">'
+            '<a class="lvw-mapcard__pin" href="%s" target="_blank" rel="noopener" aria-label="Ver en Google Maps"><span class="lvw-mapcard__tag">Level Wireless</span><i></i></a>'
+            '<div class="lvw-mapcard__info"><b>Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª</b><span>Fracc. El Paraíso, 22106 Tijuana, B.C.</span><div class="lvw-mapcard__links">'
+            '<a href="%s" target="_blank" rel="noopener">Google Maps %s</a><a href="%s" target="_blank" rel="noopener">Waze %s</a><a class="is-wa" href="%s" target="_blank" rel="noopener">WhatsApp %s</a></div></div></div>'
+            % (PH, H.escape(maps), H.escape(maps), ext, H.escape(waze), ext, H.escape(wa), ext))
+
+
 def shortcode_html(sc):
     if sc.startswith("[lvw_servicios_carrusel"):
         return carousel_html()
+    if sc.startswith("[lvw_mapa_oficinas"):
+        return office_map_html()
     m = re.match(r"\[lvw_marquee items=['“\"](.*?)['”\"]\]", sc)
     if m or sc.startswith("[lvw_marquee"):
         items = m.group(1).split(",") if m else []
@@ -311,7 +328,7 @@ def footer(A):
     li = lambda xs: "".join('<li><a href="%s">%s</a></li>' % (url(g), t) for g, t in xs)
     return (
         '<footer class="lvw-footer"><div class="lvw-container">'
-        '<div class="lvw-footer__cta"><div><p class="lvw-footer__eyebrow">¿Listo para conectar tu empresa?</p><p class="lvw-footer__cta-title">Prueba nuestro servicio sin costo e instálalo en 24 a 72 horas.</p></div>'
+        '<div class="lvw-footer__cta"><div><p class="lvw-footer__eyebrow">¿Listo para conectar tu empresa?</p><p class="lvw-footer__cta-title">Prueba nuestro servicio <em>sin costo</em> e instálalo en 24 a 72 horas.</p></div>'
         '<div class="lvw-footer__cta-actions"><a class="lvw-btn" href="/contacto/#cotizar">Solicita tu prueba gratis</a><a class="lvw-btn lvw-btn--ghost" href="%s">%s</a></div></div><div class="lvw-footer__grid"><div>'
         '<a class="lvw-logo" href="/"><img src="%simg/logo-level-wireless-blanco.png" alt="Level Wireless" width="208" height="60"></a>'
         '<p class="lvw-footer__about">Somos tu socio estratégico en conectividad empresarial. Más de 10 años conectando empresas en México con internet dedicado, fibra óptica, microondas, satelital y telefonía IP.</p>'
@@ -320,8 +337,8 @@ def footer(A):
         '<div><h4>Contacto</h4><ul class="lvw-footer__contact"><li>%s<span>Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª, Fracc. El Paraíso, 22106 Tijuana, B.C.</span></li>'
         '<li>%s<a href="%s">%s</a></li><li>%s<a href="mailto:%s">%s</a></li><li>%s<span>Lunes a viernes de 9:00 a 18:00 h · Soporte técnico 24/7</span></li></ul></div></div>'
         '<div class="lvw-footer__bottom"><span>© 2026 Level Wireless. Todos los derechos reservados.</span><span><a href="/aviso-de-privacidad/">Aviso de privacidad</a> · Desarrollo web por Grupo Gurú</span></div></div></footer>'
-        '<div class="lvw-float" aria-label="Contacto rápido"><a class="lvw-float__btn" href="%s" aria-label="Llamar ahora">%s</a><a class="lvw-float__cta" href="/contacto/#cotizar">¡Cotiza ahora!</a></div>'
-        % (TEL, PHONE, A, svg("facebook"), svg("instagram"), li(svc), li(emp), svg("pin"), svg("phone"), TEL, PHONE, svg("mail"), EMAIL, EMAIL, svg("clock"), TEL, svg("phone")))
+        '<div class="lvw-float" aria-label="Contacto rápido"><a class="lvw-float__btn lvw-float__btn--wa" href="https://wa.me/526646410640?text=Hola%%20Level%%20Wireless%%2C%%20quiero%%20cotizar%%20internet%%20para%%20mi%%20empresa." target="_blank" rel="noopener" aria-label="WhatsApp">%s</a><a class="lvw-float__btn" href="%s" aria-label="Llamar ahora">%s</a><a class="lvw-float__cta" href="/contacto/#cotizar">¡Cotiza ahora!</a></div>'
+        % (TEL, PHONE, A, svg("facebook"), svg("instagram"), li(svc), li(emp), svg("pin"), svg("phone"), TEL, PHONE, svg("mail"), EMAIL, EMAIL, svg("clock"), svg("whatsapp"), TEL, svg("phone")))
 
 
 PREVIEW_CSS = """

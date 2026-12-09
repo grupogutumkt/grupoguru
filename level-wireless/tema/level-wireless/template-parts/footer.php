@@ -21,7 +21,7 @@ $services = array(
 		<div class="lvw-footer__cta">
 			<div>
 				<p class="lvw-footer__eyebrow"><?php esc_html_e( '¿Listo para conectar tu empresa?', 'level-wireless' ); ?></p>
-				<p class="lvw-footer__cta-title"><?php esc_html_e( 'Prueba nuestro servicio sin costo e instálalo en 24 a 72 horas.', 'level-wireless' ); ?></p>
+				<p class="lvw-footer__cta-title"><?php echo wp_kses( __( 'Prueba nuestro servicio <em>sin costo</em> e instálalo en 24 a 72 horas.', 'level-wireless' ), array( 'em' => array() ) ); ?></p>
 			</div>
 			<div class="lvw-footer__cta-actions">
 				<a class="lvw-btn" href="<?php echo esc_url( lvw_page_url( 'contacto' ) . '#cotizar' ); ?>"><?php esc_html_e( 'Solicita tu prueba gratis', 'level-wireless' ); ?></a>

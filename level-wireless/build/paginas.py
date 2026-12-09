@@ -33,6 +33,7 @@ ADDRESS = "Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª, Fracc. El Paraíso, 221
 PHONE = "+52 (664) 641 0640"
 TEL = "tel:+526646410640"
 EMAIL = "info@levelwireless.mx"
+WA = "https://wa.me/526646410640?text=" + "Hola%20Level%20Wireless%2C%20quiero%20cotizar%20internet%20para%20mi%20empresa."
 COTIZAR = U("contacto") + "#cotizar"
 
 
@@ -974,9 +975,11 @@ def p_contacto():
             con(
                 con(kicker("Visítanos"), heading("Oficinas en <em>Tijuana</em>, B.C.", "h2"),
                     text("<p>%s</p><p><strong>Horario:</strong> lunes a viernes de 9:00 a 18:00 h.<br><strong>Soporte técnico:</strong> 24 horas, 365 días.</p>" % ADDRESS, "lvw-lead"),
-                    button("Cómo llegar", "https://www.google.com/maps/search/?api=1&query=Blvd.+Gustavo+Diaz+Ordaz+12415+El+Paraiso+Tijuana", external=True),
+                    con(button("Cómo llegar", "https://www.google.com/maps/search/?api=1&query=Blvd.+Gustavo+Diaz+Ordaz+12415+El+Paraiso+Tijuana", external=True),
+                        button("WhatsApp", WA, "lvw-btn--wa", external=True),
+                        row=True, gap=14, extra={"flex_direction_mobile": "row", "flex_wrap": "wrap"}),
                     width=40, gap=20, cls="lvw-reveal-left"),
-                con(gmap(ADDRESS), width=60, cls="lvw-reveal-right"),
+                con(shortcode("[lvw_mapa_oficinas]"), width=60, cls="lvw-reveal-right"),
                 row=True, gap=50, align="center",
             ),
             cls="lvw-section lvw-section--alt", anchor="ubicacion",

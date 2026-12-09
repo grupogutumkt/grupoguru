@@ -120,3 +120,37 @@ function lvw_services_carousel_html() {
 	return $out . '</div></div></div>';
 }
 add_shortcode( 'lvw_servicios_carrusel', 'lvw_services_carousel_html' );
+
+/**
+ * Tarjeta de ubicación: [lvw_mapa_oficinas]
+ * Mapa ilustrado (imagen del tema) con pin animado, dirección y accesos a Google Maps, Waze y WhatsApp.
+ * No usa iframes: siempre carga, es más rápida y no instala cookies de terceros.
+ */
+function lvw_wa_url( $msg = 'Hola Level Wireless, quiero cotizar internet para mi empresa.' ) {
+	$n = preg_replace( '/\D+/', '', (string) lvw_info( 'whatsapp' ) );
+	return $n ? 'https://wa.me/' . $n . '?text=' . rawurlencode( $msg ) : '';
+}
+
+function lvw_office_map_html() {
+	$i     = lvw_info();
+	$q     = rawurlencode( $i['street'] . ', ' . $i['colony'] . ', ' . $i['zip'] . ' ' . $i['city'] . ', ' . $i['region_code'] );
+	$waze  = 'https://waze.com/ul?q=' . $q . '&navigate=yes';
+	$wa    = lvw_wa_url( 'Hola Level Wireless, quiero visitar sus oficinas.' );
+	$ext   = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>';
+	$out   = '<div class="lvw-mapcard">';
+	$out  .= sprintf(
+		'<img class="lvw-mapcard__bg" src="%s" alt="%s" width="1400" height="920" loading="lazy" decoding="async">',
+		esc_url( LVW_URI . 'assets/img/mapa-oficinas-level-wireless-tijuana.jpg' ),
+		esc_attr__( 'Mapa de ubicación de las oficinas de Level Wireless en Tijuana', 'level-wireless' )
+	);
+	$out .= '<a class="lvw-mapcard__pin" href="' . esc_url( $i['maps_url'] ) . '" target="_blank" rel="noopener" aria-label="' . esc_attr__( 'Ver en Google Maps', 'level-wireless' ) . '"><span class="lvw-mapcard__tag">' . esc_html( $i['name'] ) . '</span><i></i></a>';
+	$out .= '<div class="lvw-mapcard__info"><b>' . esc_html( $i['street'] ) . '</b><span>' . esc_html( $i['colony'] . ', ' . $i['zip'] . ' ' . $i['city'] . ', ' . $i['region_code'] ) . '</span>';
+	$out .= '<div class="lvw-mapcard__links">';
+	$out .= '<a href="' . esc_url( $i['maps_url'] ) . '" target="_blank" rel="noopener">Google Maps ' . $ext . '</a>';
+	$out .= '<a href="' . esc_url( $waze ) . '" target="_blank" rel="noopener">Waze ' . $ext . '</a>';
+	if ( $wa ) {
+		$out .= '<a class="is-wa" href="' . esc_url( $wa ) . '" target="_blank" rel="noopener">WhatsApp ' . $ext . '</a>';
+	}
+	return $out . '</div></div></div>';
+}
+add_shortcode( 'lvw_mapa_oficinas', 'lvw_office_map_html' );

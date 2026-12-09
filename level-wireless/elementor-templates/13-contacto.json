@@ -421,7 +421,7 @@
    "isInner": false
   },
   {
-   "id": "513fe0f",
+   "id": "7279c10",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -439,7 +439,7 @@
    },
    "elements": [
     {
-     "id": "3ea53cc",
+     "id": "c44826b",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -465,7 +465,7 @@
      },
      "elements": [
       {
-       "id": "4135d40",
+       "id": "175e81f",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -534,27 +534,73 @@
          "elements": []
         },
         {
-         "id": "7208ab7",
-         "elType": "widget",
-         "widgetType": "button",
+         "id": "8d633bc",
+         "elType": "container",
          "settings": {
-          "text": "Cómo llegar",
-          "link": {
-           "url": "https://www.google.com/maps/search/?api=1&query=Blvd.+Gustavo+Diaz+Ordaz+12415+El+Paraiso+Tijuana",
-           "is_external": "on",
-           "nofollow": "",
-           "custom_attributes": ""
+          "content_width": "boxed",
+          "flex_direction": "row",
+          "flex_direction_mobile": "row",
+          "flex_gap": {
+           "unit": "px",
+           "size": 14,
+           "column": "14",
+           "row": "14",
+           "isLinked": true
           },
-          "size": "md",
-          "_css_classes": "lvw-btnw"
+          "padding": {
+           "unit": "px",
+           "top": "0",
+           "right": "0",
+           "bottom": "0",
+           "left": "0",
+           "isLinked": true
+          },
+          "flex_wrap": "wrap",
+          "css_classes": "lvw-row"
          },
-         "elements": []
+         "elements": [
+          {
+           "id": "7208ab7",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "Cómo llegar",
+            "link": {
+             "url": "https://www.google.com/maps/search/?api=1&query=Blvd.+Gustavo+Diaz+Ordaz+12415+El+Paraiso+Tijuana",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "size": "md",
+            "_css_classes": "lvw-btnw"
+           },
+           "elements": []
+          },
+          {
+           "id": "4135d40",
+           "elType": "widget",
+           "widgetType": "button",
+           "settings": {
+            "text": "WhatsApp",
+            "link": {
+             "url": "https://wa.me/526646410640?text=Hola%20Level%20Wireless%2C%20quiero%20cotizar%20internet%20para%20mi%20empresa.",
+             "is_external": "on",
+             "nofollow": "",
+             "custom_attributes": ""
+            },
+            "size": "md",
+            "_css_classes": "lvw-btnw lvw-btn--wa"
+           },
+           "elements": []
+          }
+         ],
+         "isInner": true
         }
        ],
        "isInner": true
       },
       {
-       "id": "175e81f",
+       "id": "513fe0f",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -584,20 +630,11 @@
        },
        "elements": [
         {
-         "id": "8d633bc",
+         "id": "3ea53cc",
          "elType": "widget",
-         "widgetType": "google_maps",
+         "widgetType": "shortcode",
          "settings": {
-          "address": "Blvd. Gustavo Díaz Ordaz 12415, Int. 4M-6ª, Fracc. El Paraíso, 22106 Tijuana, B.C., México",
-          "zoom": {
-           "unit": "px",
-           "size": 15
-          },
-          "height": {
-           "unit": "px",
-           "size": 460
-          },
-          "_css_classes": "lvw-map"
+          "shortcode": "[lvw_mapa_oficinas]"
          },
          "elements": []
         }

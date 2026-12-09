@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LVW_VERSION', '1.0.15' );
+define( 'LVW_VERSION', '1.0.16' );
 define( 'LVW_DIR', trailingslashit( get_stylesheet_directory() ) );
 define( 'LVW_URI', trailingslashit( get_stylesheet_directory_uri() ) );
 
@@ -31,7 +31,7 @@ function lvw_info( $key = null ) {
 			'country'     => 'MX',
 			'phone'       => '+52 (664) 641 0640',
 			'phone_e164'  => '+526646410640',
-			'whatsapp'    => '', // Ej. 526646410640 (sin + ni espacios) para mostrar el botón de WhatsApp.
+			'whatsapp'    => '526646410640', // Número de WhatsApp (sin + ni espacios). Vacío = sin botones de WhatsApp.
 			'email'       => 'info@levelwireless.mx',
 			'lat'         => '', // Coordenadas exactas de Google Maps (ej. 32.50). Si se dejan vacías no se publican.
 			'lng'         => '',

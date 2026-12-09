@@ -320,6 +320,7 @@ add_action(
 			lvw_migrate_plan_titles( $data );
 			lvw_migrate_main_titles( $data );
 			lvw_migrate_cobertura_mapa( $data );
+			lvw_migrate_ubicacion( $data );
 			lvw_fix_layout( $data );
 			update_post_meta( $id, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
 			delete_post_meta( $id, '_elementor_css' );
@@ -342,6 +343,85 @@ function lvw_migrate_home_1_0_11( &$elements ) {
 		return;
 	}
 	lvw_services_grid_to_carousel( $elements );
+}
+
+/**
+ * 1.0.16 (contacto): el mapa de Google (iframe) se cambia por la tarjeta [lvw_mapa_oficinas]
+ * y junto a «Cómo llegar» se agrega el botón de WhatsApp. Idempotente.
+ */
+function lvw_migrate_ubicacion( &$elements ) {
+	if ( ! is_array( $elements ) ) {
+		return;
+	}
+	$wa = function_exists( 'lvw_wa_url' ) ? lvw_wa_url() : '';
+	foreach ( $elements as &$el ) {
+		if ( ! is_array( $el ) ) {
+			continue;
+		}
+		if ( isset( $el['widgetType'] ) && 'google_maps' === $el['widgetType'] ) {
+			$el = array(
+				'id'         => substr( md5( uniqid( 'lvw', true ) ), 0, 7 ),
+				'elType'     => 'widget',
+				'widgetType' => 'shortcode',
+				'settings'   => array( 'shortcode' => '[lvw_mapa_oficinas]' ),
+				'elements'   => array(),
+			);
+			continue;
+		}
+		if ( $wa && isset( $el['widgetType'], $el['settings']['text'] ) && 'button' === $el['widgetType'] && 'Cómo llegar' === trim( (string) $el['settings']['text'] ) ) {
+			$btn = $el;
+			$el  = array(
+				'id'       => substr( md5( uniqid( 'lvw', true ) ), 0, 7 ),
+				'elType'   => 'container',
+				'isInner'  => true,
+				'settings' => array(
+					'content_width'         => 'boxed',
+					'flex_direction'        => 'row',
+					'flex_direction_mobile' => 'row',
+					'flex_wrap'             => 'wrap',
+					'flex_gap'              => array( 'unit' => 'px', 'size' => 14, 'column' => '14', 'row' => '14', 'isLinked' => true ),
+					'padding'               => array( 'unit' => 'px', 'top' => '0', 'right' => '0', 'bottom' => '0', 'left' => '0', 'isLinked' => true ),
+					'css_classes'           => 'lvw-row',
+				),
+				'elements' => array(
+					$btn,
+					array(
+						'id'         => substr( md5( uniqid( 'lvw', true ) ), 0, 7 ),
+						'elType'     => 'widget',
+						'widgetType' => 'button',
+						'settings'   => array(
+							'text'         => 'WhatsApp',
+							'link'         => array( 'url' => $wa, 'is_external' => 'on', 'nofollow' => '', 'custom_attributes' => '' ),
+							'size'         => 'md',
+							'_css_classes' => 'lvw-btnw lvw-btn--wa',
+						),
+						'elements'   => array(),
+					),
+				),
+			);
+			continue;
+		}
+		if ( isset( $el['elements'] ) ) {
+			// Ya migrado: la fila de botones contiene WhatsApp; no volver a envolver.
+			if ( false !== strpos( (string) wp_json_encode( $el['elements'] ), 'lvw-btn--wa' ) ) {
+				lvw_migrate_ubicacion_maps_only( $el['elements'] );
+				continue;
+			}
+			lvw_migrate_ubicacion( $el['elements'] );
+		}
+	}
+	unset( $el );
+}
+
+function lvw_migrate_ubicacion_maps_only( &$elements ) {
+	foreach ( $elements as &$el ) {
+		if ( is_array( $el ) && isset( $el['widgetType'] ) && 'google_maps' === $el['widgetType'] ) {
+			$el = array( 'id' => substr( md5( uniqid( 'lvw', true ) ), 0, 7 ), 'elType' => 'widget', 'widgetType' => 'shortcode', 'settings' => array( 'shortcode' => '[lvw_mapa_oficinas]' ), 'elements' => array() );
+		} elseif ( is_array( $el ) && isset( $el['elements'] ) ) {
+			lvw_migrate_ubicacion_maps_only( $el['elements'] );
+		}
+	}
+	unset( $el );
 }
 
 /**
