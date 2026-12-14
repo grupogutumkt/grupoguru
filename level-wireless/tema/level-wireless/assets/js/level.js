@@ -359,7 +359,32 @@
     });
   }
 
+  // Anti-spam: campo trampa + marca de JavaScript + tiempo de llenado (lo valida inc/antispam.php).
+  var lvwT0 = Date.now();
+  function lvwHidden(form, name, value) {
+    var i = form.querySelector('input[name="' + name + '"]');
+    if (!i) { i = document.createElement('input'); i.type = 'hidden'; i.name = name; form.appendChild(i); }
+    i.value = value;
+  }
+  function initAntiSpam() {
+    document.querySelectorAll('form.elementor-form').forEach(function (form) {
+      if (form.querySelector('.lvw-hp')) return;
+      var w = document.createElement('div');
+      w.className = 'lvw-hp'; w.setAttribute('aria-hidden', 'true');
+      w.style.cssText = 'position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden';
+      w.innerHTML = '<label>Sitio web<input type="text" name="lvw_web" tabindex="-1" autocomplete="off" value=""></label>';
+      form.appendChild(w);
+    });
+  }
+  document.addEventListener('submit', function (e) {
+    var form = e.target;
+    if (!form || !form.classList || !form.classList.contains('elementor-form')) return;
+    lvwHidden(form, 'lvw_js', '1');
+    lvwHidden(form, 'lvw_t', ((Date.now() - lvwT0) / 1000).toFixed(1));
+  }, true);
+
   function initAll() {
+    initAntiSpam();
     initHeader();
     document.querySelectorAll('.lvw-hero').forEach(initHero);
     document.querySelectorAll('.lvw-svc-carousel').forEach(initSvcCarousel);

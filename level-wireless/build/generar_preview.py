@@ -178,6 +178,8 @@ def render_form(s):
     f = []
     for fl in s["form_fields"]:
         t, req = fl["field_type"], ' required' if fl.get("required") else ""
+        if t == "honeypot":
+            continue  # en WordPress lo oculta Elementor
         lab = '<label class="elementor-field-label" for="f-%s">%s</label>' % (fl["custom_id"], esc(fl["field_label"]))
         if t == "select":
             ctrl = '<div class="elementor-select-wrapper"><select id="f-%s" class="elementor-field elementor-field-textual"%s><option value="">Selecciona una opción</option>%s</select></div>' % (

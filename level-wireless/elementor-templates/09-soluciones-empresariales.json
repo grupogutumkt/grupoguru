@@ -4,7 +4,7 @@
  "type": "page",
  "content": [
   {
-   "id": "bab62b1",
+   "id": "c736fb9",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -45,7 +45,7 @@
    },
    "elements": [
     {
-     "id": "b95efe9",
+     "id": "c3e9f36",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -55,7 +55,7 @@
      "elements": []
     },
     {
-     "id": "9f1b31f",
+     "id": "8b88f71",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -66,7 +66,7 @@
      "elements": []
     },
     {
-     "id": "85e2417",
+     "id": "bab62b1",
      "elType": "widget",
      "widgetType": "heading",
      "settings": {
@@ -77,7 +77,7 @@
      "elements": []
     },
     {
-     "id": "951aa0f",
+     "id": "c4b4ccd",
      "elType": "widget",
      "widgetType": "text-editor",
      "settings": {
@@ -87,7 +87,7 @@
      "elements": []
     },
     {
-     "id": "3032895",
+     "id": "332a928",
      "elType": "widget",
      "widgetType": "html",
      "settings": {
@@ -97,7 +97,7 @@
      "elements": []
     },
     {
-     "id": "8b88f71",
+     "id": "ce3d1d6",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -123,7 +123,7 @@
      },
      "elements": [
       {
-       "id": "7fb437b",
+       "id": "d4faa4c",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
@@ -140,7 +140,7 @@
        "elements": []
       },
       {
-       "id": "c3e9f36",
+       "id": "939448d",
        "elType": "widget",
        "widgetType": "button",
        "settings": {
@@ -163,7 +163,7 @@
    "isInner": false
   },
   {
-   "id": "ae98eb0",
+   "id": "12980d2",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -180,7 +180,7 @@
    },
    "elements": [
     {
-     "id": "c3571c7",
+     "id": "4b4f1ec",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -206,7 +206,7 @@
      },
      "elements": [
       {
-       "id": "0f75eab",
+       "id": "c3571c7",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -243,7 +243,7 @@
        },
        "elements": [
         {
-         "id": "c4b4ccd",
+         "id": "9a243f0",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -254,7 +254,7 @@
          "elements": []
         },
         {
-         "id": "332a928",
+         "id": "4a7048d",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -265,7 +265,7 @@
          "elements": []
         },
         {
-         "id": "d4faa4c",
+         "id": "e78a543",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -275,13 +275,13 @@
          "elements": []
         },
         {
-         "id": "4a7048d",
+         "id": "0653dfe",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
           "icon_list": [
            {
-            "_id": "939448d",
+            "_id": "ef77190",
             "text": "Diagnóstico y diseño de red sin costo",
             "selected_icon": {
              "value": "fas fa-check",
@@ -289,7 +289,7 @@
             }
            },
            {
-            "_id": "ce3d1d6",
+            "_id": "f67e67f",
             "text": "Instalación certificada y documentada",
             "selected_icon": {
              "value": "fas fa-check",
@@ -297,7 +297,7 @@
             }
            },
            {
-            "_id": "c736fb9",
+            "_id": "0f75eab",
             "text": "Administración y monitoreo remoto",
             "selected_icon": {
              "value": "fas fa-check",
@@ -305,7 +305,7 @@
             }
            },
            {
-            "_id": "9a243f0",
+            "_id": "0a41765",
             "text": "Soporte técnico 24/7",
             "selected_icon": {
              "value": "fas fa-check",
@@ -322,7 +322,7 @@
          "elements": []
         },
         {
-         "id": "f67e67f",
+         "id": "52214fa",
          "elType": "container",
          "settings": {
           "content_width": "boxed",
@@ -348,7 +348,7 @@
          },
          "elements": [
           {
-           "id": "e78a543",
+           "id": "dde6a77",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -365,7 +365,7 @@
            "elements": []
           },
           {
-           "id": "ef77190",
+           "id": "90a1665",
            "elType": "widget",
            "widgetType": "button",
            "settings": {
@@ -388,7 +388,7 @@
        "isInner": true
       },
       {
-       "id": "52214fa",
+       "id": "857e4d7",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -418,7 +418,7 @@
        },
        "elements": [
         {
-         "id": "0a41765",
+         "id": "ae98eb0",
          "elType": "widget",
          "widgetType": "image",
          "settings": {
@@ -434,7 +434,7 @@
          "elements": []
         },
         {
-         "id": "90a1665",
+         "id": "2afe9d7",
          "elType": "container",
          "settings": {
           "content_width": "boxed",
@@ -451,7 +451,7 @@
          },
          "elements": [
           {
-           "id": "0653dfe",
+           "id": "4eb9257",
            "elType": "widget",
            "widgetType": "heading",
            "settings": {
@@ -462,7 +462,7 @@
            "elements": []
           },
           {
-           "id": "dde6a77",
+           "id": "1c025b5",
            "elType": "widget",
            "widgetType": "text-editor",
            "settings": {
@@ -483,7 +483,7 @@
    "isInner": false
   },
   {
-   "id": "4594a30",
+   "id": "41e6df9",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -507,7 +507,7 @@
    },
    "elements": [
     {
-     "id": "2afe9d7",
+     "id": "a5d46ed",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -532,7 +532,7 @@
      },
      "elements": [
       {
-       "id": "4eb9257",
+       "id": "6d80fd7",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -544,7 +544,7 @@
        "elements": []
       },
       {
-       "id": "1c025b5",
+       "id": "c6cccf6",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -559,7 +559,7 @@
      "isInner": true
     },
     {
-     "id": "f2aa8a4",
+     "id": "e4c1685",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -584,156 +584,6 @@
       }
      },
      "elements": [
-      {
-       "id": "4b4f1ec",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "width": {
-         "unit": "%",
-         "size": 30
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 47
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "_lvw_w": "1"
-       },
-       "elements": [
-        {
-         "id": "857e4d7",
-         "elType": "widget",
-         "widgetType": "icon-box",
-         "settings": {
-          "selected_icon": {
-           "value": "fas fa-project-diagram",
-           "library": "fa-solid"
-          },
-          "title_text": "Redes empresariales",
-          "description_text": "Diseño LAN/WAN, switches administrables, VLAN, firewall y segmentación segura.",
-          "title_size": "h3",
-          "position": "top",
-          "view": "default",
-          "_css_classes": "lvw-feature"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "6d80fd7",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "width": {
-         "unit": "%",
-         "size": 30
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 47
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "_lvw_w": "1"
-       },
-       "elements": [
-        {
-         "id": "12980d2",
-         "elType": "widget",
-         "widgetType": "icon-box",
-         "settings": {
-          "selected_icon": {
-           "value": "fas fa-wifi",
-           "library": "fa-solid"
-          },
-          "title_text": "Smart Wi-Fi",
-          "description_text": "Cobertura total, red de invitados, portal cautivo y administración en la nube.",
-          "title_size": "h3",
-          "position": "top",
-          "view": "default",
-          "_css_classes": "lvw-feature"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "a5d46ed",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "width": {
-         "unit": "%",
-         "size": 30
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 47
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "_lvw_w": "1"
-       },
-       "elements": [
-        {
-         "id": "c6cccf6",
-         "elType": "widget",
-         "widgetType": "icon-box",
-         "settings": {
-          "selected_icon": {
-           "value": "fas fa-video",
-           "library": "fa-solid"
-          },
-          "title_text": "Videovigilancia IP",
-          "description_text": "Cámaras de alta definición, grabación y monitoreo remoto las 24 horas.",
-          "title_size": "h3",
-          "position": "top",
-          "view": "default",
-          "_css_classes": "lvw-feature"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
       {
        "id": "950b65d",
        "elType": "container",
@@ -769,11 +619,11 @@
          "widgetType": "icon-box",
          "settings": {
           "selected_icon": {
-           "value": "fas fa-cloud",
+           "value": "fas fa-project-diagram",
            "library": "fa-solid"
           },
-          "title_text": "Cloud Enlace",
-          "description_text": "Conexión privada y segura a la nube y a centros de datos.",
+          "title_text": "Redes empresariales",
+          "description_text": "Diseño LAN/WAN, switches administrables, VLAN, firewall y segmentación segura.",
           "title_size": "h3",
           "position": "top",
           "view": "default",
@@ -819,11 +669,11 @@
          "widgetType": "icon-box",
          "settings": {
           "selected_icon": {
-           "value": "fas fa-random",
+           "value": "fas fa-wifi",
            "library": "fa-solid"
           },
-          "title_text": "Alta disponibilidad",
-          "description_text": "Doble enlace con conmutación automática para continuidad de negocio.",
+          "title_text": "Smart Wi-Fi",
+          "description_text": "Cobertura total, red de invitados, portal cautivo y administración en la nube.",
           "title_size": "h3",
           "position": "top",
           "view": "default",
@@ -869,6 +719,156 @@
          "widgetType": "icon-box",
          "settings": {
           "selected_icon": {
+           "value": "fas fa-video",
+           "library": "fa-solid"
+          },
+          "title_text": "Videovigilancia IP",
+          "description_text": "Cámaras de alta definición, grabación y monitoreo remoto las 24 horas.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "4594a30",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 30
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_lvw_w": "1"
+       },
+       "elements": [
+        {
+         "id": "f2aa8a4",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-cloud",
+           "library": "fa-solid"
+          },
+          "title_text": "Cloud Enlace",
+          "description_text": "Conexión privada y segura a la nube y a centros de datos.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "18c02dd",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 30
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_lvw_w": "1"
+       },
+       "elements": [
+        {
+         "id": "af8ef34",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
+           "value": "fas fa-random",
+           "library": "fa-solid"
+          },
+          "title_text": "Alta disponibilidad",
+          "description_text": "Doble enlace con conmutación automática para continuidad de negocio.",
+          "title_size": "h3",
+          "position": "top",
+          "view": "default",
+          "_css_classes": "lvw-feature"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "e11b808",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "width": {
+         "unit": "%",
+         "size": 30
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_lvw_w": "1"
+       },
+       "elements": [
+        {
+         "id": "89928eb",
+         "elType": "widget",
+         "widgetType": "icon-box",
+         "settings": {
+          "selected_icon": {
            "value": "fas fa-network-wired",
            "library": "fa-solid"
           },
@@ -891,7 +891,7 @@
    "isInner": false
   },
   {
-   "id": "df051a8",
+   "id": "3e09250",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -908,7 +908,7 @@
    },
    "elements": [
     {
-     "id": "4fb27be",
+     "id": "30829d3",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -934,7 +934,7 @@
      },
      "elements": [
       {
-       "id": "18c02dd",
+       "id": "6b7f516",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -964,7 +964,7 @@
        },
        "elements": [
         {
-         "id": "af8ef34",
+         "id": "f72ee9b",
          "elType": "widget",
          "widgetType": "image",
          "settings": {
@@ -983,7 +983,7 @@
        "isInner": true
       },
       {
-       "id": "c0147d4",
+       "id": "24def9c",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1020,7 +1020,7 @@
        },
        "elements": [
         {
-         "id": "89928eb",
+         "id": "2e57844",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1031,7 +1031,7 @@
          "elements": []
         },
         {
-         "id": "e11b808",
+         "id": "a6608c2",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1042,13 +1042,13 @@
          "elements": []
         },
         {
-         "id": "a6608c2",
+         "id": "3408fe2",
          "elType": "widget",
          "widgetType": "icon-list",
          "settings": {
           "icon_list": [
            {
-            "_id": "e4c1685",
+            "_id": "c0147d4",
             "text": "<strong>Oficinas corporativas:</strong> red cableada e inalámbrica de alto desempeño.",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1056,7 +1056,7 @@
             }
            },
            {
-            "_id": "41e6df9",
+            "_id": "4fb27be",
             "text": "<strong>Plantas industriales:</strong> Wi-Fi en naves, cámaras perimetrales y redes segmentadas.",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1064,7 +1064,7 @@
             }
            },
            {
-            "_id": "f72ee9b",
+            "_id": "df051a8",
             "text": "<strong>Hoteles y restaurantes:</strong> Wi-Fi para huéspedes con portal de marca.",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1072,7 +1072,7 @@
             }
            },
            {
-            "_id": "6b7f516",
+            "_id": "34b1445",
             "text": "<strong>Comercios y cadenas:</strong> videovigilancia centralizada de todas las sucursales.",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1080,7 +1080,7 @@
             }
            },
            {
-            "_id": "2e57844",
+            "_id": "bf298d7",
             "text": "<strong>Escuelas y universidades:</strong> cobertura total en aulas y áreas comunes.",
             "selected_icon": {
              "value": "fas fa-check",
@@ -1106,7 +1106,7 @@
    "isInner": false
   },
   {
-   "id": "21aea52",
+   "id": "29aa906",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1130,7 +1130,7 @@
    },
    "elements": [
     {
-     "id": "3408fe2",
+     "id": "4982409",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1155,7 +1155,7 @@
      },
      "elements": [
       {
-       "id": "34b1445",
+       "id": "63bf285",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1167,7 +1167,7 @@
        "elements": []
       },
       {
-       "id": "bf298d7",
+       "id": "7aae251",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1182,7 +1182,7 @@
      "isInner": true
     },
     {
-     "id": "4ef0f9f",
+     "id": "c4f7878",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1207,126 +1207,6 @@
       }
      },
      "elements": [
-      {
-       "id": "3e09250",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "css_classes": "lvw-step",
-        "width": {
-         "unit": "%",
-         "size": 22
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 47
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "flex_gap": {
-         "unit": "px",
-         "size": 8,
-         "column": "8",
-         "row": "8",
-         "isLinked": true
-        },
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "_lvw_w": "1"
-       },
-       "elements": [
-        {
-         "id": "24def9c",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "Diagnóstico sin costo",
-          "header_size": "h3",
-          "_css_classes": "lvw-title"
-         },
-         "elements": []
-        },
-        {
-         "id": "30829d3",
-         "elType": "widget",
-         "widgetType": "text-editor",
-         "settings": {
-          "editor": "<p>Analizamos tu ubicación, número de usuarios y aplicaciones críticas para definir la mejor tecnología.</p>"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
-      {
-       "id": "4982409",
-       "elType": "container",
-       "settings": {
-        "content_width": "full",
-        "flex_direction": "column",
-        "css_classes": "lvw-step",
-        "width": {
-         "unit": "%",
-         "size": 22
-        },
-        "width_tablet": {
-         "unit": "%",
-         "size": 47
-        },
-        "width_mobile": {
-         "unit": "%",
-         "size": 100
-        },
-        "flex_gap": {
-         "unit": "px",
-         "size": 8,
-         "column": "8",
-         "row": "8",
-         "isLinked": true
-        },
-        "padding": {
-         "unit": "px",
-         "top": "0",
-         "right": "0",
-         "bottom": "0",
-         "left": "0",
-         "isLinked": true
-        },
-        "_lvw_w": "1"
-       },
-       "elements": [
-        {
-         "id": "63bf285",
-         "elType": "widget",
-         "widgetType": "heading",
-         "settings": {
-          "title": "Prueba gratuita",
-          "header_size": "h3",
-          "_css_classes": "lvw-title"
-         },
-         "elements": []
-        },
-        {
-         "id": "7aae251",
-         "elType": "widget",
-         "widgetType": "text-editor",
-         "settings": {
-          "editor": "<p>Instalamos un enlace de prueba para que compruebes la velocidad y estabilidad antes de decidir.</p>"
-         },
-         "elements": []
-        }
-       ],
-       "isInner": true
-      },
       {
        "id": "5fc0534",
        "elType": "container",
@@ -1369,7 +1249,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Instalación en 24-72 h",
+          "title": "Diagnóstico sin costo",
           "header_size": "h3",
           "_css_classes": "lvw-title"
          },
@@ -1380,7 +1260,7 @@
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
-          "editor": "<p>Nuestros técnicos certificados dejan tu enlace operando y documentado, sin interrumpir tu negocio.</p>"
+          "editor": "<p>Analizamos tu ubicación, número de usuarios y aplicaciones críticas para definir la mejor tecnología.</p>"
          },
          "elements": []
         }
@@ -1429,7 +1309,7 @@
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
-          "title": "Monitoreo y soporte 24/7",
+          "title": "Prueba gratuita",
           "header_size": "h3",
           "_css_classes": "lvw-title"
          },
@@ -1437,6 +1317,126 @@
         },
         {
          "id": "56712e7",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Instalamos un enlace de prueba para que compruebes la velocidad y estabilidad antes de decidir.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "1d335f6",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "lvw-step",
+        "width": {
+         "unit": "%",
+         "size": 22
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 8,
+         "column": "8",
+         "row": "8",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_lvw_w": "1"
+       },
+       "elements": [
+        {
+         "id": "4ef0f9f",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Instalación en 24-72 h",
+          "header_size": "h3",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "21aea52",
+         "elType": "widget",
+         "widgetType": "text-editor",
+         "settings": {
+          "editor": "<p>Nuestros técnicos certificados dejan tu enlace operando y documentado, sin interrumpir tu negocio.</p>"
+         },
+         "elements": []
+        }
+       ],
+       "isInner": true
+      },
+      {
+       "id": "b11b78e",
+       "elType": "container",
+       "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "css_classes": "lvw-step",
+        "width": {
+         "unit": "%",
+         "size": 22
+        },
+        "width_tablet": {
+         "unit": "%",
+         "size": 47
+        },
+        "width_mobile": {
+         "unit": "%",
+         "size": 100
+        },
+        "flex_gap": {
+         "unit": "px",
+         "size": 8,
+         "column": "8",
+         "row": "8",
+         "isLinked": true
+        },
+        "padding": {
+         "unit": "px",
+         "top": "0",
+         "right": "0",
+         "bottom": "0",
+         "left": "0",
+         "isLinked": true
+        },
+        "_lvw_w": "1"
+       },
+       "elements": [
+        {
+         "id": "3d86edd",
+         "elType": "widget",
+         "widgetType": "heading",
+         "settings": {
+          "title": "Monitoreo y soporte 24/7",
+          "header_size": "h3",
+          "_css_classes": "lvw-title"
+         },
+         "elements": []
+        },
+        {
+         "id": "a014e1c",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1454,7 +1454,7 @@
    "isInner": false
   },
   {
-   "id": "20ed112",
+   "id": "658035d",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1472,7 +1472,7 @@
    },
    "elements": [
     {
-     "id": "b871ee3",
+     "id": "fad20a7",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1497,7 +1497,7 @@
      },
      "elements": [
       {
-       "id": "c4f7878",
+       "id": "2fb11bc",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1534,7 +1534,7 @@
        },
        "elements": [
         {
-         "id": "1d335f6",
+         "id": "c5345a2",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1545,7 +1545,7 @@
          "elements": []
         },
         {
-         "id": "3d86edd",
+         "id": "78b270f",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1556,7 +1556,7 @@
          "elements": []
         },
         {
-         "id": "a014e1c",
+         "id": "1c75616",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1566,7 +1566,7 @@
          "elements": []
         },
         {
-         "id": "b11b78e",
+         "id": "3aee75c",
          "elType": "widget",
          "widgetType": "button",
          "settings": {
@@ -1586,7 +1586,7 @@
        "isInner": true
       },
       {
-       "id": "2fb11bc",
+       "id": "6b9f543",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1616,28 +1616,28 @@
        },
        "elements": [
         {
-         "id": "3aee75c",
+         "id": "68d2d5f",
          "elType": "widget",
          "widgetType": "accordion",
          "settings": {
           "tabs": [
            {
-            "_id": "29aa906",
+            "_id": "b871ee3",
             "tab_title": "¿Instalan cableado estructurado?",
             "tab_content": "<p>Sí. Diseñamos e instalamos cableado estructurado categoría 6 y 6A, fibra interna, racks y gabinetes, con certificación y documentación de cada nodo.</p>"
            },
            {
-            "_id": "c5345a2",
+            "_id": "20ed112",
             "tab_title": "¿Qué es Smart Wi-Fi?",
             "tab_content": "<p>Es una red inalámbrica empresarial administrada en la nube: cobertura total, roaming entre puntos de acceso, red de invitados con portal cautivo y analítica de uso.</p>"
            },
            {
-            "_id": "78b270f",
+            "_id": "fca6688",
             "tab_title": "¿Pueden monitorear mis cámaras de forma remota?",
             "tab_content": "<p>Sí. Nuestras soluciones de videovigilancia IP permiten ver tus cámaras en vivo y consultar grabaciones desde tu computadora o smartphone, de forma segura.</p>"
            },
            {
-            "_id": "1c75616",
+            "_id": "e1b482c",
             "tab_title": "¿Qué es Cloud Enlace?",
             "tab_content": "<p>Es un servicio de conectividad privada hacia tus aplicaciones en la nube o centros de datos, con mayor seguridad y desempeño que una conexión por internet pública.</p>"
            }
@@ -1665,7 +1665,7 @@
    "isInner": false
   },
   {
-   "id": "92309fa",
+   "id": "aee666b",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -1689,7 +1689,7 @@
    },
    "elements": [
     {
-     "id": "68d2d5f",
+     "id": "1951cf3",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1714,7 +1714,7 @@
      },
      "elements": [
       {
-       "id": "fca6688",
+       "id": "17123df",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1726,7 +1726,7 @@
        "elements": []
       },
       {
-       "id": "e1b482c",
+       "id": "44a5aa6",
        "elType": "widget",
        "widgetType": "heading",
        "settings": {
@@ -1741,7 +1741,7 @@
      "isInner": true
     },
     {
-     "id": "6f4deec",
+     "id": "b9d8310",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -1767,7 +1767,7 @@
      },
      "elements": [
       {
-       "id": "44a5aa6",
+       "id": "135cbfa",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1821,7 +1821,7 @@
        },
        "elements": [
         {
-         "id": "6b9f543",
+         "id": "7d72595",
          "elType": "widget",
          "widgetType": "icon",
          "settings": {
@@ -1835,7 +1835,7 @@
          "elements": []
         },
         {
-         "id": "fad20a7",
+         "id": "7511fc7",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1846,7 +1846,7 @@
          "elements": []
         },
         {
-         "id": "658035d",
+         "id": "bed9be5",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1855,7 +1855,7 @@
          "elements": []
         },
         {
-         "id": "17123df",
+         "id": "1eb595f",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1868,7 +1868,7 @@
        "isInner": true
       },
       {
-       "id": "1eb595f",
+       "id": "a0d5c83",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -1922,7 +1922,7 @@
        },
        "elements": [
         {
-         "id": "1951cf3",
+         "id": "b876595",
          "elType": "widget",
          "widgetType": "icon",
          "settings": {
@@ -1936,7 +1936,7 @@
          "elements": []
         },
         {
-         "id": "7d72595",
+         "id": "2746030",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -1947,7 +1947,7 @@
          "elements": []
         },
         {
-         "id": "7511fc7",
+         "id": "660c1f6",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1956,7 +1956,7 @@
          "elements": []
         },
         {
-         "id": "bed9be5",
+         "id": "d4ba1b4",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -1969,7 +1969,7 @@
        "isInner": true
       },
       {
-       "id": "d4ba1b4",
+       "id": "ff82680",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2023,7 +2023,7 @@
        },
        "elements": [
         {
-         "id": "135cbfa",
+         "id": "e10f4cf",
          "elType": "widget",
          "widgetType": "icon",
          "settings": {
@@ -2037,7 +2037,7 @@
          "elements": []
         },
         {
-         "id": "b876595",
+         "id": "58f2755",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2048,7 +2048,7 @@
          "elements": []
         },
         {
-         "id": "2746030",
+         "id": "ed7b09b",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2057,7 +2057,7 @@
          "elements": []
         },
         {
-         "id": "660c1f6",
+         "id": "b366c0a",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2070,7 +2070,7 @@
        "isInner": true
       },
       {
-       "id": "b366c0a",
+       "id": "6f4deec",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2124,7 +2124,7 @@
        },
        "elements": [
         {
-         "id": "a0d5c83",
+         "id": "2a63c3b",
          "elType": "widget",
          "widgetType": "icon",
          "settings": {
@@ -2138,7 +2138,7 @@
          "elements": []
         },
         {
-         "id": "e10f4cf",
+         "id": "fb383b9",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2149,7 +2149,7 @@
          "elements": []
         },
         {
-         "id": "58f2755",
+         "id": "a1a72f6",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2158,7 +2158,7 @@
          "elements": []
         },
         {
-         "id": "ed7b09b",
+         "id": "c0f858e",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2171,7 +2171,7 @@
        "isInner": true
       },
       {
-       "id": "c0f858e",
+       "id": "5e4e5f5",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2225,7 +2225,7 @@
        },
        "elements": [
         {
-         "id": "ff82680",
+         "id": "92309fa",
          "elType": "widget",
          "widgetType": "icon",
          "settings": {
@@ -2239,7 +2239,7 @@
          "elements": []
         },
         {
-         "id": "2a63c3b",
+         "id": "d63ec8b",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2250,7 +2250,7 @@
          "elements": []
         },
         {
-         "id": "fb383b9",
+         "id": "9a619b6",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2259,7 +2259,7 @@
          "elements": []
         },
         {
-         "id": "a1a72f6",
+         "id": "669005b",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2278,7 +2278,7 @@
    "isInner": false
   },
   {
-   "id": "0611405",
+   "id": "8e47fb5",
    "elType": "container",
    "settings": {
     "content_width": "boxed",
@@ -2296,7 +2296,7 @@
    },
    "elements": [
     {
-     "id": "e3ec861",
+     "id": "dca5000",
      "elType": "container",
      "settings": {
       "content_width": "boxed",
@@ -2321,7 +2321,7 @@
      },
      "elements": [
       {
-       "id": "b9d8310",
+       "id": "31e02b2",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2358,7 +2358,7 @@
        },
        "elements": [
         {
-         "id": "9a619b6",
+         "id": "96c5bfc",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2369,7 +2369,7 @@
          "elements": []
         },
         {
-         "id": "669005b",
+         "id": "080dffa",
          "elType": "widget",
          "widgetType": "heading",
          "settings": {
@@ -2380,7 +2380,7 @@
          "elements": []
         },
         {
-         "id": "5e4e5f5",
+         "id": "dee3760",
          "elType": "widget",
          "widgetType": "text-editor",
          "settings": {
@@ -2390,7 +2390,7 @@
          "elements": []
         },
         {
-         "id": "d63ec8b",
+         "id": "920d386",
          "elType": "widget",
          "widgetType": "html",
          "settings": {
@@ -2402,7 +2402,7 @@
        "isInner": true
       },
       {
-       "id": "6150683",
+       "id": "cd2a800",
        "elType": "container",
        "settings": {
         "content_width": "full",
@@ -2432,14 +2432,14 @@
        },
        "elements": [
         {
-         "id": "987342d",
+         "id": "f1e3d6e",
          "elType": "widget",
          "widgetType": "form",
          "settings": {
           "form_name": "Cotización Level Wireless",
           "form_fields": [
            {
-            "_id": "aee666b",
+            "_id": "3e5ffae",
             "custom_id": "name",
             "field_type": "text",
             "field_label": "Nombre completo",
@@ -2449,7 +2449,7 @@
             "width_mobile": "100"
            },
            {
-            "_id": "920d386",
+            "_id": "484da54",
             "custom_id": "company",
             "field_type": "text",
             "field_label": "Empresa",
@@ -2459,7 +2459,7 @@
             "width_mobile": "100"
            },
            {
-            "_id": "96c5bfc",
+            "_id": "987342d",
             "custom_id": "email",
             "field_type": "email",
             "field_label": "Correo electrónico",
@@ -2469,7 +2469,7 @@
             "width_mobile": "100"
            },
            {
-            "_id": "080dffa",
+            "_id": "6150683",
             "custom_id": "phone",
             "field_type": "tel",
             "field_label": "Teléfono",
@@ -2479,7 +2479,7 @@
             "width_mobile": "100"
            },
            {
-            "_id": "dee3760",
+            "_id": "e3ec861",
             "custom_id": "city",
             "field_type": "text",
             "field_label": "Ciudad / ubicación",
@@ -2489,7 +2489,7 @@
             "width_mobile": "100"
            },
            {
-            "_id": "31e02b2",
+            "_id": "0611405",
             "custom_id": "service",
             "field_type": "select",
             "field_label": "Servicio de interés",
@@ -2500,7 +2500,7 @@
             "field_options": "Internet dedicado y simétrico|Internet por fibra óptica|Enlace por microondas|Internet satelital|Telefonía IP (SIP)|Internet + Telefonía IP|Redes, Smart Wi-Fi o videovigilancia|Otro / asesoría"
            },
            {
-            "_id": "3e5ffae",
+            "_id": "ed6424a",
             "custom_id": "message",
             "field_type": "textarea",
             "field_label": "Mensaje",
@@ -2511,7 +2511,14 @@
             "rows": 4
            },
            {
-            "_id": "484da54",
+            "_id": "b52153d",
+            "custom_id": "hp_web",
+            "field_type": "honeypot",
+            "field_label": "Sitio web",
+            "width": "100"
+           },
+           {
+            "_id": "23090c6",
             "custom_id": "privacy",
             "field_type": "acceptance",
             "field_label": "Privacidad",

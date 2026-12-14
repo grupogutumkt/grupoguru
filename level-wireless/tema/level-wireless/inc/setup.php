@@ -321,11 +321,23 @@ add_action(
 			lvw_migrate_main_titles( $data );
 			lvw_migrate_cobertura_mapa( $data );
 			lvw_migrate_ubicacion( $data );
+			lvw_migrate_form_honeypot( $data );
 			lvw_fix_layout( $data );
 			update_post_meta( $id, '_elementor_data', wp_slash( wp_json_encode( $data ) ) );
 			delete_post_meta( $id, '_elementor_css' );
 		}
 		lvw_refresh_media();
+		// 1.0.18: anti-spam. Comentarios y pingbacks cerrados por defecto y sin el correo en las descripciones SEO.
+		update_option( 'default_comment_status', 'closed' );
+		update_option( 'default_ping_status', 'closed' );
+		update_option( 'default_pingback_flag', 0 );
+		global $wpdb;
+		$rows = $wpdb->get_results( $wpdb->prepare( "SELECT post_id, meta_key, meta_value FROM {$wpdb->postmeta} WHERE meta_key IN ('rank_math_description','rank_math_facebook_description','rank_math_twitter_description') AND meta_value LIKE %s", '%' . $wpdb->esc_like( '@levelwireless.mx' ) . '%' ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+		foreach ( (array) $rows as $r ) {
+			$new = str_replace( ' o escríbenos a info@levelwireless.mx', ' o escríbenos por WhatsApp', $r->meta_value );
+			$new = preg_replace( '/\s*[A-Za-z0-9._%+-]+@levelwireless\.mx/', '', $new );
+			update_post_meta( $r->post_id, $r->meta_key, $new );
+		}
 		// 1.0.17: icono del sitio (favicon) si aún no hay uno.
 		if ( ! get_option( 'site_icon' ) ) {
 			$icon = lvw_ensure_media( 'icono-level-wireless.png' );
@@ -350,6 +362,43 @@ function lvw_migrate_home_1_0_11( &$elements ) {
 		return;
 	}
 	lvw_services_grid_to_carousel( $elements );
+}
+
+/**
+ * 1.0.18: agrega el campo trampa nativo de Elementor Pro (honeypot) a los formularios que no lo tienen.
+ */
+function lvw_migrate_form_honeypot( &$elements ) {
+	if ( ! is_array( $elements ) ) {
+		return;
+	}
+	foreach ( $elements as &$el ) {
+		if ( ! is_array( $el ) ) {
+			continue;
+		}
+		if ( isset( $el['widgetType'], $el['settings']['form_fields'] ) && 'form' === $el['widgetType'] && is_array( $el['settings']['form_fields'] ) ) {
+			$has = false;
+			foreach ( $el['settings']['form_fields'] as $f ) {
+				if ( isset( $f['field_type'] ) && 'honeypot' === $f['field_type'] ) {
+					$has = true;
+				}
+			}
+			if ( ! $has ) {
+				$hp  = array( '_id' => substr( md5( uniqid( 'lvw', true ) ), 0, 7 ), 'custom_id' => 'hp_web', 'field_type' => 'honeypot', 'field_label' => 'Sitio web', 'width' => '100' );
+				$pos = count( $el['settings']['form_fields'] );
+				foreach ( $el['settings']['form_fields'] as $k => $f ) {
+					if ( isset( $f['field_type'] ) && 'acceptance' === $f['field_type'] ) {
+						$pos = $k;
+						break;
+					}
+				}
+				array_splice( $el['settings']['form_fields'], $pos, 0, array( $hp ) );
+			}
+		}
+		if ( isset( $el['elements'] ) ) {
+			lvw_migrate_form_honeypot( $el['elements'] );
+		}
+	}
+	unset( $el );
 }
 
 /**

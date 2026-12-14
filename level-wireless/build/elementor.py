@@ -289,6 +289,8 @@ def form(name="Cotización Level Wireless", button_text="Solicitar cotización",
         if ftype == "textarea":
             f["rows"] = 4
         ff.append(f)
+    # Campo trampa nativo de Elementor Pro: invisible para personas, los robots lo llenan.
+    ff.append({"_id": eid(), "custom_id": "hp_web", "field_type": "honeypot", "field_label": "Sitio web", "width": "100"})
     ff.append({"_id": eid(), "custom_id": "privacy", "field_type": "acceptance", "field_label": "Privacidad",
                "acceptance_text": "Acepto el aviso de privacidad de Level Wireless.", "required": "true", "width": "100"})
     return w("form", {

@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LVW_VERSION', '1.0.17' );
+define( 'LVW_VERSION', '1.0.18' );
 define( 'LVW_DIR', trailingslashit( get_stylesheet_directory() ) );
 define( 'LVW_URI', trailingslashit( get_stylesheet_directory_uri() ) );
 
@@ -55,6 +55,7 @@ require_once LVW_DIR . 'inc/helpers.php';
 require_once LVW_DIR . 'inc/shortcodes.php';
 require_once LVW_DIR . 'inc/seo.php';
 require_once LVW_DIR . 'inc/elementor.php';
+require_once LVW_DIR . 'inc/antispam.php';
 if ( is_admin() ) {
 	require_once LVW_DIR . 'inc/setup.php';
 }

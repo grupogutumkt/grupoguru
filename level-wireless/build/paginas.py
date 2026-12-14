@@ -988,7 +988,7 @@ def p_contacto():
     return {
         "group": "contacto", "title": "Contacto",
         "rm_title": "Contacto y Cotización de Internet Empresarial | Level Wireless",
-        "rm_desc": "Cotiza internet dedicado, fibra óptica o telefonía IP para tu empresa. Llámanos al +52 (664) 641 0640 o escríbenos a info@levelwireless.mx. Respuesta en 24 h.",
+        "rm_desc": "Cotiza internet dedicado, fibra óptica o telefonía IP para tu empresa. Llámanos al +52 (664) 641 0640 o escríbenos por WhatsApp. Respuesta en 24 h.",
         "kw": "cotizar internet empresarial,contratar internet para empresas,Level Wireless contacto",
         "featured": "atencion-a-clientes-soporte-tecnico.jpg", "elements": els,
     }
