@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LVW_VERSION', '1.0.19' );
+define( 'LVW_VERSION', '1.0.20' );
 define( 'LVW_DIR', trailingslashit( get_stylesheet_directory() ) );
 define( 'LVW_URI', trailingslashit( get_stylesheet_directory_uri() ) );
 
@@ -102,6 +102,7 @@ add_action(
 		wp_enqueue_script( 'lvw-swiper' );
 		wp_enqueue_style( 'lvw-main', LVW_URI . 'assets/css/level.css', array( 'hello-elementor', 'lvw-swiper' ), LVW_VERSION );
 		wp_enqueue_script( 'lvw-main', LVW_URI . 'assets/js/level.js', array( 'lvw-swiper' ), LVW_VERSION, true );
+		wp_localize_script( 'lvw-main', 'lvwAntispam', array( 'ajax' => admin_url( 'admin-ajax.php' ) ) );
 	},
 	20
 );

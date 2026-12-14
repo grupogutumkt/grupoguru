@@ -359,12 +359,103 @@
     });
   }
 
-  // Anti-spam: campo trampa + marca de JavaScript + tiempo de llenado (lo valida inc/antispam.php).
+  // Anti-spam: campo trampa + marca de JavaScript + tiempo de llenado + desafío de seguridad
+  // (pregunta visible y prueba de trabajo invisible). Todo lo valida inc/antispam.php.
   var lvwT0 = Date.now();
+  var lvwCfg = window.lvwAntispam || null; // En la vista previa estática no existe: el desafío es de demostración.
   function lvwHidden(form, name, value) {
     var i = form.querySelector('input[name="' + name + '"]');
     if (!i) { i = document.createElement('input'); i.type = 'hidden'; i.name = name; form.appendChild(i); }
     i.value = value;
+  }
+  function lvwCapBox(form) {
+    var box = form.querySelector('.lvw-cap');
+    if (box) return box;
+    box = document.createElement('div');
+    box.className = 'elementor-field-group elementor-column elementor-col-100 elementor-field-required lvw-cap';
+    box.innerHTML =
+      '<label class="elementor-field-label" for="form-field-lvw_cap">Verificación de seguridad: <span class="lvw-cap__q">cargando…</span></label>' +
+      '<div class="lvw-cap__row">' +
+        '<input type="text" inputmode="numeric" autocomplete="off" maxlength="3" name="lvw_cap" id="form-field-lvw_cap" class="elementor-field elementor-size-md elementor-field-textual" placeholder="Tu respuesta" required aria-required="true">' +
+        '<button type="button" class="lvw-cap__new" aria-label="Cambiar la pregunta" title="Cambiar la pregunta"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 4v5h-5"/></svg></button>' +
+      '</div>' +
+      '<p class="lvw-cap__status" aria-live="polite"><span class="lvw-cap__dot"></span><span class="lvw-cap__txt">Comprobando tu navegador…</span></p>' +
+      '<input type="hidden" name="lvw_cap_token" value=""><input type="hidden" name="lvw_pow" value="">';
+    var wrap = form.querySelector('.elementor-form-fields-wrapper') || form;
+    var before = wrap.querySelector('.elementor-field-type-acceptance') || wrap.querySelector('.elementor-field-type-submit');
+    wrap.insertBefore(box, before || null);
+    box.querySelector('.lvw-cap__new').addEventListener('click', function () { lvwCapLoad(form); });
+    return box;
+  }
+  function lvwCapStatus(box, state, txt) {
+    box.setAttribute('data-state', state);
+    box.querySelector('.lvw-cap__txt').textContent = txt;
+  }
+  function lvwHex(buf) {
+    var b = new Uint8Array(buf), h = '';
+    for (var i = 0; i < b.length; i++) h += (b[i] < 16 ? '0' : '') + b[i].toString(16);
+    return h;
+  }
+  function lvwZeroBits(buf) {
+    var b = new Uint8Array(buf), n = 0;
+    for (var i = 0; i < b.length; i++) {
+      if (b[i] === 0) { n += 8; continue; }
+      for (var m = 0x80; m && !(b[i] & m); m >>= 1) n++;
+      break;
+    }
+    return n;
+  }
+  // Prueba de trabajo: busca un número cuyo SHA-256 (con el id del desafío) empiece con N bits en cero.
+  function lvwPow(id, bits) {
+    if (!window.crypto || !crypto.subtle || !window.TextEncoder) return Promise.resolve('');
+    var enc = new TextEncoder(), n = 0, BATCH = 256;
+    function round() {
+      var jobs = [];
+      for (var k = 0; k < BATCH; k++) jobs.push(crypto.subtle.digest('SHA-256', enc.encode(id + ':' + (n + k))));
+      return Promise.all(jobs).then(function (res) {
+        for (var k = 0; k < res.length; k++) if (lvwZeroBits(res[k]) >= bits) return String(n + k);
+        n += BATCH;
+        return n > 4000000 ? '' : round();
+      });
+    }
+    return round();
+  }
+  function lvwCapLoad(form) {
+    var box = lvwCapBox(form);
+    var seq = (form._lvwCapSeq = (form._lvwCapSeq || 0) + 1);
+    var input = box.querySelector('input[name="lvw_cap"]');
+    input.value = '';
+    box.querySelector('input[name="lvw_cap_token"]').value = '';
+    box.querySelector('input[name="lvw_pow"]').value = '';
+    lvwCapStatus(box, 'busy', 'Comprobando tu navegador…');
+    var got;
+    if (lvwCfg && lvwCfg.ajax) {
+      got = fetch(lvwCfg.ajax + '?action=lvw_challenge&_=' + Date.now(), { credentials: 'same-origin', cache: 'no-store' })
+        .then(function (r) { return r.json(); })
+        .then(function (j) { if (!j || !j.success) throw new Error('desafío'); return j.data; });
+    } else {
+      var a = 2 + Math.floor(Math.random() * 8), b = 1 + Math.floor(Math.random() * 9);
+      got = Promise.resolve({ q: '¿Cuánto es ' + a + ' más ' + b + '?', token: 'demo' + Math.random().toString(36).slice(2) + '.0.0', bits: 12 });
+    }
+    form._lvwCapReady = got.then(function (d) {
+      if (seq !== form._lvwCapSeq) return;
+      box.querySelector('.lvw-cap__q').textContent = d.q;
+      box.querySelector('input[name="lvw_cap_token"]').value = d.token;
+      return lvwPow(d.token.split('.')[0], d.bits || 14).then(function (nonce) {
+        if (seq !== form._lvwCapSeq) return;
+        box.querySelector('input[name="lvw_pow"]').value = nonce;
+        lvwCapStatus(box, 'ok', nonce ? 'Navegador verificado' : 'Responde la pregunta para continuar');
+      });
+    }).catch(function () {
+      if (seq !== form._lvwCapSeq) return;
+      box.querySelector('.lvw-cap__q').textContent = 'no se pudo cargar';
+      lvwCapStatus(box, 'error', 'No se pudo cargar la verificación. Toca el botón para reintentar o escríbenos por WhatsApp.');
+    });
+    return form._lvwCapReady;
+  }
+  function lvwCapEnsure(form) {
+    if (!form._lvwCapReady) lvwCapLoad(form);
+    return form._lvwCapReady;
   }
   function initAntiSpam() {
     document.querySelectorAll('form.elementor-form').forEach(function (form) {
@@ -374,13 +465,42 @@
       w.style.cssText = 'position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden';
       w.innerHTML = '<label>Sitio web<input type="text" name="lvw_web" tabindex="-1" autocomplete="off" value=""></label>';
       form.appendChild(w);
+      lvwCapBox(form);
+      // El desafío se pide cuando el formulario se ve en pantalla o cuando la persona empieza a escribir.
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (en) {
+          if (en[0].isIntersecting) { io.disconnect(); lvwCapEnsure(form); }
+        }, { rootMargin: '300px' });
+        io.observe(form);
+      } else {
+        lvwCapEnsure(form);
+      }
+      // Tras cada envío (bien o mal) el desafío ya se usó: se pide uno nuevo.
+      if (window.jQuery) {
+        window.jQuery(form).on('submit_success error', function () { setTimeout(function () { lvwCapLoad(form); }, 50); });
+      }
     });
   }
+  document.addEventListener('focusin', function (e) {
+    var form = e.target && e.target.closest && e.target.closest('form.elementor-form');
+    if (form && form.querySelector('.lvw-cap')) lvwCapEnsure(form);
+  });
   document.addEventListener('submit', function (e) {
     var form = e.target;
     if (!form || !form.classList || !form.classList.contains('elementor-form')) return;
     lvwHidden(form, 'lvw_js', '1');
     lvwHidden(form, 'lvw_t', ((Date.now() - lvwT0) / 1000).toFixed(1));
+    var box = form.querySelector('.lvw-cap');
+    if (!box || !lvwCfg) return;
+    // Si la comprobación del navegador aún no termina, se espera y se reenvía solo.
+    if (box.getAttribute('data-state') === 'busy') {
+      e.preventDefault(); e.stopImmediatePropagation();
+      lvwCapStatus(box, 'busy', 'Terminando la comprobación… se enviará en un momento.');
+      lvwCapEnsure(form).then(function () {
+        if (box.getAttribute('data-state') !== 'ok') return;
+        if (form.requestSubmit) form.requestSubmit(); else form.dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));
+      });
+    }
   }, true);
 
   function initAll() {

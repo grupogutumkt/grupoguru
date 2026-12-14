@@ -7,6 +7,9 @@
  *    correos sin servidor de correo). Los intentos bloqueados se registran y se ven en el Escritorio.
  * 2. El correo de la empresa se publica ofuscado en todo el contenido (los robots no lo pueden copiar).
  * 3. Comentarios, pingbacks y XML-RPC desactivados (el sitio no los usa y son fuente clásica de spam).
+ * 4. Desafíos de seguridad (1.0.20): pregunta aritmética visible + prueba de trabajo invisible que resuelve
+ *    el navegador. Sin servicios externos ni claves: el desafío se firma con las claves de WordPress,
+ *    caduca y solo sirve una vez.
  *
  * @package level-wireless
  */
@@ -38,6 +41,10 @@ function lvw_spam_keywords() {
 		)
 	);
 }
+
+/** Vigencia de un desafío y bits de la prueba de trabajo (14 ≈ 16 mil cálculos, ~1 s en un teléfono). */
+const LVW_CAP_TTL      = 2 * HOUR_IN_SECONDS;
+const LVW_CAP_POW_BITS = 14;
 
 /* ---------------------------------------------------------------- Utilidades */
 
@@ -187,6 +194,90 @@ function lvw_spam_score( $f, $server ) {
 	return array( $score, $reasons, $hard );
 }
 
+/* ---------------------------------------------------------------- Desafíos de seguridad */
+
+function lvw_cap_key() {
+	return hash( 'sha256', wp_salt( 'auth' ) . '|lvw-cap' );
+}
+
+function lvw_cap_sign( $id, $exp, $answer ) {
+	return hash_hmac( 'sha256', $id . '|' . $exp . '|' . (int) $answer, lvw_cap_key() );
+}
+
+/** Crea un desafío nuevo: pregunta, token firmado (id.caducidad.firma) y dificultad de la prueba de trabajo. */
+function lvw_cap_new() {
+	$a = wp_rand( 2, 9 );
+	$b = wp_rand( 1, 9 );
+	if ( wp_rand( 0, 1 ) && $a > $b ) {
+		$q   = sprintf( '¿Cuánto es %d menos %d?', $a, $b );
+		$ans = $a - $b;
+	} else {
+		$q   = sprintf( '¿Cuánto es %d más %d?', $a, $b );
+		$ans = $a + $b;
+	}
+	$id  = strtolower( wp_generate_password( 20, false, false ) );
+	$exp = time() + LVW_CAP_TTL;
+	return array(
+		'q'     => $q,
+		'token' => $id . '.' . $exp . '.' . lvw_cap_sign( $id, $exp, $ans ),
+		'bits'  => LVW_CAP_POW_BITS,
+	);
+}
+
+/** Cuántos bits en cero tiene al inicio un hash hexadecimal. */
+function lvw_cap_zero_bits( $hex ) {
+	$bits = 0;
+	foreach ( str_split( $hex ) as $c ) {
+		$v = hexdec( $c );
+		if ( 0 === $v ) {
+			$bits += 4;
+			continue;
+		}
+		$bits += 3 - (int) floor( log( $v, 2 ) );
+		break;
+	}
+	return $bits;
+}
+
+/**
+ * Verifica el desafío. Devuelve array( estado, puntos_extra ) donde estado es
+ * 'ok', 'missing' (no hay desafío: el navegador no ejecutó JavaScript), 'expired', 'used' o 'wrong'.
+ */
+function lvw_cap_verify( $token, $answer, $pow ) {
+	$parts = explode( '.', (string) $token );
+	if ( 3 !== count( $parts ) || ! preg_match( '/^[a-z0-9]{20}$/', $parts[0] ) ) {
+		return array( 'missing', 0 );
+	}
+	list( $id, $exp, $sig ) = $parts;
+	$exp = (int) $exp;
+	if ( $exp < time() ) {
+		return array( 'expired', 0 );
+	}
+	// Cada desafío sirve para un solo intento, acertado o no (impide probar todas las respuestas).
+	if ( get_transient( 'lvw_cap_' . $id ) ) {
+		return array( 'used', 0 );
+	}
+	set_transient( 'lvw_cap_' . $id, 1, LVW_CAP_TTL );
+	$answer = trim( (string) $answer );
+	if ( ! preg_match( '/^-?\d{1,3}$/', $answer ) || ! hash_equals( lvw_cap_sign( $id, $exp, (int) $answer ), (string) $sig ) ) {
+		return array( 'wrong', 0 );
+	}
+	// Prueba de trabajo: si falta (navegador muy antiguo) solo suma puntos; si es falsa, también.
+	$pow = (string) $pow;
+	if ( '' === $pow || ! ctype_digit( $pow ) || lvw_cap_zero_bits( hash( 'sha256', $id . ':' . $pow ) ) < LVW_CAP_POW_BITS ) {
+		return array( 'ok', 2 );
+	}
+	return array( 'ok', 0 );
+}
+
+/** Endpoint AJAX (sin caché) que entrega un desafío nuevo. */
+function lvw_cap_ajax() {
+	nocache_headers();
+	wp_send_json_success( lvw_cap_new() );
+}
+add_action( 'wp_ajax_lvw_challenge', 'lvw_cap_ajax' );
+add_action( 'wp_ajax_nopriv_lvw_challenge', 'lvw_cap_ajax' );
+
 /* ---------------------------------------------------------------- 1. Formularios de Elementor Pro */
 
 add_action(
@@ -205,17 +296,17 @@ add_action(
 			'lvw_t'  => isset( $_POST['lvw_t'] ) ? (float) $_POST['lvw_t'] : 0,
 		);
 		$trap   = ! empty( $_POST['lvw_web'] ); // Campo trampa propio (invisible para personas).
+		list( $cap, $cap_pts ) = lvw_cap_verify(
+			isset( $_POST['lvw_cap_token'] ) ? sanitize_text_field( wp_unslash( $_POST['lvw_cap_token'] ) ) : '',
+			isset( $_POST['lvw_cap'] ) ? sanitize_text_field( wp_unslash( $_POST['lvw_cap'] ) ) : '',
+			isset( $_POST['lvw_pow'] ) ? sanitize_text_field( wp_unslash( $_POST['lvw_pow'] ) ) : ''
+		);
 		// phpcs:enable
 
 		$reasons = array();
 		$block   = false;
 
-		if ( $trap ) {
-			$block     = true;
-			$reasons[] = 'campo trampa lleno';
-		}
-
-		// Límite de envíos por IP.
+		// Límite de envíos por IP (cuenta también los intentos con el desafío mal resuelto).
 		$key  = 'lvw_rl_' . md5( lvw_spam_ip() );
 		$hits = (int) get_transient( $key );
 		if ( $hits >= LVW_SPAM_MAX_PER_WINDOW ) {
@@ -224,8 +315,31 @@ add_action(
 		}
 		set_transient( $key, $hits + 1, LVW_SPAM_WINDOW );
 
+		// Desafío de seguridad: una persona que se equivoca recibe un aviso claro y una pregunta nueva.
+		if ( ! $block && in_array( $cap, array( 'wrong', 'expired', 'used' ), true ) ) {
+			$msg = 'wrong' === $cap
+				? __( 'La respuesta de la verificación de seguridad no es correcta. Te pusimos una pregunta nueva.', 'level-wireless' )
+				: __( 'La verificación de seguridad caducó. Responde la pregunta nueva y envía otra vez.', 'level-wireless' );
+			lvw_spam_log( array( 'desafío: ' . $cap ), isset( $fields['email'] ) ? $fields['email'] : '' );
+			$ajax_handler->add_error_message( $msg );
+			$ajax_handler->add_error( 'lvw_cap', $msg );
+			return;
+		}
+
+		if ( $trap ) {
+			$block     = true;
+			$reasons[] = 'campo trampa lleno';
+		}
+
 		list( $score, $why, $hard ) = lvw_spam_score( $fields, $server );
 		$reasons = array_merge( $reasons, $why );
+		if ( 'missing' === $cap ) {
+			$score    += 3;
+			$reasons[] = 'sin desafío de seguridad';
+		} elseif ( $cap_pts ) {
+			$score    += $cap_pts;
+			$reasons[] = 'sin prueba de trabajo';
+		}
 		if ( $hard || $score >= LVW_SPAM_THRESHOLD ) {
 			$block = true;
 		}

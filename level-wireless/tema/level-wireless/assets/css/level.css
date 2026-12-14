@@ -1350,3 +1350,28 @@ a.lvw-btn--ghost, .lvw-btnw.lvw-btn--ghost .elementor-button { min-height: 56px;
 .lvw-cta-band > .elementor-background-slideshow {
   position: absolute !important; top: 0; left: 0; width: 100%; height: 100%; z-index: 0 !important;
 }
+
+/* ============================================================ 1.0.20 — Desafío de seguridad en formularios */
+.elementor-form .lvw-cap { flex-wrap: wrap; flex-direction: column; align-items: stretch; margin-bottom: 14px; }
+.lvw-cap .elementor-field-label { display: block; }
+.lvw-cap__q { color: var(--lvw-cyan); font-weight: 700; }
+.lvw-cap__row { display: flex; gap: 10px; align-items: stretch; flex-wrap: wrap; width: 100%; }
+.lvw-cap__row .elementor-field { flex: 1 1 140px; min-width: 0; max-width: 220px; }
+.lvw-cap__row .elementor-message { flex-basis: 100%; }
+.lvw-cap__new {
+  flex: 0 0 auto; width: 50px; display: inline-grid; place-items: center; cursor: pointer;
+  border: 1px solid var(--lvw-line); border-radius: 14px; background: rgba(255,255,255,.05); color: #dfe6ff; transition: border-color .3s, color .3s, transform .4s;
+}
+.lvw-cap__new:hover, .lvw-cap__new:focus-visible { border-color: var(--lvw-cyan); color: var(--lvw-cyan); outline: 0; }
+.lvw-cap__new:active svg { transform: rotate(-120deg); transition: transform .3s; }
+.lvw-cap__status { display: flex; align-items: center; gap: 8px; margin: 8px 0 0; font-size: .78rem; color: rgba(185,195,230,.8); }
+.lvw-cap__dot { width: 8px; height: 8px; border-radius: 50%; background: #f5b83d; flex: 0 0 8px; }
+.lvw-cap[data-state="busy"] .lvw-cap__dot { animation: lvwCapPulse 1s ease-in-out infinite; }
+.lvw-cap[data-state="ok"] .lvw-cap__dot { background: var(--lvw-green, #2ecc71); }
+.lvw-cap[data-state="error"] .lvw-cap__dot { background: #ff5a5a; }
+.lvw-cap[data-state="error"] .lvw-cap__status { color: #ff9b9b; }
+@keyframes lvwCapPulse { 50% { opacity: .3; } }
+@media (prefers-reduced-motion: reduce) { .lvw-cap[data-state="busy"] .lvw-cap__dot { animation: none; } }
+/* Formularios sobre fondo claro */
+.lvw-light .lvw-cap__new { color: #111418; border-color: rgba(17,20,24,.15); background: #fff; }
+.lvw-light .lvw-cap__status { color: #5b6170; }
