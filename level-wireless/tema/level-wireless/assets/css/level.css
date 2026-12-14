@@ -1332,3 +1332,21 @@ a.lvw-btn--ghost, .lvw-btnw.lvw-btn--ghost .elementor-button { min-height: 56px;
 /* Título del CTA del pie con la tipografía del logo */
 .lvw-footer__cta-title { font-family: var(--lvw-font-logo) !important; font-weight: 800 !important; letter-spacing: -.03em !important; }
 .lvw-footer__cta-title em { font-weight: 300 !important; font-style: normal !important; color: #3b8bff !important; background: none !important; -webkit-text-fill-color: currentColor !important; }
+
+/* ============================================================ 1.0.19 — Capas de fondo de Elementor debajo del degradado
+   Con "efectos de desplazamiento" en el fondo, Elementor mete la foto en .elementor-motion-effects-container.
+   La regla "> * { z-index: 2 }" la subía por encima del degradado (::before). Aquí se devuelve al fondo. */
+.lvw-page-hero > .elementor-motion-effects-container,
+.lvw-section > .elementor-motion-effects-container,
+.lvw-cta-band > .elementor-motion-effects-container,
+.lvw-page-hero > .elementor-background-overlay,
+.lvw-section > .elementor-background-overlay,
+.lvw-cta-band > .elementor-background-overlay,
+.lvw-page-hero > .elementor-background-video-container,
+.lvw-section > .elementor-background-video-container,
+.lvw-cta-band > .elementor-background-video-container,
+.lvw-page-hero > .elementor-background-slideshow,
+.lvw-section > .elementor-background-slideshow,
+.lvw-cta-band > .elementor-background-slideshow {
+  position: absolute !important; top: 0; left: 0; width: 100%; height: 100%; z-index: 0 !important;
+}
