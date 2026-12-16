@@ -578,3 +578,12 @@ body.mct-site .elementor-widget-button.mct-btn--red .elementor-button {
   color: var(--mct-cera);
 }
 body.mct-site .elementor-button .elementor-button-text { color: inherit; }
+
+/* Antetítulo como widget de Elementor: una sola línea decorativa */
+.elementor-widget.mct-kicker::before { display: none; }
+.elementor-widget.mct-kicker { display: block; margin-bottom: 0; }
+
+/* Tarjetas de salas: 4 por fila en escritorio, 2 en tableta, 1 en móvil */
+body.mct-site .e-con > .mct-card.e-con { flex: 1 1 22%; min-width: 0; max-width: none; width: auto; }
+@media (max-width: 1024px) { body.mct-site .e-con > .mct-card.e-con { flex-basis: 45%; } }
+@media (max-width: 767px) { body.mct-site .e-con > .mct-card.e-con { flex-basis: 100%; } }
