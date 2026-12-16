@@ -508,3 +508,73 @@ body::after {
 .mct-hero .swiper:not(.swiper-initialized) .swiper-slide:first-child { opacity: 1; }
 .mct-hero .swiper:not(.swiper-initialized) .swiper-slide:first-child .mct-anim,
 .mct-hero .swiper:not(.swiper-initialized) .swiper-slide:first-child .mct-char { opacity: 1; transform: none; filter: none; }
+
+/* ==========================================================================
+   Blindaje frente al Kit por defecto de Elementor (azul #6EC1E4, verde #61CE70,
+   Roboto). body.mct-site tiene más especificidad que .elementor-kit-N, así que
+   la paleta y tipografías del museo se aplican aunque el Kit no se haya configurado.
+   ========================================================================== */
+body.mct-site {
+  --e-global-color-primary: var(--mct-oro);
+  --e-global-color-secondary: var(--mct-carmesi);
+  --e-global-color-text: var(--mct-cera-2);
+  --e-global-color-accent: var(--mct-oro);
+  --e-global-typography-primary-font-family: "Cinzel";
+  --e-global-typography-primary-font-weight: 600;
+  --e-global-typography-secondary-font-family: "Playfair Display";
+  --e-global-typography-secondary-font-weight: 500;
+  --e-global-typography-text-font-family: "Manrope";
+  --e-global-typography-text-font-weight: 400;
+  --e-global-typography-accent-font-family: "Manrope";
+  --e-global-typography-accent-font-weight: 800;
+  background-color: var(--mct-negro);
+  color: var(--mct-cera-2);
+  font-family: var(--mct-font-body);
+}
+body.mct-site .elementor-widget-heading .elementor-heading-title {
+  color: var(--mct-cera);
+  font-family: var(--mct-font-display);
+  font-weight: 600;
+  line-height: 1.12;
+}
+body.mct-site .elementor-widget-heading h1.elementor-heading-title { font-size: clamp(2.4rem, 5.6vw, 5.2rem); }
+body.mct-site .elementor-widget-heading h2.elementor-heading-title { font-size: clamp(2rem, 4vw, 3.4rem); }
+body.mct-site .elementor-widget-heading h3.elementor-heading-title { font-size: clamp(1.35rem, 2.2vw, 1.75rem); }
+body.mct-site .elementor-widget-text-editor { color: var(--mct-cera-2); font-family: var(--mct-font-body); }
+
+/* Contadores */
+body.mct-site .mct-stats .elementor-counter-number-wrapper { color: var(--mct-oro-claro); font-family: var(--mct-font-display); }
+body.mct-site .mct-stats .elementor-counter-title { color: var(--mct-cera-2); font-family: var(--mct-font-body); }
+
+/* Cajas con icono */
+body.mct-site .elementor-icon-box-title, body.mct-site .elementor-icon-box-title a { color: var(--mct-cera); font-family: var(--mct-font-display); font-weight: 600; }
+body.mct-site .elementor-icon-box-description { color: var(--mct-cera-2); font-family: var(--mct-font-body); }
+body.mct-site .elementor-view-default .elementor-icon { color: var(--mct-oro); fill: var(--mct-oro); }
+body.mct-site .elementor-icon-list-text { color: var(--mct-cera-2); }
+
+/* Botones de Elementor con las clases del museo */
+body.mct-site .elementor-widget-button.mct-btn .elementor-button {
+  background: linear-gradient(135deg, var(--mct-oro-claro), var(--mct-oro));
+  color: var(--mct-negro);
+  border: 0;
+  border-radius: 999px;
+  padding: 16px 32px;
+  font-family: var(--mct-font-body);
+  font-weight: 800;
+  font-size: .82rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  fill: currentColor;
+}
+body.mct-site .elementor-widget-button.mct-btn--ghost .elementor-button {
+  background: rgba(11, 9, 7, .25);
+  color: var(--mct-cera);
+  border: 1px solid rgba(243, 230, 207, .45);
+  box-shadow: none;
+}
+body.mct-site .elementor-widget-button.mct-btn--ghost .elementor-button:hover { background: var(--mct-cera); color: var(--mct-negro); }
+body.mct-site .elementor-widget-button.mct-btn--red .elementor-button {
+  background: linear-gradient(135deg, var(--mct-carmesi-claro), var(--mct-carmesi));
+  color: var(--mct-cera);
+}
+body.mct-site .elementor-button .elementor-button-text { color: inherit; }
