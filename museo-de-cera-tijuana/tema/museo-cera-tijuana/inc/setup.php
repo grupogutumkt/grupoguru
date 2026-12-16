@@ -91,6 +91,7 @@ function mct_setup_page() {
 function mct_run_setup() {
 	$log = array();
 	@set_time_limit( 300 ); // phpcs:ignore
+	$GLOBALS['mct_running_setup'] = true;
 
 	$map   = mct_setup_media( $log );
 	$posts = get_posts(

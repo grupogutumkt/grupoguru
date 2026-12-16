@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MCT_VERSION', '1.0.0' );
+define( 'MCT_VERSION', '1.0.1' );
 define( 'MCT_DIR', trailingslashit( get_stylesheet_directory() ) );
 define( 'MCT_URI', trailingslashit( get_stylesheet_directory_uri() ) );
 
@@ -52,6 +52,7 @@ function mct_info( $key = null ) {
 }
 
 require_once MCT_DIR . 'inc/helpers.php';
+require_once MCT_DIR . 'inc/compat.php';
 require_once MCT_DIR . 'inc/shortcodes.php';
 require_once MCT_DIR . 'inc/seo.php';
 require_once MCT_DIR . 'inc/elementor.php';
